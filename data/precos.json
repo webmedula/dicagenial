@@ -1,0 +1,42 @@
+{
+  "air-fryer-alfa-5l@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "air-fryer-alfa-5l@mercadolivre": {
+    "historico": [],
+    "loja": "mercadolivre"
+  },
+  "air-fryer-alfa-5l@shopee": {
+    "historico": [],
+    "loja": "shopee"
+  },
+  "air-fryer-beta-4l@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "air-fryer-beta-4l@shopee": {
+    "historico": [],
+    "loja": "shopee"
+  },
+  "air-fryer-gama-forno-12l@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "air-fryer-gama-forno-12l@mercadolivre": {
+    "historico": [],
+    "loja": "mercadolivre"
+  },
+  "fone-delta-anc@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "fone-delta-anc@mercadolivre": {
+    "historico": [],
+    "loja": "mercadolivre"
+  },
+  "fone-delta-anc@shopee": {
+    "historico": [],
+    "loja": "shopee"
+  }
+}

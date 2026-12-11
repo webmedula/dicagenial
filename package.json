@@ -1,0 +1,12 @@
+{
+  "name": "dicagenial",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "precos": "node robo/atualizar.js",
+    "site": "node robo/gerar.js",
+    "social": "node robo/social.js",
+    "tudo": "node robo/atualizar.js && node robo/gerar.js && node robo/social.js",
+    "demo": "node robo/atualizar.js --demo && node robo/gerar.js && node robo/social.js --simular"
+  }
+}
