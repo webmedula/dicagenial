@@ -9,6 +9,8 @@ const segs = segmentos();
 const cats = categorias();
 const DIST = caminho('dist');
 const agora = Date.now();
+// Endereço de teste: com SITE_NOINDEX=1 o Google não indexa o site.
+const NOINDEX = !!process.env.SITE_NOINDEX;
 const LOJA = { shopee: 'Shopee', mercadolivre: 'Mercado Livre', amazon: 'Amazon' };
 
 const e = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -88,6 +90,7 @@ function pagina({ titulo, descricao, url, corpo, ativo = '', jsonld, imagem }) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(titulo)}</title>
 <meta name="description" content="${e(descricao)}">
+${NOINDEX ? '<meta name="robots" content="noindex,nofollow">' : ''}
 <link rel="canonical" href="${e(canon)}">
 <meta property="og:title" content="${e(titulo)}">
 <meta property="og:description" content="${e(descricao)}">
@@ -300,7 +303,7 @@ gravar('/404.html', pagina({ titulo: `Página não encontrada | ${cfg.nome}`, de
 const rotas = ['/', ...segs.map(s => `/${s.slug}/`), ...melhores.map(m => m.url), ...reviews.map(r => r.url), '/como-avaliamos/', '/sobre/'];
 const hoje = new Date().toISOString().slice(0, 10);
 gravar('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rotas.map(r => `<url><loc>${cfg.url}${r}</loc><lastmod>${hoje}</lastmod></url>`).join('\n')}\n</urlset>\n`);
-gravar('/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${cfg.url}/sitemap.xml\n`);
+gravar('/robots.txt', NOINDEX ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${cfg.url}/sitemap.xml\n`);
 gravar('/feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>${e(cfg.nome)}</title><link>${cfg.url}</link><description>${e(cfg.slogan)}</description><language>pt-BR</language>\n${[...melhores.map(m => [m.titulo, m.url, m.resumo]), ...reviews.map(r => [r.titulo, r.url, r.resumo])].map(([t, u, d]) => `<item><title>${e(t)}</title><link>${cfg.url}${u}</link><guid>${cfg.url}${u}</guid><description>${e(d)}</description></item>`).join('\n')}\n</channel></rss>\n`);
 gravar('/_headers', `/estilo.css\n  Cache-Control: public, max-age=3600\n/img/*\n  Cache-Control: public, max-age=604800\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n`);
 
