@@ -100,13 +100,15 @@ ${NOINDEX ? '<meta name="robots" content="noindex,nofollow">' : ''}
 ${imagem ? `<meta property="og:image" content="${e(abs(imagem))}">` : ''}
 <link rel="alternate" type="application/rss+xml" title="${e(cfg.nome)}" href="/feed.xml">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/estilo.css">
 ${[].concat(jsonld || []).map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
 </head>
 <body>
 ${temDemo ? '<div class="aviso">Protótipo: os produtos, notas, preços e links desta prévia são de exemplo.</div>' : ''}
 <header class="topo"><div class="w">
-<a class="marca" href="/"><i>💡</i>${e(cfg.nome)}</a>
+<a class="marca" href="/"><img src="/img/logo.svg" alt="${e(cfg.nome)}" width="164" height="38"></a>
 <nav aria-label="Segmentos">${segs.map(s => `<a href="/${s.slug}/"${ativo === s.slug ? ' aria-current="page"' : ''}>${e(s.nome)}</a>`).join('')}</nav>
 </div></header>
 <main class="w">
