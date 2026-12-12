@@ -27,7 +27,7 @@ redmi-watch-5-active,shopee,busca:Xiaomi Redmi Watch 5 Active|watch5active|min=1
 samsung-galaxy-fit3,amazon,B0CW3VWC3X,
 samsung-galaxy-fit3,shopee,busca:Samsung Galaxy Fit3|fit3|min=150,
 huawei-band-11-pro,amazon,B0GL9C7WJD,
-huawei-band-11-pro,shopee,busca:Huawei Band 11 Pro|band11pro|min=200,
+huawei-band-11-pro,shopee,busca:huawei band 11 pro|band11pro|min=200|max=900,
 taiff-tourmaline-ion,amazon,B097HYQPJ1,
 taiff-tourmaline-ion,shopee,busca:secador Taiff Tourmaline Ion 2100W|tourmaline|min=120,
 taiff-style,amazon,B07VPFC6RN,
@@ -44,18 +44,18 @@ mondial-be-02,amazon,B09WB57WV8,
 mondial-be-02,shopee,busca:barbeador Mondial BE-02|be02|min=60|max=250,
 olympikus-corre-4,shopee,busca:tenis Olympikus Corre 4|corre4|mall|min=300|max=900,
 olympikus-challenger-5,shopee,busca:tenis Olympikus Challenger 5|challenger5|mall|min=180|max=600,
-adidas-duramo-sl-2,shopee,busca:tenis Adidas Duramo SL 2|duramosl2|mall|min=200|max=700,
-adidas-runfalcon-5,shopee,busca:tenis Adidas Runfalcon 5|runfalcon5|mall|min=180|max=600,
+adidas-duramo-sl-2,shopee,busca:adidas duramo sl|duramosl2|mall|min=200|max=700,
+adidas-runfalcon-5,shopee,busca:adidas runfalcon|runfalcon5|mall|min=180|max=600,
 olympikus-corre-4,amazon,,https://www.amazon.com.br/s?k=tenis+olympikus+corre+4&tag=dicagenial-20
 olympikus-challenger-5,amazon,,https://www.amazon.com.br/s?k=tenis+olympikus+challenger+5&tag=dicagenial-20
 adidas-duramo-sl-2,amazon,,https://www.amazon.com.br/s?k=tenis+adidas+duramo+sl+2&tag=dicagenial-20
 adidas-runfalcon-5,amazon,,https://www.amazon.com.br/s?k=tenis+adidas+runfalcon+5&tag=dicagenial-20
 samsung-galaxy-buds-core,amazon,,https://www.amazon.com.br/s?k=samsung+galaxy+buds+core&tag=dicagenial-20
 hyperx-cloud-iii-s-wireless,amazon,B0F6NYQTJP,
-hyperx-cloud-iii-s-wireless,shopee,busca:headset HyperX Cloud III S Wireless|cloudiiis|min=500|max=1800,
+hyperx-cloud-iii-s-wireless,shopee,busca:hyperx cloud iii s|cloudiiiswireless|min=500|max=1800,
 logitech-g-pro-x-2-lightspeed,amazon,B0B3F8V4JG,
 logitech-g-pro-x-2-lightspeed,shopee,busca:headset Logitech G PRO X 2 Lightspeed|prox2|min=800|max=2500,
 redragon-zeus-pro,amazon,B0HQKF157T,
 redragon-zeus-pro,shopee,busca:headset Redragon Zeus Pro H510-PRO|zeuspro|min=250|max=900,
 corsair-void-wireless-v2,amazon,,https://www.amazon.com.br/s?k=corsair+void+wireless+v2&tag=dicagenial-20
-corsair-void-wireless-v2,shopee,busca:headset Corsair Void Wireless v2|voidwirelessv2|min=400|max=1500,
+corsair-void-wireless-v2,shopee,busca:corsair void wireless|voidwirelessv2|min=400|max=1500,

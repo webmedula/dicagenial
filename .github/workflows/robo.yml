@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: "7 */6 * * *"
   workflow_dispatch:
+    inputs:
+      filtro:
+        description: "Rodar só produtos cujo nome contém este texto (vazio = todos; separe vários por vírgula)"
+        required: false
 concurrency: robo
 permissions:
   contents: write
@@ -17,6 +21,7 @@ jobs:
       ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
       ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
       SOCIAL_WEBHOOK_URL: ${{ secrets.SOCIAL_WEBHOOK_URL }}
+      FILTRO: ${{ inputs.filtro }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
