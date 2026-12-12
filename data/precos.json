@@ -1,1 +1,85 @@
-{}
+{
+  "philips-walita-na130@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "philips-walita-na130@shopee": {
+    "disponivel": true,
+    "preco": 367.37,
+    "precoAte": null,
+    "precoDe": null,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257u-mtpq0qnt8zrc90",
+    "nota": 5,
+    "vendidos": 775,
+    "linkGerado": "https://s.shopee.com.br/7KzFdH6Ncu",
+    "achado": "Air Fryer Philips Walita Série 1000 NA130/ 00 com Timer 6, 2L | loja: Magalu | i.1929663743.58219289376",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T02:42:16.886Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-12T02:42:16.886Z",
+        "preco": 367.37
+      }
+    ]
+  },
+  "mondial-afn-40-bi@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "mondial-afn-40-bi@shopee": {
+    "disponivel": true,
+    "preco": 273.58,
+    "precoAte": 279.05,
+    "precoDe": null,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258p-mw0zc5nrqnew37",
+    "nota": 5,
+    "vendidos": 584,
+    "linkGerado": "https://s.shopee.com.br/BW566krYh",
+    "achado": "Air Fryer Mondial Family AFN-40-BI Preto e Inox 4L com Timer | loja: Magalu | i.1929663743.58272922253",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T02:42:16.886Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-12T02:42:16.886Z",
+        "preco": 273.58
+      }
+    ]
+  },
+  "mondial-afon-12l-bi@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "mondial-afon-12l-bi@shopee": {
+    "disponivel": true,
+    "preco": 655.44,
+    "precoAte": null,
+    "precoDe": null,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcapqy3mkkps3d",
+    "nota": 5,
+    "vendidos": 372,
+    "linkGerado": "https://s.shopee.com.br/8Krmp7SUSZ",
+    "achado": "Fritadeira Air Fryer Forno Mondial AFON-12L-BI 12L 2000W 127V - Preto/Inox | loja: 2ELETROINFO | i.950046979.22394238254",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T02:42:16.886Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-12T02:42:16.886Z",
+        "preco": 655.44
+      }
+    ]
+  },
+  "philco-pfr2200p@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "philco-pfr2200p@shopee": {
+    "disponivel": false,
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T02:42:16.886Z",
+    "precoAnterior": null,
+    "historico": []
+  }
+}
