@@ -33,7 +33,7 @@ for (const p of ofertas()) {
   const historico = anterior.historico || [];
   if (r.preco && historico.at(-1)?.preco !== r.preco) historico.push({ em: agora, preco: r.preco });
   dados[p.slug] = {
-    ...r, loja: p.loja, demo: demo || undefined, atualizadoEm: agora,
+    ...r, imagem: r.imagem || anterior.imagem, loja: p.loja, demo: demo || undefined, atualizadoEm: agora,
     precoAnterior: anterior.preco && anterior.preco !== r.preco ? anterior.preco : anterior.precoAnterior ?? null,
     historico: historico.slice(-60),
   };

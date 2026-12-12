@@ -70,7 +70,13 @@ export async function buscar(produto) {
     const mall = n => (n.shopType || []).includes(1) ? 1 : 0;
     if (soMall) { const m = ok.filter(mall); ok.length = 0; ok.push(...m); }
     ok.sort((a, b) => mall(b) - mall(a) || Number(b.sales) - Number(a.sales));
-    return ok[0] ? formatar(ok[0]) : { disponivel: false };
+    if (ok[0]) return formatar(ok[0]);
+    // Sem oferta que passe nos filtros: ainda assim aproveita a foto de um anúncio do mesmo produto.
+    const nodes = d?.productOfferV2?.nodes || [];
+    const foto = nodes.filter(n => exigidos.every(x => limpo(n.productName).includes(limpo(x))) && Number(n.priceMin) >= min && n.imageUrl)
+      .sort((a, b) => mall(b) - mall(a) || Number(b.sales) - Number(a.sales))[0];
+    return { disponivel: false, imagem: foto?.imageUrl,
+      achado: foto ? `só a foto: ${foto.productName} | loja: ${foto.shopName}` : `nada com "${exigidos.join(' ')}" em ${nodes.length} resultados` };
   }
   const [shopId, itemId] = id.split(':').map(s => s.trim());
   if (!/^\d+$/.test(shopId || '') || !/^\d+$/.test(itemId || '')) throw new Error('id_loja deve ser shopId:itemId ou busca:...');

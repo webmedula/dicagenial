@@ -62,7 +62,9 @@ const reviews = lerPasta('conteudo/reviews').map(r => {
   return {
     ...r, cat, seg, of, melhor, nota: Number(r.nota), destaque: sim(r.destaque), testado: sim(r.testado),
     ficha: pares(r.ficha), notas: pares(r.notas), faq: pares(r.faq),
-    imagem: r.imagem || of.find(o => o.imagem)?.imagem || `/img/seg-${seg.slug}.svg`,
+    // Foto: a do review, a de uma oferta ativa ou a que o robô guardou mesmo sem oferta válida.
+    imagem: r.imagem || of.find(o => o.imagem)?.imagem
+      || Object.entries(precos).find(([k, v]) => k.startsWith(r.slug + '@') && v.imagem)?.[1].imagem || `/img/seg-${seg.slug}.svg`,
     url: `/review/${r.slug}/`,
   };
 }).sort((a, b) => (b.atualizado || '').localeCompare(a.atualizado || '') || b.nota - a.nota);
