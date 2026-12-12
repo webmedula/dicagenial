@@ -140,3 +140,5 @@ details p{margin:8px 0 0;color:var(--suave)}
 .rc{display:grid;gap:8px;justify-items:center;text-align:center}
 .rc .botao{padding:10px 14px;font-size:.9rem;width:100%}
 @media(max-width:760px){.segs{grid-template-columns:repeat(2,minmax(0,1fr))}.resumo,.pc{grid-template-columns:1fr}.resumo{gap:18px}.barras li{grid-template-columns:120px 1fr 30px}.loja-l{grid-template-columns:1fr auto}.loja-l .selo{grid-column:1/-1}.ranking li{grid-template-columns:84px 1fr}.rc{grid-column:1/-1;grid-template-columns:auto 1fr;justify-items:start;text-align:left;align-items:center}.rc .botao,.rc .mini{grid-column:1/-1}.cartao .etq{display:none}}
+.links ul{list-style:none;padding:0;display:grid;gap:10px}
+.links li a{display:block;padding:12px 16px;border:1px solid var(--linha);border-radius:var(--raio);background:var(--papel);text-decoration:none}
