@@ -13,7 +13,10 @@ const amostra = demo ? lerJson(caminho('catalogo/demo-precos.json'), {}) : {};
 const agora = new Date().toISOString();
 const resumo = { ok: 0, semApi: 0, erro: 0 };
 
+// FILTRO=texto roda só os produtos cujo nome contém o texto (útil para testar um ajuste).
+const filtro = (process.env.FILTRO || '').trim();
 for (const p of ofertas()) {
+  if (filtro && !filtro.split(',').some(f => p.produto.includes(f.trim()))) continue;
   p.slug = `${p.produto}@${p.loja}`;
   const loja = lojas[p.loja];
   const anterior = dados[p.slug] || { historico: [] };
@@ -33,7 +36,7 @@ for (const p of ofertas()) {
   const historico = anterior.historico || [];
   if (r.preco && historico.at(-1)?.preco !== r.preco) historico.push({ em: agora, preco: r.preco });
   dados[p.slug] = {
-    ...r, loja: p.loja, demo: demo || undefined, atualizadoEm: agora,
+    ...r, imagem: r.imagem || anterior.imagem, loja: p.loja, demo: demo || undefined, atualizadoEm: agora,
     precoAnterior: anterior.preco && anterior.preco !== r.preco ? anterior.preco : anterior.precoAnterior ?? null,
     historico: historico.slice(-60),
   };
