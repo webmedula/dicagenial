@@ -14,7 +14,7 @@
     "linkGerado": "https://s.shopee.com.br/7KzFdH6Ncu",
     "achado": "Air Fryer Philips Walita Série 1000 NA130/ 00 com Timer 6, 2L | loja: Magalu | i.1929663743.58219289376",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -38,7 +38,7 @@
     "linkGerado": "https://s.shopee.com.br/BW566krYh",
     "achado": "Air Fryer Mondial Family AFN-40-BI Preto e Inox 4L com Timer | loja: Magalu | i.1929663743.58272922253",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -62,7 +62,7 @@
     "linkGerado": "https://s.shopee.com.br/8Krmp7SUSZ",
     "achado": "Fritadeira Air Fryer Forno Mondial AFON-12L-BI 12L 2000W 127V - Preto/Inox | loja: 2ELETROINFO | i.950046979.22394238254",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -86,7 +86,7 @@
     "linkGerado": "https://s.shopee.com.br/3B9gfyvDPt",
     "achado": "Fritadeira Elétrica Air Fry Oven Philco 12 Litros Preto 220V PFR2200P | loja: Webcontinental ES | i.1059412251.19597731027",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -101,21 +101,25 @@
   },
   "soundcore-p40i@shopee": {
     "disponivel": true,
-    "preco": 298.99,
+    "preco": 284.04,
     "precoAte": 299,
-    "precoDe": 622.9,
+    "precoDe": 617.48,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mverpdkgpddvb8",
     "nota": 5,
     "vendidos": 101,
     "linkGerado": "https://s.shopee.com.br/907TchmLSK",
     "achado": "soundcore P40i da Anker, Fone de Ouvido Bluetooth 5.3 ANC Adaptativo, 60H | loja: Anker Loja Oficial | i.1937528299.58271777958",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
-    "precoAnterior": null,
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
+    "precoAnterior": 298.99,
     "historico": [
       {
         "em": "2026-12-12T02:47:16.811Z",
         "preco": 298.99
+      },
+      {
+        "em": "2026-12-12T03:02:56.519Z",
+        "preco": 284.04
       }
     ]
   },
@@ -134,7 +138,7 @@
     "linkGerado": "https://s.shopee.com.br/qlltVQXnf",
     "achado": "Fone de Ouvido JBL Wave Buds 2 Azul - JBLWBUDS2BLU | loja: TNTinfoLoja | i.344381236.55307381455",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -165,25 +169,31 @@
         "em": "2026-12-12T02:47:16.811Z",
         "preco": 489.9
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-12T03:02:56.519Z"
   },
   "samsung-galaxy-buds-core@shopee": {
     "disponivel": true,
-    "preco": 229.9,
+    "preco": 227.99,
     "precoAte": null,
-    "precoDe": 478.96,
+    "precoDe": 474.98,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf45329dsdfr4f",
     "nota": 4.9,
     "vendidos": 417,
     "linkGerado": "https://s.shopee.com.br/5Aul3TIz6P",
     "achado": "Fone de Ouvido Sem Fio Samsung Galaxy Buds Core Branco | loja: BUMPER MAGAZINE | i.342086228.43371694047",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
-    "precoAnterior": null,
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
+    "precoAnterior": 229.9,
     "historico": [
       {
         "em": "2026-12-12T02:44:43.099Z",
         "preco": 229.9
+      },
+      {
+        "em": "2026-12-12T03:02:56.519Z",
+        "preco": 227.99
       }
     ]
   },
@@ -202,7 +212,7 @@
     "linkGerado": "https://s.shopee.com.br/2BH9UkRjJ4",
     "achado": "Liquidificador Oster 1400 Full OLIQ610 Preto | loja: Magalu | i.1929663743.58219288665",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -226,7 +236,7 @@
     "linkGerado": "https://s.shopee.com.br/1W1ShWhwpr",
     "achado": "Liquidificador Philco PH900 Preto com Filtro | loja: Magalu | i.1929663743.58269301358",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -250,7 +260,7 @@
     "linkGerado": "https://s.shopee.com.br/1Ceum0NOH",
     "achado": "Liquidificador Easy Power Mondial Branco 550W L-550-W | loja: Mercado Fácil | i.1062544851.20998962228",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -274,7 +284,7 @@
     "linkGerado": "https://s.shopee.com.br/3g5xHVvhLL",
     "achado": "AMAZFIT BIP 6 | Smartwatch | Tela AMOLED 1,97\" | GPS | 140+ Modos Esportivos | Bateria até 14 Dias | loja: AMAZFIT_OFICIAL | i.1818766636.22894999965",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -298,7 +308,7 @@
     "linkGerado": "https://s.shopee.com.br/2LaZh4DyOZ",
     "achado": "Relógio Inteligente Smartwatch Xiaomi Redmi Watch 5 Active Hyperos Global Original Preto | loja: LOJAS MINEIRAS  LOJA OFICIAL  | i.337570318.22098880655",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -313,21 +323,25 @@
   },
   "samsung-galaxy-fit3@shopee": {
     "disponivel": true,
-    "preco": 245.46,
+    "preco": 190.85,
     "precoAte": null,
-    "precoDe": 285.42,
+    "precoDe": 284.85,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwf-mcjnhbqzlmww8c",
     "nota": 5,
     "vendidos": 598,
     "linkGerado": "https://s.shopee.com.br/7fc62rxaY5",
     "achado": "Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite | loja: Mega Byte Magazine | i.1085831546.28989018404",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
-    "precoAnterior": null,
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
+    "precoAnterior": 245.46,
     "historico": [
       {
         "em": "2026-12-12T02:55:57.353Z",
         "preco": 245.46
+      },
+      {
+        "em": "2026-12-12T03:02:56.519Z",
+        "preco": 190.85
       }
     ]
   },
@@ -338,8 +352,133 @@
   "huawei-band-11-pro@shopee": {
     "disponivel": false,
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:55:57.353Z",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
     "precoAnterior": null,
     "historico": []
+  },
+  "taiff-tourmaline-ion@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "taiff-tourmaline-ion@shopee": {
+    "disponivel": true,
+    "preco": 319.9,
+    "precoAte": null,
+    "precoDe": 542.2,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bd-muxisdeuisqv69",
+    "nota": 4.9,
+    "vendidos": 293,
+    "linkGerado": "https://s.shopee.com.br/W8vWFBY8S",
+    "achado": "Secador Taiff Tourmaline Ion Cerâmica 127V 2100W | loja: Lojas REDE | i.683941545.11098381324",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-12T03:02:56.519Z",
+        "preco": 319.9
+      }
+    ]
+  },
+  "taiff-style@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "taiff-style@shopee": {
+    "disponivel": true,
+    "preco": 163.84,
+    "precoAte": null,
+    "precoDe": 481.88,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824jf-mf0cfquk2m16e3",
+    "nota": 4.9,
+    "vendidos": 1264,
+    "linkGerado": "https://s.shopee.com.br/3LT6tSDxjT",
+    "achado": "Secador De Cabelo Taiff Style Profissional Original 2000W | loja: Beleza Renovada Oficial | i.1186779187.18797677549",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-12T03:02:56.519Z",
+        "preco": 163.84
+      }
+    ]
+  },
+  "mondial-golden-rose-travel@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "mondial-golden-rose-travel@shopee": {
+    "disponivel": true,
+    "preco": 89.9,
+    "precoAte": null,
+    "precoDe": 119.87,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824ip-mfmpffl41vyn66",
+    "nota": 4.9,
+    "vendidos": 32,
+    "linkGerado": "https://s.shopee.com.br/2BH9VKDbFq",
+    "achado": "SECADOR DE CABELOS TRAVEL GOLDEN ROSE BIVOLT 1200W MONDIAL | loja: Tudão Tech  Ltda | i.1051446617.22794522369",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-12T03:02:56.519Z",
+        "preco": 89.9
+      }
+    ]
+  },
+  "philips-oneblade-qp2724@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "philips-oneblade-qp2724@shopee": {
+    "historico": [],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-12T03:02:56.519Z"
+  },
+  "philips-s1151@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "philips-s1151@shopee": {
+    "disponivel": true,
+    "preco": 1139,
+    "precoAte": null,
+    "precoDe": null,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgnoxjq82nlwac",
+    "nota": 5,
+    "vendidos": 1,
+    "linkGerado": "https://s.shopee.com.br/7AfpSWh20D",
+    "achado": "Barbeador Elétrico Philips À Prova D´água, Bivolt - S1151/00 - Azul Malibu | loja: LDSMOBILE | i.1062131872.22199181417",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-12T03:02:56.519Z",
+        "preco": 1139
+      }
+    ]
+  },
+  "philips-x3021@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "philips-x3021@shopee": {
+    "disponivel": false,
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T03:02:56.519Z",
+    "precoAnterior": null,
+    "historico": []
+  },
+  "mondial-be-02@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "mondial-be-02@shopee": {
+    "historico": [],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-12T03:02:56.519Z"
   }
 }
