@@ -130,6 +130,8 @@ const rel = 'rel="sponsored nofollow noopener" target="_blank"';
 const medalha = n => `<span class="nota-n" title="Nota ${num(n)} de 10">${num(n)}</span>`;
 const img = (r, t, alta) => `<img src="${e(r.imagem)}" alt="${e(r.produto)}" width="${t}" height="${t}" ${alta ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/img/seg-${r.seg.slug}.svg'">`;
 const aPartir = r => r.melhor ? `<span class="de">a partir de</span> ${brl(r.melhor.preco)}` : '<span class="de">ver preço nas lojas</span>';
+// Botões das demais lojas, para nenhuma ficar escondida atrás da de menor preço.
+const outras = r => r.of.slice(1).map(o => `<a class="botao sec" href="${e(o.link)}" ${rel}>${o.preco ? `${brl(o.preco)} na ${o.nomeLoja}` : `Ver na ${o.nomeLoja}`} →</a>`).join('');
 const botao = (o, txt) => `<a class="botao" href="${e(o.link)}" ${rel}>${txt || (o.preco ? `Comprar na ${o.nomeLoja}` : `Ver preço na ${o.nomeLoja}`)} →</a>`;
 
 function cartao(r, i = 9) {
@@ -227,7 +229,7 @@ ${migalha([['Início', '/'], [r.seg.nome, `/${r.seg.slug}/`], [r.cat.nome, `/${r
 <div class="veredito">
 <div class="placar">${medalha(r.nota)}<div><b>Veredito</b><p>${e(r.resumo)}</p></div></div>
 ${r.notas.length ? `<ul class="barras">${r.notas.map(([k, v]) => `<li><span>${e(k)}</span><i><u style="width:${Math.min(100, v * 10)}%"></u></i><b>${num(v)}</b></li>`).join('')}</ul>` : ''}
-${r.of[0] ? `<div class="cta"><div class="preco">${r.melhor ? `${aPartir(r)} <span class="de">na ${r.melhor.nomeLoja}</span>` : ''}</div>${botao(r.of[0])}</div>` : ''}
+${r.of[0] ? `<div class="cta"><div class="preco">${r.melhor ? `${aPartir(r)} <span class="de">na ${r.melhor.nomeLoja}</span>` : ''}</div>${botao(r.of[0])}${outras(r)}</div>` : ''}
 </div></div>
 <div class="pc">
 <div class="pros"><h2>Pontos fortes</h2><ul>${(r.pros || []).map(x => `<li>${e(x)}</li>`).join('')}</ul></div>
@@ -262,7 +264,7 @@ ${migalha([['Início', '/'], [m.seg.nome, `/${m.seg.slug}/`], ['Comparativo']])}
 <div class="rk"><span class="etq dest">${n + 1}º · ${e(selo || '')}</span>
 <h2><a href="${r.url}">${e(r.produto)}</a></h2><p>${e(r.resumo)}</p>
 <p class="mais"><span>+ ${e(r.pros?.[0] || '')}</span><span>− ${e(r.contras?.[0] || '')}</span></p></div>
-<div class="rc">${medalha(r.nota)}<div class="preco">${aPartir(r)}</div>${r.of[0] ? botao(r.of[0], r.melhor ? `Ver na ${r.of[0].nomeLoja}` : 'Ver preço') : ''}<a class="mini" href="${r.url}">Ler review completo</a></div>
+<div class="rc">${medalha(r.nota)}<div class="preco">${aPartir(r)}</div>${r.of[0] ? botao(r.of[0], r.melhor ? `Ver na ${r.of[0].nomeLoja}` : 'Ver preço') : ''}${outras(r)}<a class="mini" href="${r.url}">Ler review completo</a></div>
 </li>`).join('')}</ol>
 <section class="bloco"><h2>Comparação lado a lado</h2>
 <div class="rolar"><table class="tabela"><thead><tr><th></th>${m.itens.map(i => `<th><a href="${i.r.url}">${e(i.r.produto)}</a></th>`).join('')}</tr></thead><tbody>
