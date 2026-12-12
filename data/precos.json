@@ -14,7 +14,7 @@
     "linkGerado": "https://s.shopee.com.br/7KzFdH6Ncu",
     "achado": "Air Fryer Philips Walita Série 1000 NA130/ 00 com Timer 6, 2L | loja: Magalu | i.1929663743.58219289376",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -35,10 +35,10 @@
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258p-mw0zc5nrqnew37",
     "nota": 5,
     "vendidos": 584,
-    "linkGerado": "https://s.shopee.com.br/BW566krYh",
+    "linkGerado": "https://s.shopee.com.br/LpVvmjFRQ",
     "achado": "Air Fryer Mondial Family AFN-40-BI Preto e Inox 4L com Timer | loja: Magalu | i.1929663743.58272922253",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": 273.58,
     "historico": [
       {
@@ -66,7 +66,7 @@
     "linkGerado": "https://s.shopee.com.br/8Krmp7SUSZ",
     "achado": "Fritadeira Air Fryer Forno Mondial AFON-12L-BI 12L 2000W 127V - Preto/Inox | loja: 2ELETROINFO | i.950046979.22394238254",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -81,21 +81,25 @@
   },
   "philco-pfr2200p@shopee": {
     "disponivel": true,
-    "preco": 900,
+    "preco": 584.1,
     "precoAte": null,
-    "precoDe": 947.37,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd58-lx9wbh64cf3a18",
-    "nota": 4.7,
-    "vendidos": null,
-    "linkGerado": "https://s.shopee.com.br/3B9gfyvDPt",
-    "achado": "Fritadeira Elétrica Air Fry Oven Philco 12 Litros Preto 220V PFR2200P | loja: Webcontinental ES | i.1059412251.19597731027",
+    "precoDe": 695.36,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82623-mj9u3nznw8w422",
+    "nota": 4.9,
+    "vendidos": 88,
+    "linkGerado": "https://s.shopee.com.br/6q2zfkTJLG",
+    "achado": "Fritadeira Air Fryer Philco Oven PFR2200P - 12 Litros, 2 em 1, 1800W, Preto | loja: Efácil Oficial | i.822103155.58202977733",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
-    "precoAnterior": null,
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
+    "precoAnterior": 900,
     "historico": [
       {
         "em": "2026-12-12T02:47:16.811Z",
         "preco": 900
+      },
+      {
+        "em": "2026-12-12T12:15:31.341Z",
+        "preco": 584.1
       }
     ]
   },
@@ -114,7 +118,7 @@
     "linkGerado": "https://s.shopee.com.br/907TchmLSK",
     "achado": "soundcore P40i da Anker, Fone de Ouvido Bluetooth 5.3 ANC Adaptativo, 60H | loja: Anker Loja Oficial | i.1937528299.58271777958",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": 298.99,
     "historico": [
       {
@@ -142,7 +146,7 @@
     "linkGerado": "https://s.shopee.com.br/qlltVQXnf",
     "achado": "Fone de Ouvido JBL Wave Buds 2 Azul - JBLWBUDS2BLU | loja: TNTinfoLoja | i.344381236.55307381455",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -173,7 +177,9 @@
         "em": "2026-12-12T02:47:16.811Z",
         "preco": 489.9
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-12T12:15:31.341Z"
   },
   "samsung-galaxy-buds-core@shopee": {
     "disponivel": true,
@@ -197,7 +203,9 @@
         "em": "2026-12-12T03:02:56.519Z",
         "preco": 227.99
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-12T12:15:31.341Z"
   },
   "oster-1400-full-oliq610@amazon": {
     "historico": [],
@@ -205,17 +213,17 @@
   },
   "oster-1400-full-oliq610@shopee": {
     "disponivel": true,
-    "preco": 301.9,
+    "preco": 179,
     "precoAte": null,
     "precoDe": null,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b4-mr062n4b0v0ia8",
-    "nota": 5,
-    "vendidos": 1,
-    "linkGerado": "https://s.shopee.com.br/7pvWFA69oe",
-    "achado": "Liquidificador Full Oster OLIQ610, 3,2 Litros, 1400 Watts | loja: taQi Oficial | i.1541325700.23098920681",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ac-mtppplayc6x211",
+    "nota": 4.9,
+    "vendidos": 524,
+    "linkGerado": "https://s.shopee.com.br/2BH9UkRjJ4",
+    "achado": "Liquidificador Oster 1400 Full OLIQ610 Preto | loja: Magalu | i.1929663743.58219288665",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
-    "precoAnterior": 179,
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
+    "precoAnterior": 301.9,
     "historico": [
       {
         "em": "2026-12-12T02:55:57.353Z",
@@ -224,6 +232,10 @@
       {
         "em": "2026-12-12T09:28:19.379Z",
         "preco": 301.9
+      },
+      {
+        "em": "2026-12-12T12:15:31.341Z",
+        "preco": 179
       }
     ]
   },
@@ -242,7 +254,7 @@
     "linkGerado": "https://s.shopee.com.br/1W1ShWhwpr",
     "achado": "Liquidificador Philco PH900 Preto com Filtro | loja: Magalu | i.1929663743.58269301358",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -266,7 +278,7 @@
     "linkGerado": "https://s.shopee.com.br/1Ceum0NOH",
     "achado": "Liquidificador Easy Power Mondial Branco 550W L-550-W | loja: Mercado Fácil | i.1062544851.20998962228",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -297,7 +309,9 @@
         "em": "2026-12-12T02:55:57.353Z",
         "preco": 609
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-12T12:15:31.341Z"
   },
   "redmi-watch-5-active@amazon": {
     "historico": [],
@@ -311,10 +325,10 @@
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hs-me01r50ubdoh36",
     "nota": 5,
     "vendidos": 35,
-    "linkGerado": "https://s.shopee.com.br/2LaZh4DyOZ",
+    "linkGerado": "https://s.shopee.com.br/gSMKcL4Iv",
     "achado": "Relógio Inteligente Smartwatch Xiaomi Redmi Watch 5 Active Hyperos Global Original Preto | loja: LOJAS MINEIRAS  LOJA OFICIAL  | i.337570318.22098880655",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -338,7 +352,7 @@
     "linkGerado": "https://s.shopee.com.br/7fc62rxaY5",
     "achado": "Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite | loja: Mega Byte Magazine | i.1085831546.28989018404",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": 245.46,
     "historico": [
       {
@@ -357,8 +371,9 @@
   },
   "huawei-band-11-pro@shopee": {
     "disponivel": false,
+    "achado": "nada com \"band11pro\" em 50 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -377,7 +392,7 @@
     "linkGerado": "https://s.shopee.com.br/W8vWFBY8S",
     "achado": "Secador Taiff Tourmaline Ion Cerâmica 127V 2100W | loja: Lojas REDE | i.683941545.11098381324",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -401,7 +416,7 @@
     "linkGerado": "https://s.shopee.com.br/3LT6tSDxjT",
     "achado": "Secador De Cabelo Taiff Style Profissional Original 2000W | loja: Beleza Renovada Oficial | i.1186779187.18797677549",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -432,7 +447,9 @@
         "em": "2026-12-12T03:02:56.519Z",
         "preco": 89.9
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-12T12:15:31.341Z"
   },
   "philips-oneblade-qp2724@amazon": {
     "historico": [],
@@ -449,7 +466,7 @@
     "linkGerado": "https://s.shopee.com.br/5VXbThuNWf",
     "achado": "Aparador e raspador OneBlade com 3 pentes, à prova dágua - QP2724/10 Philips | loja: Fast Shop Oficial | i.854082976.58215407274",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -464,8 +481,10 @@
   },
   "philips-s1151@shopee": {
     "disponivel": false,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgnoxjq82nlwac",
+    "achado": "só a foto: Barbeador Elétrico Philips À Prova D´água, Bivolt - S1151/00 - Azul Malibu | loja: LDSMOBILE",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": 1139,
     "historico": [
       {
@@ -480,8 +499,10 @@
   },
   "philips-x3021@shopee": {
     "disponivel": false,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mu41u5n3zxmr91",
+    "achado": "só a foto: BARBEADOR ELÉTRICO ORIGINAL PHILIPS SHAVER SEM FIO X3021/00 RECARREGÁVEL – 27 LÂMINAS AUTOAFIADORAS, 100% À PROVA D’ÁGUA | loja: P.N.B.H",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -500,7 +521,7 @@
     "linkGerado": "https://s.shopee.com.br/AUwHQuWCFs",
     "achado": "Barbeador Elétrico Mondial Power Shave BE-02 | loja: Magalu | i.1929663743.58219340511",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -520,7 +541,7 @@
     "linkGerado": "https://s.shopee.com.br/4fyUUssdHW",
     "achado": "Tênis Olympikus Corre 4 | loja: Olympikus | i.1890390333.58217521497",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -540,28 +561,28 @@
     "linkGerado": "https://s.shopee.com.br/AKcrFIoevw",
     "achado": "Tênis Olympikus Challenger 5 Masculino | loja: Cabana Magazine® | i.1178125772.54355899038",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T03:26:40.401Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
         "em": "2026-12-12T03:15:19.122Z",
         "preco": 289.9
       }
-    ],
-    "erro": "error [10000]: System Error",
-    "tentativaEm": "2026-12-12T09:28:19.379Z"
+    ]
   },
   "adidas-duramo-sl-2@shopee": {
     "disponivel": false,
+    "achado": "nada com \"duramosl2\" em 0 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": []
   },
   "adidas-runfalcon-5@shopee": {
     "disponivel": false,
+    "achado": "nada com \"runfalcon5\" em 0 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -591,8 +612,9 @@
   },
   "hyperx-cloud-iii-s-wireless@shopee": {
     "disponivel": false,
+    "achado": "nada com \"cloudiiis\" em 0 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -611,7 +633,7 @@
     "linkGerado": "https://s.shopee.com.br/7KzFgUeFXh",
     "achado": "Headset Gamer Sem Fio Logitech G Pro X 2 Lightspeed, Driver 50mm, Bluetooth, USB e 3.5mm, para PC, Branco - 981 - 001268 | loja: Kabum | i.1930141978.58221878224",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -635,7 +657,7 @@
     "linkGerado": "https://s.shopee.com.br/8AYMg1sKka",
     "achado": "Headset Gamer Redragon Zeus Pro, Wireless, 7.1 Surround, Drivers 53mm, Preto, H510-PRO | loja: Pichau | i.627750190.22297726167",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -650,8 +672,9 @@
   },
   "corsair-void-wireless-v2@shopee": {
     "disponivel": false,
+    "achado": "nada com \"voidwirelessv2\" em 0 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T09:28:19.379Z",
+    "atualizadoEm": "2026-12-12T12:15:31.341Z",
     "precoAnterior": null,
     "historico": []
   }
