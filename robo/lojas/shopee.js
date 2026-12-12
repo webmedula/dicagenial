@@ -7,7 +7,14 @@ import { buscarJson } from '../util.js';
 const URL_API = 'https://open-api.affiliate.shopee.com.br/graphql';
 export const configurada = () => !!(process.env.SHOPEE_APP_ID && process.env.SHOPEE_SECRET);
 
+// A API às vezes devolve "System Error" passageiro: tenta de novo com intervalo.
 async function consulta(query) {
+  for (let t = 0; ; t++) {
+    try { return await consultaUma(query); }
+    catch (e) { if (t >= 2) throw e; await new Promise(ok => setTimeout(ok, 3000 * (t + 1))); }
+  }
+}
+async function consultaUma(query) {
   const corpo = JSON.stringify({ query });
   const ts = Math.floor(Date.now() / 1000);
   const { SHOPEE_APP_ID: id, SHOPEE_SECRET: segredo } = process.env;
