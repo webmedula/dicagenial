@@ -1,11 +1,9 @@
 produto,loja,id_loja,link_afiliado
-air-fryer-alfa-5l,amazon,B0EXEMPLO1,
-air-fryer-alfa-5l,mercadolivre,MLB0000000001,https://mercadolivre.com/sec/EXEMPLO1
-air-fryer-alfa-5l,shopee,111111111:100000001,https://s.shopee.com.br/EXEMPLO1
-air-fryer-beta-4l,amazon,B0EXEMPLO2,
-air-fryer-beta-4l,shopee,111111111:100000002,https://s.shopee.com.br/EXEMPLO2
-air-fryer-gama-forno-12l,amazon,B0EXEMPLO3,
-air-fryer-gama-forno-12l,mercadolivre,MLB0000000003,https://mercadolivre.com/sec/EXEMPLO3
-fone-delta-anc,amazon,B0EXEMPLO4,
-fone-delta-anc,mercadolivre,MLB0000000004,https://mercadolivre.com/sec/EXEMPLO4
-fone-delta-anc,shopee,111111111:100000004,https://s.shopee.com.br/EXEMPLO4
+philips-walita-na130,amazon,B0D98VK8PP,
+philips-walita-na130,shopee,busca:air fryer philips walita NA130|na130|min=250,
+mondial-afn-40-bi,amazon,B093M9941C,
+mondial-afn-40-bi,shopee,busca:air fryer mondial AFN-40-BI|afn40|min=150,
+mondial-afon-12l-bi,amazon,B0BZJDLT6Z,
+mondial-afon-12l-bi,shopee,busca:air fryer forno mondial AFON-12L-BI|afon12l|min=300,
+philco-pfr2200p,amazon,B08R93TVRG,
+philco-pfr2200p,shopee,busca:air fryer oven philco PFR2200P|pfr2200|min=300,

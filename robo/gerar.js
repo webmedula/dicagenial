@@ -280,7 +280,7 @@ gravar('/como-avaliamos/', pagina({
   corpo: `<div class="texto"><h1>Como avaliamos</h1>
 <p>Cada review do ${e(cfg.nome)} segue o mesmo roteiro, para que as notas sejam comparáveis dentro de cada categoria.</p>
 <h2>De onde vêm as informações</h2>
-<p>Reviews marcados como <strong>Análise por pesquisa</strong> são feitos a partir da ficha técnica do fabricante, de avaliações de compradores nas lojas e da comparação com os concorrentes diretos. Nesses casos, não tivemos o produto em mãos.</p>
+<p>Reviews marcados como <strong>Análise por pesquisa</strong> são feitos a partir da ficha técnica do fabricante, de testes publicados por veículos especializados, de avaliações de compradores nas lojas e da comparação com os concorrentes diretos. Nesses casos, não tivemos o produto em mãos.</p>
 <p>Reviews marcados como <strong>Testado na prática</strong> trazem também a nossa experiência de uso, com fotos próprias.</p>
 <h2>Como a nota é formada</h2>
 <p>Cada categoria tem de três a cinco critérios (por exemplo desempenho, facilidade de uso, limpeza e custo-benefício), cada um com nota de 0 a 10. A nota final resume esses critérios.</p>

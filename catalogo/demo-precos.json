@@ -1,8 +1,1 @@
-{
-  "air-fryer-alfa-5l@mercadolivre": { "disponivel": true, "preco": 449.9, "precoDe": 599.9, "freteGratis": true },
-  "air-fryer-alfa-5l@shopee": { "disponivel": true, "preco": 429.9, "nota": 4.8, "vendidos": 12000 },
-  "air-fryer-beta-4l@shopee": { "disponivel": true, "preco": 259.9, "precoDe": 329.9, "nota": 4.7, "vendidos": 30000 },
-  "air-fryer-gama-forno-12l@mercadolivre": { "disponivel": true, "preco": 689.0, "freteGratis": true },
-  "fone-delta-anc@mercadolivre": { "disponivel": true, "preco": 219.9, "precoDe": 279.9, "freteGratis": true },
-  "fone-delta-anc@shopee": { "disponivel": true, "preco": 229.0, "nota": 4.6, "vendidos": 8400 }
-}
+{}

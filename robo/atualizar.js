@@ -37,7 +37,7 @@ for (const p of ofertas()) {
     precoAnterior: anterior.preco && anterior.preco !== r.preco ? anterior.preco : anterior.precoAnterior ?? null,
     historico: historico.slice(-60),
   };
-  console.log(`✓ ${p.slug}: ${r.disponivel === false ? 'indisponível' : r.preco ? 'R$ ' + r.preco : 'sem preço'}`);
+  console.log(`✓ ${p.slug}: ${r.disponivel === false ? 'indisponível' : r.preco ? 'R$ ' + r.preco : 'sem preço'}${r.achado ? ' <- ' + r.achado : ''}`);
 }
 gravarJson(arquivo, dados);
 console.log(`Preços: ${resumo.ok} atualizados, ${resumo.semApi} sem API ligada, ${resumo.erro} com erro.`);
