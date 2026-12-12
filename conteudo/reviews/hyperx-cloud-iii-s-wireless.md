@@ -1,4 +1,5 @@
 titulo: HyperX Cloud III S Wireless: até 200 horas de bateria
+imagem: https://hp.widen.net/content/czkllbpkqt/webp/czkllbpkqt.png?w=573&dpi=72&color=ffffff00
 produto: HyperX Cloud III S Wireless
 categoria: headsets-gamer
 nota: 8.9

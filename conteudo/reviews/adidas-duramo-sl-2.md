@@ -1,4 +1,5 @@
 titulo: Adidas Duramo SL 2: conforto para começar a correr
+imagem: https://assets.adidas.com/images/c_fill,g_auto,w_1200,h_630,f_auto,q_auto/w_500,f_auto,q_auto/13f54995705a4f8db65b3faf4009965c_9366/Tenis_Corrida_Duramo_SL_2_Azul_JP9220_HM1.jpg
 produto: Tênis Adidas Duramo SL 2
 categoria: tenis-corrida
 nota: 8.3

@@ -1,4 +1,5 @@
 titulo: Corsair Void Wireless v2: leve e com Dolby Atmos
+imagem: https://www.corsair.com/wp-content/uploads/2025/04/VOID-Wireless-v2_Image2.png
 produto: Corsair Void Wireless v2
 categoria: headsets-gamer
 nota: 8.5

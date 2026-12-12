@@ -1,4 +1,5 @@
 titulo: Adidas Runfalcon 5: o básico da Adidas para corridas leves
+imagem: https://assets.adidas.com/images/c_fill,g_auto,w_1200,h_630,f_auto,q_auto/w_500,f_auto,q_auto/58f0afaff4424ebc9551e3dd5a836e07_9366/Tenis_Corrida_Runfalcon_5_Marrom_JQ6976_HM1.jpg
 produto: Tênis Adidas Runfalcon 5
 categoria: tenis-corrida
 nota: 7.8

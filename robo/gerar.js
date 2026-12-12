@@ -128,7 +128,7 @@ ${corpo}
 
 const rel = 'rel="sponsored nofollow noopener" target="_blank"';
 const medalha = n => `<span class="nota-n" title="Nota ${num(n)} de 10">${num(n)}</span>`;
-const img = (r, t, alta) => `<img src="${e(r.imagem)}" alt="${e(r.produto)}" width="${t}" height="${t}" ${alta ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer">`;
+const img = (r, t, alta) => `<img src="${e(r.imagem)}" alt="${e(r.produto)}" width="${t}" height="${t}" ${alta ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/img/seg-${r.seg.slug}.svg'">`;
 const aPartir = r => r.melhor ? `<span class="de">a partir de</span> ${brl(r.melhor.preco)}` : '<span class="de">ver preço nas lojas</span>';
 const botao = (o, txt) => `<a class="botao" href="${e(o.link)}" ${rel}>${txt || (o.preco ? `Comprar na ${o.nomeLoja}` : `Ver preço na ${o.nomeLoja}`)} →</a>`;
 

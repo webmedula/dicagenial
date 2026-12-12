@@ -1,4 +1,5 @@
 titulo: Huawei Band 11 Pro: leve, com GPS e tela brilhante
+imagem: https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/band11-pro/images/hero/huawei-band-11-pro-kv-thumb.jpg
 produto: Huawei Band 11 Pro
 categoria: smartwatches
 nota: 8.4
