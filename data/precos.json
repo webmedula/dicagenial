@@ -14,7 +14,7 @@
     "linkGerado": "https://s.shopee.com.br/7KzFdH6Ncu",
     "achado": "Air Fryer Philips Walita Série 1000 NA130/ 00 com Timer 6, 2L | loja: Magalu | i.1929663743.58219289376",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:42:16.886Z",
+    "atualizadoEm": "2026-12-12T02:44:43.099Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -38,7 +38,7 @@
     "linkGerado": "https://s.shopee.com.br/BW566krYh",
     "achado": "Air Fryer Mondial Family AFN-40-BI Preto e Inox 4L com Timer | loja: Magalu | i.1929663743.58272922253",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:42:16.886Z",
+    "atualizadoEm": "2026-12-12T02:44:43.099Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -62,7 +62,7 @@
     "linkGerado": "https://s.shopee.com.br/8Krmp7SUSZ",
     "achado": "Fritadeira Air Fryer Forno Mondial AFON-12L-BI 12L 2000W 127V - Preto/Inox | loja: 2ELETROINFO | i.950046979.22394238254",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-12T02:42:16.886Z",
+    "atualizadoEm": "2026-12-12T02:44:43.099Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -80,6 +80,70 @@
     "loja": "shopee",
     "atualizadoEm": "2026-12-12T02:42:16.886Z",
     "precoAnterior": null,
-    "historico": []
+    "historico": [],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-12T02:44:43.099Z"
+  },
+  "soundcore-p40i@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "soundcore-p40i@shopee": {
+    "historico": [],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-12T02:44:43.099Z"
+  },
+  "jbl-wave-buds-2@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "jbl-wave-buds-2@shopee": {
+    "disponivel": true,
+    "preco": 237.9,
+    "precoAte": null,
+    "precoDe": 305,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mlze6rnl18uc1c",
+    "nota": 4.8,
+    "vendidos": 19,
+    "linkGerado": "https://s.shopee.com.br/qlltVQXnf",
+    "achado": "Fone de Ouvido JBL Wave Buds 2 Azul - JBLWBUDS2BLU | loja: TNTinfoLoja | i.344381236.55307381455",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T02:44:43.099Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-12T02:44:43.099Z",
+        "preco": 237.9
+      }
+    ]
+  },
+  "jbl-tune-780nc@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "jbl-tune-780nc@shopee": {
+    "historico": [],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-12T02:44:43.099Z"
+  },
+  "samsung-galaxy-buds-core@shopee": {
+    "disponivel": true,
+    "preco": 229.9,
+    "precoAte": null,
+    "precoDe": 478.96,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf45329dsdfr4f",
+    "nota": 4.9,
+    "vendidos": 417,
+    "linkGerado": "https://s.shopee.com.br/5Aul3TIz6P",
+    "achado": "Fone de Ouvido Sem Fio Samsung Galaxy Buds Core Branco | loja: BUMPER MAGAZINE | i.342086228.43371694047",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-12T02:44:43.099Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-12T02:44:43.099Z",
+        "preco": 229.9
+      }
+    ]
   }
 }
