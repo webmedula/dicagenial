@@ -11,10 +11,11 @@ export const configurada = () => !!(process.env.SHOPEE_APP_ID && process.env.SHO
 async function consulta(query) {
   for (let t = 0; ; t++) {
     try { return await consultaUma(query); }
-    catch (e) { if (t >= 2) throw e; await new Promise(ok => setTimeout(ok, 3000 * (t + 1))); }
+    catch (e) { if (t >= 3) throw e; await new Promise(ok => setTimeout(ok, 5000 * (t + 1))); }
   }
 }
 async function consultaUma(query) {
+  await new Promise(ok => setTimeout(ok, 1500)); // respeita o limite da API
   const corpo = JSON.stringify({ query });
   const ts = Math.floor(Date.now() / 1000);
   const { SHOPEE_APP_ID: id, SHOPEE_SECRET: segredo } = process.env;
@@ -51,19 +52,20 @@ function formatar(n) {
 
 // id_loja aceita dois formatos:
 //   "shopId:itemId"                      -> produto exato
-//   "busca:palavras|obrigatorio|min=150" -> procura por palavras; o nome precisa conter "obrigatorio"
-//                                           e custar pelo menos "min" (evita acessórios e peças).
+//   "busca:palavras|obrigatorio|min=150|max=900" -> procura por palavras; o nome precisa conter "obrigatorio"
+//                                           e custar entre "min" e "max" (evita acessórios e anúncios absurdos).
 //   Na busca, lojas oficiais (Shopee Mall) têm prioridade; depois, o mais vendido com nota 4,5+.
 export async function buscar(produto) {
   const id = produto.id_loja.trim();
   if (id.startsWith('busca:')) {
     const [palavras, ...resto] = id.slice(6).split('|').map(s => s.trim());
     const min = Number(resto.find(r => r.startsWith('min='))?.slice(4)) || 0;
-    const exigidos = resto.filter(r => r && !r.startsWith('min=')).map(r => r.toLowerCase());
+    const max = Number(resto.find(r => r.startsWith('max='))?.slice(4)) || Infinity;
+    const exigidos = resto.filter(r => r && !/^(min|max)=/.test(r)).map(r => r.toLowerCase());
     const limpo = t => String(t).toLowerCase().replace(/[\s-]/g, '');
     const d = await consulta(`{ productOfferV2(keyword: ${JSON.stringify(palavras)}, sortType: 2, limit: 50) { nodes { ${CAMPOS} } } }`);
     const ok = (d?.productOfferV2?.nodes || []).filter(n =>
-      exigidos.every(x => limpo(n.productName).includes(limpo(x))) && Number(n.priceMin) >= min && (Number(n.ratingStar) || 0) >= 4.5);
+      exigidos.every(x => limpo(n.productName).includes(limpo(x))) && Number(n.priceMin) >= min && Number(n.priceMin) <= max && (Number(n.ratingStar) || 0) >= 4.5);
     const mall = n => (n.shopType || []).includes(1) ? 1 : 0;
     ok.sort((a, b) => mall(b) - mall(a) || Number(b.sales) - Number(a.sales));
     return ok[0] ? formatar(ok[0]) : { disponivel: false };
