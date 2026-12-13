@@ -83,7 +83,10 @@ const melhores = lerPasta('conteudo/melhores').map(m => {
 
 const temDemo = reviews.some(r => r.of.some(o => o.demo || /EXEMPLO/.test(o.link)));
 
-function pagina({ titulo, descricao, url, corpo, ativo = '', jsonld, imagem }) {
+const NOMES_REDES = { instagram: 'Instagram', pinterest: 'Pinterest', tiktok: 'TikTok', telegram: 'Telegram', whatsapp: 'WhatsApp' };
+const redes = Object.entries(cfg.redes || {}).filter(([, u]) => u).map(([k, u]) => [NOMES_REDES[k] || k, u]);
+
+function pagina({ titulo, descricao, url, corpo, ativo = '', jsonld, imagem, tipo = 'website', robots = '' }) {
   const canon = cfg.url + url;
   return `<!doctype html>
 <html lang="pt-BR">
@@ -92,12 +95,12 @@ function pagina({ titulo, descricao, url, corpo, ativo = '', jsonld, imagem }) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(titulo)}</title>
 <meta name="description" content="${e(descricao)}">
-${NOINDEX ? '<meta name="robots" content="noindex,nofollow">' : ''}
+${NOINDEX ? '<meta name="robots" content="noindex,nofollow">' : robots ? `<meta name="robots" content="${robots}">` : ''}
 <link rel="canonical" href="${e(canon)}">
 <meta property="og:title" content="${e(titulo)}">
 <meta property="og:description" content="${e(descricao)}">
 <meta property="og:url" content="${e(canon)}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="${tipo}">
 <meta property="og:locale" content="pt_BR">
 ${imagem ? `<meta property="og:image" content="${e(abs(imagem))}">` : ''}
 <link rel="alternate" type="application/rss+xml" title="${e(cfg.nome)}" href="/feed.xml">
@@ -119,6 +122,7 @@ ${corpo}
 <footer class="rodape"><div class="w">
 <p><strong>Aviso de afiliado:</strong> o ${e(cfg.nome)} participa dos programas de afiliados da Amazon, do Mercado Livre e da Shopee. Quando você compra por um link do site, podemos receber uma comissão, sem custo extra para você. Isso não muda as nossas notas. Como associado da Amazon, ganhamos com compras qualificadas.</p>
 <p>Preços e disponibilidade são conferidos automaticamente e podem mudar a qualquer momento. Vale sempre o preço mostrado na loja na hora da compra.</p>
+${redes.length ? `<p class="redes">Siga o ${e(cfg.nome)}: ${redes.map(([n, u]) => `<a href="${e(u)}" rel="me noopener" target="_blank">${n}</a>`).join(' · ')}</p>` : ''}
 <p><a href="/como-avaliamos/">Como avaliamos</a> · <a href="/sobre/">Sobre e política de afiliados</a> · © ${new Date().getFullYear()} ${e(cfg.nome)}</p>
 </div></footer>
 </body>
@@ -219,7 +223,7 @@ for (const r of reviews) {
   const faqLd = r.faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: r.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } : [];
   gravar(r.url, pagina({
-    titulo: `${r.titulo} | ${cfg.nome}`, descricao: r.resumo, url: r.url, ativo: r.seg.slug, imagem: r.imagem, jsonld: [produtoLd].concat(faqLd),
+    titulo: `${r.titulo} | ${cfg.nome}`, descricao: r.resumo, url: r.url, ativo: r.seg.slug, imagem: r.imagem, tipo: 'article', jsonld: [produtoLd].concat(faqLd),
     corpo: `<article class="review">
 ${migalha([['Início', '/'], [r.seg.nome, `/${r.seg.slug}/`], [r.cat.nome, `/${r.seg.slug}/#${r.cat.slug}`]])}
 <h1>${e(r.titulo)}</h1>
@@ -251,7 +255,7 @@ for (const m of melhores) {
   const chaves = m.comparar || [];
   const val = (r, k) => r.ficha.find(([c]) => c.toLowerCase() === k.toLowerCase())?.[1] || 'n/d';
   gravar(m.url, pagina({
-    titulo: `${m.titulo} | ${cfg.nome}`, descricao: m.resumo, url: m.url, ativo: m.seg.slug, imagem: m.itens[0]?.r.imagem,
+    titulo: `${m.titulo} | ${cfg.nome}`, descricao: m.resumo, url: m.url, ativo: m.seg.slug, imagem: m.itens[0]?.r.imagem, tipo: 'article',
     jsonld: { '@context': 'https://schema.org', '@type': 'ItemList', name: m.titulo,
       itemListElement: m.itens.map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.r.produto, url: cfg.url + i.r.url })) },
     corpo: `<article class="review">
@@ -305,10 +309,25 @@ gravar('/sobre/', pagina({
 gravar('/404.html', pagina({ titulo: `Página não encontrada | ${cfg.nome}`, descricao: 'Página não encontrada.', url: '/404.html',
   corpo: '<div class="texto"><h1>Ops, essa página sumiu</h1><p><a href="/">Voltar para o início</a></p></div>' }));
 
+// ---------- /links: página do link da bio (Instagram, Pinterest). Fora do sitemap e sem indexação.
+gravar('/links/', pagina({
+  titulo: `${cfg.nome}: links`, descricao: 'Os reviews e comparativos mais recentes do Dica Genial.', url: '/links/', robots: 'noindex,follow',
+  corpo: `<div class="texto links"><h1>${e(cfg.nome)}</h1><p>${e(cfg.slogan)}. Toque no que você viu no post:</p>
+<ul>${[...melhores.map(m => [m.titulo, m.url, m.atualizado]), ...reviews.map(r => [r.titulo, r.url, r.atualizado])]
+    .sort((a, b) => (b[2] || '').localeCompare(a[2] || '')).slice(0, 30)
+    .map(([t, u]) => `<li><a href="${u}?utm_source=bio&utm_medium=social">${e(t)}</a></li>`).join('')}</ul>
+<p><a href="/">Ver todos os reviews</a></p></div>`,
+}));
+
 // ---------- sitemap, robots, feed, cabeçalhos
 const rotas = ['/', ...segs.map(s => `/${s.slug}/`), ...melhores.map(m => m.url), ...reviews.map(r => r.url), '/como-avaliamos/', '/sobre/'];
 const hoje = new Date().toISOString().slice(0, 10);
-gravar('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rotas.map(r => `<url><loc>${cfg.url}${r}</loc><lastmod>${hoje}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+// lastmod: data "atualizado" do review/comparativo; páginas de lista usam a mais recente do que mostram
+const dataDe = new Map([...reviews, ...melhores].map(x => [x.url, x.atualizado]));
+const maisRecente = l => l.map(x => x.atualizado).filter(Boolean).sort().at(-1);
+segs.forEach(s => dataDe.set(`/${s.slug}/`, maisRecente([...reviews, ...melhores].filter(x => x.seg.slug === s.slug))));
+dataDe.set('/', maisRecente([...reviews, ...melhores]));
+gravar('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rotas.map(r => `<url><loc>${cfg.url}${r}</loc><lastmod>${dataDe.get(r) || hoje}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 gravar('/robots.txt', NOINDEX ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${cfg.url}/sitemap.xml\n`);
 gravar('/feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>${e(cfg.nome)}</title><link>${cfg.url}</link><description>${e(cfg.slogan)}</description><language>pt-BR</language>\n${[...melhores.map(m => [m.titulo, m.url, m.resumo]), ...reviews.map(r => [r.titulo, r.url, r.resumo])].map(([t, u, d]) => `<item><title>${e(t)}</title><link>${cfg.url}${u}</link><guid>${cfg.url}${u}</guid><description>${e(d)}</description></item>`).join('\n')}\n</channel></rss>\n`);
 gravar('/_headers', `/estilo.css\n  Cache-Control: public, max-age=3600\n/img/*\n  Cache-Control: public, max-age=604800\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n`);
