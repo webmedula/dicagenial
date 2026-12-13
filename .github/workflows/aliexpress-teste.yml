@@ -1,0 +1,23 @@
+# Teste manual da API do AliExpress: só mostra no log o que a API devolve. Não grava nem publica nada.
+name: aliexpress-teste
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Códigos de produto do AliExpress, separados por vírgula"
+        required: true
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    env:
+      ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+      ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+      ALIEXPRESS_ACCESS_TOKEN: ${{ secrets.ALIEXPRESS_ACCESS_TOKEN }}
+      IDS: ${{ inputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node robo/aliexpress-teste.js "$IDS"
