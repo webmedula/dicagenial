@@ -1,21 +1,30 @@
 // Diagnóstico: consulta produtos do AliExpress e mostra o que a API devolve, sem gravar nada.
 // Uso: node robo/aliexpress-teste.js ID [ID...]
-import { chamar, interpretar } from './lojas/aliexpress.js';
+import { chamar, interpretar, assinar } from './lojas/aliexpress.js';
 
-const t = process.env.ALIEXPRESS_ACCESS_TOKEN || '';
-console.log(`Token: ${t.length} caracteres, espaço ou quebra de linha: ${/\s/.test(t)}, aspas: ${/["']/.test(t)}; App Key: ${(process.env.ALIEXPRESS_APP_KEY || '').length} caracteres`);
-for (const nome of ['session', 'access_token']) {
-  try {
-    await chamar('aliexpress.ds.product.get', { product_id: '1005012929134604', ship_to_country: 'BR', target_currency: 'BRL', target_language: 'pt', [nome]: t.trim() });
-    console.log(`Token aceito no parâmetro ${nome}`);
-  } catch (e) { console.log(`Parâmetro ${nome}: ${e.message.slice(0, 120)}`); }
-}
-for (const id of process.argv.slice(2).join(',').split(/[,\s]+/).filter(Boolean)) {
+const t = (process.env.ALIEXPRESS_ACCESS_TOKEN || '').trim();
+const ids = process.argv.slice(2).join(',').split(/[,\s]+/).filter(Boolean);
+console.log(`Token: ${t.length} caracteres, começa com "${t.slice(0, 2)}"; App Key: ${(process.env.ALIEXPRESS_APP_KEY || '').length} caracteres`);
+
+// Variações da mesma chamada, para descobrir o que o AliExpress recusa.
+const prod = { product_id: ids[0], ship_to_country: 'BR', target_currency: 'BRL', target_language: 'pt' };
+const tentar = async (nome, f) => { try { const r = await f(); console.log(`[${nome}] OK: ${JSON.stringify(r).slice(0, 300)}`); } catch (e) { console.log(`[${nome}] ${e.message.slice(0, 160)}`); } };
+await tentar('produto sem token', () => chamar('aliexpress.ds.product.get', prod));
+await tentar('produto com token falso', () => chamar('aliexpress.ds.product.get', prod, { token: 'abc123' }));
+await tentar('categorias com token', () => chamar('aliexpress.ds.category.get', {}, { token: t }));
+await tentar('categorias sem token', () => chamar('aliexpress.ds.category.get', {}));
+await tentar('produto no formato do SDK (GET, simplify)', async () => {
+  const p = { ...prod, method: 'aliexpress.ds.product.get', session: t, app_key: process.env.ALIEXPRESS_APP_KEY, simplify: 'true', sign_method: 'sha256', timestamp: String(Date.now()) };
+  p.sign = assinar(p, process.env.ALIEXPRESS_APP_SECRET);
+  const r = await (await fetch(`https://api-sg.aliexpress.com/sync?${new URLSearchParams(p)}`)).json();
+  if (r.error_response) throw new Error(JSON.stringify(r.error_response));
+  return Object.keys(r);
+});
+
+for (const id of ids) {
   console.log(`\n===== produto ${id} =====`);
   try {
-    const r = await chamar('aliexpress.ds.product.get',
-      { product_id: id, ship_to_country: 'BR', target_currency: 'BRL', target_language: 'pt' },
-      { token: process.env.ALIEXPRESS_ACCESS_TOKEN });
+    const r = await chamar('aliexpress.ds.product.get', { ...prod, product_id: id }, { token: t });
     const res = (r.aliexpress_ds_product_get_response || r).result;
     if (res?.ae_item_base_info_dto) { delete res.ae_item_base_info_dto.detail; delete res.ae_item_base_info_dto.mobile_detail; }
     if (res) delete res.ae_item_properties;
