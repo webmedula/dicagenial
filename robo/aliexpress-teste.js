@@ -8,6 +8,7 @@ console.log(`Token: ${t.length} caracteres, começa com "${t.slice(0, 2)}"; App 
 
 const k = process.env.ALIEXPRESS_APP_KEY || '', sg = process.env.ALIEXPRESS_APP_SECRET || '';
 console.log(`App Key: só números ${/^\d+$/.test(k)}, espaço nas pontas ${k !== k.trim()}; App Secret: ${sg.length} caracteres, espaço nas pontas ${sg !== sg.trim()}, só letras e números ${/^[A-Za-z0-9]+$/.test(sg.trim())}, igual ao App Key ${sg === k}, igual ao token ${sg === t}`);
+console.log(`Tipo pelo prefixo do token: ${t.startsWith('50000') ? 'access token (50000)' : t.startsWith('50001') ? 'REFRESH token (50001)' : 'prefixo diferente de 50000 e 50001'}; só letras e números: ${/^[A-Za-z0-9]+$/.test(t)}`);
 // Variações da mesma chamada, para descobrir o que o AliExpress recusa.
 const prod = { product_id: ids[0], ship_to_country: 'BR', target_currency: 'BRL', target_language: 'pt' };
 const tentar = async (nome, f) => { try { const r = await f(); console.log(`[${nome}] OK: ${JSON.stringify(r).slice(0, 300)}`); } catch (e) { console.log(`[${nome}] ${e.message.slice(0, 160)}`); } };
