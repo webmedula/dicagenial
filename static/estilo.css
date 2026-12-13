@@ -34,7 +34,7 @@ h2.sec small{font-size:.85rem;font-weight:500;color:var(--suave)}
 .cartao .pe{margin-top:auto;display:flex;align-items:end;justify-content:space-between;gap:8px;padding-top:6px}
 .selo{position:absolute;left:10px;top:10px;font-size:.7rem;font-weight:700;padding:4px 9px;border-radius:99px;background:var(--tinta);color:#fff;z-index:1}
 .selo.off{left:auto;right:10px;background:var(--verde)}
-.loja-shopee{background:#ee4d2d}.loja-mercadolivre{background:#ffe600;color:#2d3277}.loja-amazon{background:#232f3e}
+.loja-shopee{background:#ee4d2d}.loja-mercadolivre{background:#ffe600;color:#2d3277}.loja-amazon{background:#232f3e}.loja-aliexpress{background:#e62e04}
 .preco{font-weight:800;font-size:1.25rem;letter-spacing:-.02em;line-height:1.1}
 .preco s{display:block;font-size:.78rem;font-weight:500;color:var(--suave)}
 .preco.ver{font-size:.95rem;color:var(--suave);font-weight:600}

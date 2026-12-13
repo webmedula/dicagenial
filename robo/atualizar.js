@@ -4,8 +4,9 @@ import { ofertas, caminho, lerJson, gravarJson } from './util.js';
 import * as shopee from './lojas/shopee.js';
 import * as mercadolivre from './lojas/mercadolivre.js';
 import * as amazon from './lojas/amazon.js';
+import * as aliexpress from './lojas/aliexpress.js';
 
-const lojas = { shopee, mercadolivre, amazon };
+const lojas = { shopee, mercadolivre, amazon, aliexpress };
 const demo = process.argv.includes('--demo');
 const arquivo = caminho('data/precos.json');
 const dados = lerJson(arquivo, {});
