@@ -11,7 +11,7 @@ const DIST = caminho('dist');
 const agora = Date.now();
 // Endereço de teste: com SITE_NOINDEX=1 o Google não indexa o site.
 const NOINDEX = !!process.env.SITE_NOINDEX;
-const LOJA = { shopee: 'Shopee', mercadolivre: 'Mercado Livre', amazon: 'Amazon' };
+const LOJA = { shopee: 'Shopee', mercadolivre: 'Mercado Livre', amazon: 'Amazon', aliexpress: 'AliExpress' };
 
 const e = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const brl = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });

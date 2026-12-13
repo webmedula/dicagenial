@@ -27,7 +27,8 @@ depois da linha `---`. Use `testado: sim` só quando o produto foi usado de verd
 usando o mesmo nome do arquivo na coluna `produto`.
 
 `id_loja`: Amazon = ASIN (o link sai sozinho com a tag de `site.config.json`); Mercado Livre = código `MLB...`;
-Shopee = `shopId:itemId`.
+Shopee = `shopId:itemId`; AliExpress = número do produto (o de `/item/NUMERO.html`), com o link de afiliado
+do Portals na coluna `link_afiliado` (a API de Dropshipping só lê preço, foto e estoque, não gera link).
 
 ## Regras de preço
 
@@ -43,4 +44,7 @@ npm run tudo   # produção: precisa dos segredos abaixo
 ```
 
 Segredos: `SHOPEE_APP_ID`, `SHOPEE_SECRET`, `ML_CLIENT_ID`, `ML_CLIENT_SECRET`,
-`SOCIAL_WEBHOOK_URL`.
+`SOCIAL_WEBHOOK_URL`, `ALIEXPRESS_APP_KEY`, `ALIEXPRESS_APP_SECRET`, `ALIEXPRESS_ACCESS_TOKEN`.
+
+Token do AliExpress: rode `node robo/aliexpress-token.js` no seu computador (ele explica os passos) e
+guarde o resultado direto nos Secrets do GitHub. Quando o token vencer, o robô avisa no log.
