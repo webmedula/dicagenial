@@ -1,9 +1,9 @@
-# Robô do Dica Genial: confere os preços nas lojas a cada 6 horas e prepara os posts das redes.
+# Robô do Dica Genial: confere os preços nas lojas a cada 3 horas (o GitHub atrasa ou pula horários, então a folga evita preço vencido) e prepara os posts das redes.
 # Ele grava o resultado em data/ e faz um commit. O Cloudflare Pages vê o commit e publica o site de novo.
 name: robo
 on:
   schedule:
-    - cron: "7 */6 * * *"
+    - cron: "23 */3 * * *"
   workflow_dispatch:
     inputs:
       filtro:
