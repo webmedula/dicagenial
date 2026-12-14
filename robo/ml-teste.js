@@ -17,10 +17,14 @@ const tk = await fetch(`${API}/oauth/token`, { method: 'POST', headers: { 'Conte
 console.log(`[token] ${tk.access_token ? `ok, vale ${tk.expires_in} s, escopo "${tk.scope}"` : JSON.stringify(tk).slice(0, 300)}`);
 if (tk.access_token) {
   const h = { headers: { Authorization: `Bearer ${tk.access_token}` } };
-  const q = encodeURIComponent(termo);
-  const b = await ver('busca de anúncios', `${API}/sites/MLB/search?q=${q}&limit=3`, h);
-  const c = await ver('busca no catálogo', `${API}/products/search?status=active&site_id=MLB&q=${q}&limit=3`, h);
-  const item = b?.results?.[0]?.id; const prod = c?.results?.[0]?.id;
-  if (item) await ver(`anúncio ${item}`, `${API}/items/${item}`, h);
-  if (prod) { await ver(`produto ${prod}`, `${API}/products/${prod}`, h); await ver(`ofertas do produto ${prod}`, `${API}/products/${prod}/items?limit=3`, h); }
+  const pega = async u => { const r = await fetch(u, h); return { st: r.status, j: await r.json().catch(() => ({})) }; };
+  const c = await pega(`${API}/products/search?status=active&site_id=MLB&q=${encodeURIComponent(termo)}&limit=8`);
+  console.log(`[catálogo] HTTP ${c.st}, ${c.j.paging?.total ?? 0} produtos`);
+  let itemTeste;
+  for (const p of c.j.results || []) {
+    const d = (await pega(`${API}/products/${p.id}`)).j; const w = d.buy_box_winner;
+    console.log(`[produto ${p.id}] ${String(p.name).slice(0, 60)} | domínio ${p.domain_id} | vencedor: ${w ? `item ${w.item_id}, R$ ${w.price}, de R$ ${w.original_price}, ${w.currency_id}, vendedor ${w.seller_id}, frete grátis ${w.shipping?.free_shipping}` : 'nenhum'} | link "${d.permalink}" | foto ${d.pictures?.[0]?.url || ''}`);
+    if (w && !itemTeste) { itemTeste = w.item_id; console.log(`[campos do vencedor] ${Object.keys(w).join(', ')}`); }
+  }
+  if (itemTeste) await ver(`anúncio ${itemTeste}`, `${API}/items/${itemTeste}`, h);
 }
