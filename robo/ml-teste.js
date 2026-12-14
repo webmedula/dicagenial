@@ -24,6 +24,8 @@ if (tk.access_token) {
   for (const p of c.j.results || []) {
     const d = (await pega(`${API}/products/${p.id}`)).j; const w = d.buy_box_winner;
     console.log(`[produto ${p.id}] ${String(p.name).slice(0, 60)} | domínio ${p.domain_id} | vencedor: ${w ? `item ${w.item_id}, R$ ${w.price}, de R$ ${w.original_price}, ${w.currency_id}, vendedor ${w.seller_id}, frete grátis ${w.shipping?.free_shipping}` : 'nenhum'} | link "${d.permalink}" | foto ${d.pictures?.[0]?.url || ''}`);
+    const o = await pega(`${API}/products/${p.id}/items?limit=5`);
+    console.log(`   ofertas: HTTP ${o.st} ${o.st === 200 ? (o.j.results || []).map(x => `${x.item_id} R$ ${x.price} (de ${x.original_price}) vendedor ${x.seller_id} ${x.official_store_id ? 'loja oficial' : ''} frete grátis ${x.shipping?.free_shipping}`).join(' ; ') : JSON.stringify(o.j).slice(0, 160)}`);
     if (w && !itemTeste) { itemTeste = w.item_id; console.log(`[campos do vencedor] ${Object.keys(w).join(', ')}`); }
   }
   if (itemTeste) await ver(`anúncio ${itemTeste}`, `${API}/items/${itemTeste}`, h);
