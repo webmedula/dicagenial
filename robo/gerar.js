@@ -34,6 +34,7 @@ function md(txt) {
 }
 
 // Ofertas por produto. Preço só vale se foi conferido há pouco (regra das lojas).
+const ordem = o => o.preco == null ? Infinity : o.maisImpostos ? 1e9 + o.preco : o.preco;
 function ofertasDe(slug) {
   return ofertas().filter(o => o.produto === slug).map(o => {
     const d = precos[`${slug}@${o.loja}`] || {};
@@ -41,6 +42,8 @@ function ofertasDe(slug) {
     const preco = fresco && d.disponivel !== false && d.preco ? d.preco : null;
     return {
       loja: o.loja, nomeLoja: LOJA[o.loja] || o.loja, preco,
+      // Preço que a loja informa sem imposto de importação: aparece com aviso e não disputa o menor preço.
+      maisImpostos: !!(preco && d.semImposto),
       precoDe: preco && d.precoDe > preco ? d.precoDe : null,
       indisponivel: !!(fresco && d.disponivel === false), freteGratis: !!(fresco && d.freteGratis),
       conferidoEm: preco ? d.atualizadoEm : null, imagem: d.imagem, demo: !!d.demo,
@@ -50,7 +53,7 @@ function ofertasDe(slug) {
           ? `https://www.amazon.com.br/dp/${o.id_loja}?tag=${cfg.afiliados.amazonTag}` : '#'),
     };
   }).filter(o => !o.indisponivel)
-    .sort((a, b) => (a.preco ?? Infinity) - (b.preco ?? Infinity));
+    .sort((a, b) => ordem(a) - ordem(b));
 }
 
 const reviews = lerPasta('conteudo/reviews').map(r => {
@@ -58,7 +61,7 @@ const reviews = lerPasta('conteudo/reviews').map(r => {
   const seg = segs.find(s => s.slug === cat?.segmento);
   if (!cat || !seg) throw new Error(`Review ${r.slug}: categoria "${r.categoria}" não existe em catalogo/categorias.csv`);
   const of = ofertasDe(r.slug);
-  const melhor = of.find(o => o.preco) || null;
+  const melhor = of.find(o => o.preco && !o.maisImpostos) || null;
   return {
     ...r, cat, seg, of, melhor, nota: Number(r.nota), destaque: sim(r.destaque), testado: sim(r.testado),
     ficha: pares(r.ficha), notas: pares(r.notas), faq: pares(r.faq),
@@ -120,7 +123,7 @@ ${temDemo ? '<div class="aviso">Protótipo: os produtos, notas, preços e links 
 ${corpo}
 </main>
 <footer class="rodape"><div class="w">
-<p><strong>Aviso de afiliado:</strong> o ${e(cfg.nome)} participa dos programas de afiliados da Amazon, do Mercado Livre e da Shopee. Quando você compra por um link do site, podemos receber uma comissão, sem custo extra para você. Isso não muda as nossas notas. Como associado da Amazon, ganhamos com compras qualificadas.</p>
+<p><strong>Aviso de afiliado:</strong> o ${e(cfg.nome)} participa dos programas de afiliados da Amazon, do Mercado Livre, da Shopee e do AliExpress. No AliExpress, o preço mostrado não inclui os impostos de importação, que são cobrados no fechamento da compra. Quando você compra por um link do site, podemos receber uma comissão, sem custo extra para você. Isso não muda as nossas notas. Como associado da Amazon, ganhamos com compras qualificadas.</p>
 <p>Preços e disponibilidade são conferidos automaticamente e podem mudar a qualquer momento. Vale sempre o preço mostrado na loja na hora da compra.</p>
 ${redes.length ? `<p class="redes">Siga o ${e(cfg.nome)}: ${redes.map(([n, u]) => `<a href="${e(u)}" rel="me noopener" target="_blank">${n}</a>`).join(' · ')}</p>` : ''}
 <p><a href="/como-avaliamos/">Como avaliamos</a> · <a href="/sobre/">Sobre e política de afiliados</a> · © ${new Date().getFullYear()} ${e(cfg.nome)}</p>
@@ -133,9 +136,11 @@ ${redes.length ? `<p class="redes">Siga o ${e(cfg.nome)}: ${redes.map(([n, u]) =
 const rel = 'rel="sponsored nofollow noopener" target="_blank"';
 const medalha = n => `<span class="nota-n" title="Nota ${num(n)} de 10">${num(n)}</span>`;
 const img = (r, t, alta) => `<img src="${e(r.imagem)}" alt="${e(r.produto)}" width="${t}" height="${t}" ${alta ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/img/seg-${r.seg.slug}.svg'">`;
-const aPartir = r => r.melhor ? `<span class="de">a partir de</span> ${brl(r.melhor.preco)}` : '<span class="de">ver preço nas lojas</span>';
+const aPartir = r => r.melhor ? `<span class="de">a partir de</span> ${brl(r.melhor.preco)}`
+  : r.of[0]?.maisImpostos ? `<span class="de">a partir de</span> ${brl(r.of[0].preco)} <span class="de">+ impostos</span>`
+  : '<span class="de">ver preço nas lojas</span>';
 // Botões das demais lojas, para nenhuma ficar escondida atrás da de menor preço.
-const outras = r => r.of.slice(1).map(o => `<a class="botao sec" href="${e(o.link)}" ${rel}>${o.preco ? `${brl(o.preco)} na ${o.nomeLoja}` : `Ver na ${o.nomeLoja}`} →</a>`).join('');
+const outras = r => r.of.slice(1).map(o => `<a class="botao sec" href="${e(o.link)}" ${rel}>${o.preco ? `${brl(o.preco)}${o.maisImpostos ? ' + impostos' : ''} na ${o.nomeLoja}` : `Ver na ${o.nomeLoja}`} →</a>`).join('');
 const botao = (o, txt) => `<a class="botao" href="${e(o.link)}" ${rel}>${txt || (o.preco ? `Comprar na ${o.nomeLoja}` : `Ver preço na ${o.nomeLoja}`)} →</a>`;
 
 function cartao(r, i = 9) {
@@ -154,9 +159,9 @@ function ondeComprar(r) {
   if (!r.of.length) return '';
   const conf = r.of.find(o => o.conferidoEm)?.conferidoEm;
   return `<section class="bloco" id="onde-comprar"><h2>Onde comprar</h2>
-<div class="lojas">${r.of.map((o, i) => `<div class="loja-l${i === 0 && o.preco ? ' top' : ''}">
+<div class="lojas">${r.of.map((o, i) => `<div class="loja-l${i === 0 && o.preco && !o.maisImpostos ? ' top' : ''}">
 <span class="selo loja-${o.loja}">${o.nomeLoja}</span>
-<div class="lp">${o.preco ? `${o.precoDe ? `<s>${brl(o.precoDe)}</s> ` : ''}<b>${brl(o.preco)}</b>` : '<span class="de">Preço na loja</span>'}${i === 0 && o.preco && r.of.filter(x => x.preco).length > 1 ? '<em>Menor preço</em>' : ''}${o.freteGratis ? '<em class="fg">Frete grátis</em>' : ''}</div>
+<div class="lp">${o.preco ? `${o.precoDe ? `<s>${brl(o.precoDe)}</s> ` : ''}<b>${brl(o.preco)}</b>` : '<span class="de">Preço na loja</span>'}${i === 0 && o.preco && !o.maisImpostos && r.of.filter(x => x.preco && !x.maisImpostos).length > 1 ? '<em>Menor preço</em>' : ''}${o.maisImpostos ? '<em class="imp">+ impostos de importação</em>' : ''}${o.freteGratis ? '<em class="fg">Frete grátis</em>' : ''}</div>
 ${botao(o, o.preco ? 'Ir à loja' : 'Ver preço')}</div>`).join('')}</div>
 <p class="nota">${conf ? `Preços conferidos em ${dataBr(conf)} (horário de Brasília). Podem mudar a qualquer momento. ` : ''}Links de afiliado: podemos ganhar comissão, sem custo extra para você.</p></section>`;
 }
@@ -217,7 +222,7 @@ for (const r of reviews) {
       reviewRating: { '@type': 'Rating', ratingValue: r.nota, bestRating: 10, worstRating: 0 },
       positiveNotes: { '@type': 'ItemList', itemListElement: (r.pros || []).map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n })) },
       negativeNotes: { '@type': 'ItemList', itemListElement: (r.contras || []).map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n })) } } };
-  const comPreco = r.of.filter(o => o.preco);
+  const comPreco = r.of.filter(o => o.preco && !o.maisImpostos);
   if (comPreco.length) produtoLd.offers = { '@type': 'AggregateOffer', priceCurrency: 'BRL', offerCount: comPreco.length,
     lowPrice: comPreco[0].preco.toFixed(2), highPrice: comPreco.at(-1).preco.toFixed(2) };
   const faqLd = r.faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -233,7 +238,7 @@ ${migalha([['Início', '/'], [r.seg.nome, `/${r.seg.slug}/`], [r.cat.nome, `/${r
 <div class="veredito">
 <div class="placar">${medalha(r.nota)}<div><b>Veredito</b><p>${e(r.resumo)}</p></div></div>
 ${r.notas.length ? `<ul class="barras">${r.notas.map(([k, v]) => `<li><span>${e(k)}</span><i><u style="width:${Math.min(100, v * 10)}%"></u></i><b>${num(v)}</b></li>`).join('')}</ul>` : ''}
-${r.of[0] ? `<div class="cta"><div class="preco">${r.melhor ? `${aPartir(r)} <span class="de">na ${r.melhor.nomeLoja}</span>` : ''}</div>${botao(r.of[0])}${outras(r)}</div>` : ''}
+${r.of[0] ? `<div class="cta"><div class="preco">${r.melhor || r.of[0].maisImpostos ? `${aPartir(r)} <span class="de">na ${(r.melhor || r.of[0]).nomeLoja}</span>` : ''}</div>${botao(r.of[0])}${outras(r)}</div>` : ''}
 </div></div>
 <div class="pc">
 <div class="pros"><h2>Pontos fortes</h2><ul>${(r.pros || []).map(x => `<li>${e(x)}</li>`).join('')}</ul></div>
@@ -302,7 +307,7 @@ gravar('/sobre/', pagina({
   corpo: `<div class="texto"><h1>Sobre o ${e(cfg.nome)}</h1>
 <p>O ${e(cfg.nome)} publica reviews e comparativos para ajudar você a escolher bem e pagar menos.</p>
 <h2>Como ganhamos dinheiro</h2>
-<p>Os botões de compra são links de afiliado da Amazon, do Mercado Livre e da Shopee. Se você comprar por eles, a loja nos paga uma comissão. Você não paga nada a mais por isso. Como associado da Amazon, ganhamos com compras qualificadas.</p>
+<p>Os botões de compra são links de afiliado da Amazon, do Mercado Livre, da Shopee e do AliExpress. No AliExpress, o preço mostrado não inclui os impostos de importação, que são cobrados no fechamento da compra. Se você comprar por eles, a loja nos paga uma comissão. Você não paga nada a mais por isso. Como associado da Amazon, ganhamos com compras qualificadas.</p>
 <h2>Privacidade</h2>
 <p>Este site não pede cadastro. Ao clicar num link de compra, a loja de destino pode usar cookies para registrar a indicação.</p></div>`,
 }));

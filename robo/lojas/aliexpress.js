@@ -48,7 +48,7 @@ export function interpretar(resposta) {
     preco: Number(s.offer_sale_price) || Number(s.sku_price) || null,
     cheio: Number(s.sku_price) || null,
     estoque: Number(s.sku_available_stock ?? s.s_k_u_available_stock ?? s.ipm_sku_stock ?? (s.sku_stock ? 1 : 0)) > 0,
-    moeda: s.currency_code,
+    moeda: s.currency_code, semImposto: s.price_include_tax === false,
   })).filter(s => s.preco);
   const comEstoque = skus.filter(s => s.estoque);
   const melhor = comEstoque.sort((a, b) => a.preco - b.preco)[0];
@@ -58,7 +58,8 @@ export function interpretar(resposta) {
   if (!aVenda || !melhor) return { ...base, disponivel: false };
   // Preço em outra moeda não serve para o site: melhor mostrar "Ver preço" do que um valor errado.
   if (melhor.moeda && melhor.moeda !== 'BRL') return { ...base, disponivel: true, preco: null, achado: `${base.achado} (preço veio em ${melhor.moeda}, ignorado)` };
-  return { ...base, disponivel: true, preco: melhor.preco, precoDe: melhor.cheio > melhor.preco ? melhor.cheio : null };
+  return { ...base, disponivel: true, preco: melhor.preco, precoDe: melhor.cheio > melhor.preco ? melhor.cheio : null,
+    semImposto: melhor.semImposto || undefined };
 }
 
 export async function buscar(produto) {
