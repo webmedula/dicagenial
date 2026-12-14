@@ -1,0 +1,23 @@
+# Teste manual da API do Mercado Livre: só mostra no log o que a API devolve. Não grava nem publica nada.
+name: ml-teste
+on:
+  workflow_dispatch:
+    inputs:
+      termo:
+        description: "Produto para buscar"
+        required: false
+        default: "amazfit bip 6"
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    env:
+      ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+      ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+      TERMO: ${{ inputs.termo }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node robo/ml-teste.js "$TERMO"
