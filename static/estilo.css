@@ -117,6 +117,7 @@ h2.sec small{font-size:.85rem;font-weight:500;color:var(--suave)}
 .lp s{font-size:.8rem;color:var(--suave)}
 .lp em{font-style:normal;font-size:.7rem;font-weight:700;background:var(--verde);color:#fff;border-radius:99px;padding:2px 8px;margin-left:8px;white-space:nowrap}
 .lp em.fg{background:none;color:var(--verde);border:1px solid var(--verde)}
+.lp em.imp{background:none;color:var(--tinta);border:1px solid var(--linha)}
 .loja-l .botao{padding:9px 16px;font-size:.9rem;box-shadow:2px 2px 0 var(--tinta)}
 .ficha,.tabela{border-collapse:collapse;width:100%;max-width:720px;background:var(--papel);border-radius:14px;overflow:hidden;font-size:.95rem}
 .ficha th,.ficha td,.tabela th,.tabela td{padding:10px 14px;border-bottom:1px solid var(--linha);text-align:left;vertical-align:top}
