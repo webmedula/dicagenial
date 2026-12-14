@@ -1,0 +1,21 @@
+# Teste manual da Awin: lista os catálogos de produtos disponíveis para a conta. Só escreve no log, não grava nem publica nada.
+name: awin-teste
+on:
+  workflow_dispatch:
+    inputs:
+      termo:
+        description: "Texto para procurar na amostra de produtos (opcional)"
+        required: false
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    env:
+      AWIN_FEED_KEY: ${{ secrets.AWIN_FEED_KEY }}
+      TERMO: ${{ inputs.termo }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node robo/awin-teste.js "$TERMO"
