@@ -1,6 +1,7 @@
 // Gerador do site de reviews: lê catalogo/, conteudo/ e data/precos.json e escreve dist/.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { ofertas, segmentos, categorias, lerPasta, config, caminho, lerJson, sim } from './util.js';
 
 const cfg = config();
@@ -95,6 +96,8 @@ const ANO = new Date().getFullYear();
 const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 const lupa = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
 
+// O endereço do CSS leva um código do conteúdo: quando o estilo muda, o navegador busca o novo em vez de usar a cópia guardada.
+const VERSAO_CSS = crypto.createHash('sha1').update(fs.readFileSync(caminho('static/estilo.css'))).digest('hex').slice(0, 10);
 function pagina({ titulo, descricao, url, corpo, ativo = '', jsonld, imagem, tipo = 'website', robots = '', fixa = '' }) {
   const canon = cfg.url + url;
   return `<!doctype html>
@@ -119,7 +122,7 @@ ${imagem ? `<meta property="og:image" content="${e(abs(imagem))}">` : ''}
 <link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preload" href="/fontes/instrument.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/estilo.css">
+<link rel="stylesheet" href="/estilo.css?v=${VERSAO_CSS}">
 ${[].concat(jsonld || []).map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
 </head>
 <body${fixa ? ' class="tem-fixa"' : ''}>
