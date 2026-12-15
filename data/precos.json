@@ -747,5 +747,73 @@
     "atualizadoEm": "2026-12-15T10:11:15.636Z",
     "precoAnterior": null,
     "historico": []
+  },
+  "nike-winflo-12@nike": {
+    "disponivel": true,
+    "preco": 499.99,
+    "precoDe": 699.99,
+    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097664IF_e4527db7_889a_4de7_83bc_b21ac5945287_bgclean.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=44883185625&a=3188507&m=17652",
+    "achado": "Tênis Nike Winflo 12 Masculino | 10 variações",
+    "loja": "nike",
+    "atualizadoEm": "2026-12-15T22:05:37.240Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-15T22:05:37.240Z",
+        "preco": 499.99
+      }
+    ]
+  },
+  "nike-pegasus-42@nike": {
+    "disponivel": true,
+    "preco": 699.99,
+    "precoDe": 999.99,
+    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097736ID_90e4c91b_d158_454c_8f2e_85d5fbea86d2_bgclean.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=44558243725&a=3188507&m=17652",
+    "achado": "Tênis Nike Air Zoom Pegasus 42 Masculino | 18 variações",
+    "loja": "nike",
+    "atualizadoEm": "2026-12-15T22:05:37.240Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-15T22:05:37.240Z",
+        "preco": 699.99
+      }
+    ]
+  },
+  "nike-revolution-8@nike": {
+    "disponivel": true,
+    "preco": 299.99,
+    "precoDe": 399.99,
+    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/0588897T_58429865_3f34_439d_befb_77d09bd18405_bgclean.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=45414597229&a=3188507&m=17652",
+    "achado": "Tênis Nike Revolution 8 Masculino | 16 variações",
+    "loja": "nike",
+    "atualizadoEm": "2026-12-15T22:05:37.240Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-15T22:05:37.240Z",
+        "preco": 299.99
+      }
+    ]
+  },
+  "nike-downshifter-14@nike": {
+    "disponivel": true,
+    "preco": 349.99,
+    "precoDe": 449.99,
+    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097816BQ_b7781871_8fca_4c73_9658_29dc832410a6_bgclean.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46253595157&a=3188507&m=17652",
+    "achado": "Tênis Nike Downshifter 14 Masculino | 11 variações",
+    "loja": "nike",
+    "atualizadoEm": "2026-12-15T22:05:37.240Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-15T22:05:37.240Z",
+        "preco": 349.99
+      }
+    ]
   }
 }

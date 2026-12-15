@@ -5,8 +5,10 @@ import * as shopee from './lojas/shopee.js';
 import * as mercadolivre from './lojas/mercadolivre.js';
 import * as amazon from './lojas/amazon.js';
 import * as aliexpress from './lojas/aliexpress.js';
+import * as awin from './lojas/awin.js';
 
-const lojas = { shopee, mercadolivre, amazon, aliexpress };
+// Lojas da Awin usam o mesmo conector, cada uma com o seu número de anunciante.
+const lojas = { shopee, mercadolivre, amazon, aliexpress, ...Object.fromEntries(Object.keys(awin.LOJAS_AWIN).map(k => [k, awin])) };
 const demo = process.argv.includes('--demo');
 const arquivo = caminho('data/precos.json');
 const dados = lerJson(arquivo, {});

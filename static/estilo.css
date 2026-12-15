@@ -169,7 +169,7 @@ h1,h2,h3{font-family:var(--titulo);letter-spacing:-.02em;line-height:1.12}
 .loja-l{display:grid;grid-template-columns:130px 1fr auto;gap:14px;align-items:center;background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:12px 14px}
 .loja-l.top{border:2px solid var(--verde)}
 .selo{font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--tinta);color:#fff;justify-self:start}
-.loja-shopee{background:#ee4d2d}.loja-mercadolivre{background:#ffe600;color:#2d3277}.loja-amazon{background:#232f3e}.loja-aliexpress{background:#e62e04}
+.loja-shopee{background:#ee4d2d}.loja-mercadolivre{background:#ffe600;color:#2d3277}.loja-amazon{background:#232f3e}.loja-aliexpress{background:#e62e04}.loja-nike{background:#111}
 .lp b{font-family:var(--titulo);font-size:1.25rem;letter-spacing:-.02em}
 .lp s{font-size:.82rem;color:var(--suave)}
 .lp em{font-style:normal;font-size:.72rem;font-weight:700;background:var(--verde);color:#fff;border-radius:99px;padding:2px 8px;margin-left:8px;white-space:nowrap}
