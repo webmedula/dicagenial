@@ -35,8 +35,12 @@ if (alvo) {
   const cols = 'aw_deep_link,product_name,aw_product_id,merchant_product_id,merchant_image_url,search_price,rrp_price,currency,in_stock,ean,brand_name,merchant_name';
   const d = await fetch(`${BASE}/download/apikey/${chave}/language/pt/fid/${fid}/columns/${cols}/format/csv/delimiter/%2C/compression/gzip/`);
   console.log(`[amostra do catálogo ${fid} de ${alvo[iNome]}] HTTP ${d.status}`);
-  if (d.ok) { const t = zlib.gunzipSync(Buffer.from(await d.arrayBuffer())).toString('utf8'); const ls = csv(t.slice(0, 3_000_000));
+  if (d.ok) { const t = zlib.gunzipSync(Buffer.from(await d.arrayBuffer())).toString('utf8'); const ls = csv(t);
     console.log(`Colunas: ${ls[0].join(' | ')}`);
+    if (termo === 'modelos') { // lista cada modelo uma vez (sem tamanho), com o menor preço
+      const h = ls[0]; const iN = h.indexOf('product_name'), iP = h.indexOf('search_price'); const m = new Map();
+      for (const l of ls.slice(1)) { const n = (l[iN] || '').replace(/\s+\d{2}(\.\d)?$/, ''); const p = +l[iP]; if (n && (!m.has(n) || p < m.get(n))) m.set(n, p); }
+      console.log(`${m.size} modelos`); for (const [n, p] of [...m].sort()) console.log(` = ${n} | ${p}`); process.exit(0); }
     const achados = (termo ? ls.filter(l => l.join(' ').toLowerCase().includes(termo)) : ls.slice(1)).slice(0, 15);
     // O link de afiliado traz o número da conta; mostra só o começo.
     for (const l of achados) console.log(' > ' + l.map((x, i) => (ls[0][i] === 'aw_deep_link' ? x.slice(0, 40) + '...' : x)).join(' | ').slice(0, 400)); }
