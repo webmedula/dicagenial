@@ -601,13 +601,13 @@
     "preco": 399.99,
     "precoAte": null,
     "precoDe": null,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259l-mwluqyow893c00",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825as-mwrfukavbrpsa9",
     "nota": 5,
-    "vendidos": 216,
-    "linkGerado": "https://s.shopee.com.br/115HNYnhsG",
-    "achado": "Tênis Olympikus Corre 4 | loja: Olympikus | i.1890390333.58217521497",
+    "vendidos": 222,
+    "linkGerado": "https://s.shopee.com.br/1BOhZrn4XJ",
+    "achado": "Tênis Olympikus Corre 4 | loja: Olympikus | i.1890390333.58217521501",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-15T10:11:15.636Z",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -623,11 +623,11 @@
     "precoDe": 350.33,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyl-mbtln9gkkxal7b",
     "nota": 4.9,
-    "vendidos": 23,
+    "vendidos": 22,
     "linkGerado": "https://s.shopee.com.br/3VmcMAUqeL",
     "achado": "Tênis de Corrida Unissex Confortável Challenger 5 - Olympikus | loja: Tubarão Max | i.1314243679.20298267375",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-15T10:11:15.636Z",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
     "precoAnterior": 289.9,
     "historico": [
       {
@@ -644,7 +644,7 @@
     "disponivel": false,
     "achado": "nada com \"duramosl2\" em 0 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-15T10:11:15.636Z",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -652,7 +652,7 @@
     "disponivel": false,
     "achado": "nada com \"runfalcon5\" em 2 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-15T10:11:15.636Z",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -756,7 +756,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=44883185625&a=3188507&m=17652",
     "achado": "Tênis Nike Winflo 12 Masculino | 10 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-15T22:14:47.814Z",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -773,7 +773,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=44558243725&a=3188507&m=17652",
     "achado": "Tênis Nike Air Zoom Pegasus 42 Masculino | 18 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-15T22:14:47.814Z",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -790,7 +790,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=45414597229&a=3188507&m=17652",
     "achado": "Tênis Nike Revolution 8 Masculino | 16 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-15T22:14:47.814Z",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -807,7 +807,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=46253595157&a=3188507&m=17652",
     "achado": "Tênis Nike Downshifter 14 Masculino | 11 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-15T22:14:47.814Z",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -865,5 +865,78 @@
   "nike-downshifter-14@amazon": {
     "historico": [],
     "loja": "amazon"
+  },
+  "olympikus-corre-4@lauri": {
+    "disponivel": true,
+    "preco": 404.1,
+    "precoDe": 599,
+    "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-olympikus-corre-4-masculino-preto-39-6aea908b48c28-large.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46566696450&a=3188507&m=118977",
+    "achado": "Tênis Olympikus Corre 4 Masculino Preto 39 | 1 variações",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-15T22:28:48.853Z",
+        "preco": 404.1
+      }
+    ]
+  },
+  "olympikus-challenger-5@lauri": {
+    "disponivel": false,
+    "achado": "nada com \"tenis olympikus challenger 5 masculino\" no catálogo",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
+    "precoAnterior": null,
+    "historico": []
+  },
+  "adidas-duramo-sl-2@lauri": {
+    "disponivel": false,
+    "achado": "nada com \"tenis adidas duramo sl 2 masculino\" no catálogo",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
+    "precoAnterior": null,
+    "historico": []
+  },
+  "adidas-runfalcon-5@lauri": {
+    "disponivel": false,
+    "achado": "nada com \"tenis adidas runfalcon 5 masculino\" no catálogo",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
+    "precoAnterior": null,
+    "historico": []
+  },
+  "nike-winflo-12@lauri": {
+    "disponivel": false,
+    "achado": "nada com \"tenis nike winflo 12 masculino\" no catálogo",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
+    "precoAnterior": null,
+    "historico": []
+  },
+  "nike-pegasus-42@lauri": {
+    "disponivel": false,
+    "achado": "nada com \"tenis nike pegasus 42 masculino\" no catálogo",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
+    "precoAnterior": null,
+    "historico": []
+  },
+  "nike-revolution-8@lauri": {
+    "disponivel": false,
+    "achado": "nada com \"tenis nike revolution 8 masculino\" no catálogo",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
+    "precoAnterior": null,
+    "historico": []
+  },
+  "nike-downshifter-14@lauri": {
+    "disponivel": false,
+    "achado": "nada com \"tenis nike downshifter 14 masculino\" no catálogo",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:28:48.853Z",
+    "precoAnterior": null,
+    "historico": []
   }
 }
