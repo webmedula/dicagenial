@@ -938,5 +938,89 @@
     "atualizadoEm": "2026-12-15T22:28:48.853Z",
     "precoAnterior": null,
     "historico": []
+  },
+  "asics-novablast-5@lauri": {
+    "disponivel": true,
+    "preco": 899.1,
+    "precoDe": 999,
+    "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-asics-novablast-5-masculino-preto-41-6ae9e21a88b29-large.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46566697309&a=3188507&m=118977",
+    "achado": "Tênis Asics Novablast 5 Masculino Preto 41 | 2 variações",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:38:46.204Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-15T22:38:46.204Z",
+        "preco": 899.1
+      }
+    ]
+  },
+  "asics-gel-cumulus-27@lauri": {
+    "disponivel": true,
+    "preco": 809.1,
+    "precoDe": 899,
+    "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-asics-gel-cumulus-27-masculino-cinza-40-6aea8b721a99a-large.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46566696504&a=3188507&m=118977",
+    "achado": "Tênis Asics Gel-Cumulus 27 Masculino Cinza 40 | 3 variações",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:38:46.204Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-15T22:38:46.204Z",
+        "preco": 809.1
+      }
+    ]
+  },
+  "new-balance-1080-v14@lauri": {
+    "disponivel": true,
+    "preco": 1079.1,
+    "precoDe": 1199,
+    "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-new-balance-1080-v14-masculino-cinza-41-6aeab0ec649c2-large.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=42205909474&a=3188507&m=118977",
+    "achado": "Tênis New Balance 1080 v14 Masculino Cinza 41 | 1 variações",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:38:46.204Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-15T22:38:46.204Z",
+        "preco": 1079.1
+      }
+    ]
+  },
+  "on-cloudmonster-2@lauri": {
+    "disponivel": true,
+    "preco": 1007.1,
+    "precoDe": 1399,
+    "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-on-running-cloudmonster-2-masculino-azul-44-6af1ca04f196a-large.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=42205908912&a=3188507&m=118977",
+    "achado": "Tênis On Running Cloudmonster 2 Masculino Azul 44 | 1 variações",
+    "loja": "lauri",
+    "atualizadoEm": "2026-12-15T22:38:46.204Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-15T22:38:46.204Z",
+        "preco": 1007.1
+      }
+    ]
+  },
+  "asics-novablast-5@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "asics-gel-cumulus-27@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "new-balance-1080-v14@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "on-cloudmonster-2@amazon": {
+    "historico": [],
+    "loja": "amazon"
   }
 }
