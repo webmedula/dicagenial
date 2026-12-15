@@ -756,7 +756,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=44883185625&a=3188507&m=17652",
     "achado": "Tênis Nike Winflo 12 Masculino | 10 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-15T22:07:52.857Z",
+    "atualizadoEm": "2026-12-15T22:14:47.814Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -773,7 +773,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=44558243725&a=3188507&m=17652",
     "achado": "Tênis Nike Air Zoom Pegasus 42 Masculino | 18 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-15T22:07:52.857Z",
+    "atualizadoEm": "2026-12-15T22:14:47.814Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -790,7 +790,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=45414597229&a=3188507&m=17652",
     "achado": "Tênis Nike Revolution 8 Masculino | 16 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-15T22:07:52.857Z",
+    "atualizadoEm": "2026-12-15T22:14:47.814Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -807,7 +807,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=46253595157&a=3188507&m=17652",
     "achado": "Tênis Nike Downshifter 14 Masculino | 11 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-15T22:07:52.857Z",
+    "atualizadoEm": "2026-12-15T22:14:47.814Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -815,5 +815,55 @@
         "preco": 349.99
       }
     ]
+  },
+  "nike-winflo-12@shopee": {
+    "disponivel": false,
+    "achado": "nada com \"winflo\" em 0 resultados",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-15T22:14:47.814Z",
+    "precoAnterior": null,
+    "historico": []
+  },
+  "nike-pegasus-42@shopee": {
+    "disponivel": false,
+    "achado": "nada com \"pegasus\" em 0 resultados",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-15T22:14:47.814Z",
+    "precoAnterior": null,
+    "historico": []
+  },
+  "nike-revolution-8@shopee": {
+    "disponivel": false,
+    "achado": "nada com \"revolution\" em 0 resultados",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-15T22:14:47.814Z",
+    "precoAnterior": null,
+    "historico": []
+  },
+  "nike-downshifter-14@shopee": {
+    "disponivel": false,
+    "achado": "nada com \"downshifter14\" em 0 resultados",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-15T22:12:49.651Z",
+    "precoAnterior": null,
+    "historico": [],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-15T22:14:47.814Z"
+  },
+  "nike-winflo-12@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "nike-pegasus-42@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "nike-revolution-8@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "nike-downshifter-14@amazon": {
+    "historico": [],
+    "loja": "amazon"
   }
 }
