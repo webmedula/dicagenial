@@ -1,0 +1,20 @@
+# Teste manual: busca páginas e mostra no log o que voltou. Não grava nem publica nada.
+name: pagina-teste
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Endereços separados por espaço"
+        required: true
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    env:
+      URLS: ${{ inputs.urls }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node robo/pagina-teste.js $URLS
