@@ -1,12 +1,14 @@
 titulo: Os melhores tênis de corrida custo-benefício de 2027
 categoria: tenis-corrida
-resumo: Do primeiro treino à meia maratona: quatro tênis que entregam bom amortecimento sem o preço dos modelos de elite.
-atualizado: 2026-12-12
+resumo: Do primeiro treino à meia maratona: seis tênis que entregam bom amortecimento sem o preço dos modelos de elite.
+atualizado: 2026-12-15
 produtos:
 - olympikus-corre-4 | Melhor no geral
 - adidas-duramo-sl-2 | Melhor para iniciantes
 - olympikus-challenger-5 | Melhor para corrida e academia
 - adidas-runfalcon-5 | Mais barato
+- nike-winflo-12 | Mais amortecimento
+- nike-revolution-8 | Nike de entrada
 comparar:
 - Peso
 - Entressola

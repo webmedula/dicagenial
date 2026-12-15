@@ -12,7 +12,7 @@ const DIST = caminho('dist');
 const agora = Date.now();
 // Endereço de teste: com SITE_NOINDEX=1 o Google não indexa o site.
 const NOINDEX = !!process.env.SITE_NOINDEX;
-const LOJA = { shopee: 'Shopee', mercadolivre: 'Mercado Livre', amazon: 'Amazon', aliexpress: 'AliExpress' };
+const LOJA = { shopee: 'Shopee', mercadolivre: 'Mercado Livre', amazon: 'Amazon', aliexpress: 'AliExpress', nike: 'Nike' };
 
 const e = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const brl = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
@@ -145,7 +145,7 @@ ${redes.length ? `<p class="redes">${redes.map(([n, u]) => `<a href="${e(u)}" re
 <nav aria-label="Sobre o site"><h2>${e(cfg.nome)}</h2><ul><li><a href="/como-avaliamos/">Como avaliamos</a></li><li><a href="/sobre/">Sobre e política de afiliados</a></li><li><a href="/privacidade/">Política de privacidade</a></li><li><a href="/termos/">Termos de uso</a></li></ul></nav>
 </div>
 <div class="rod-avisos">
-<p><strong>Aviso de afiliado.</strong> O ${e(cfg.nome)} participa dos programas de afiliados da Amazon, do Mercado Livre, da Shopee e do AliExpress. Quando você compra por um link do site, podemos receber uma comissão, sem custo extra para você. Isso não muda as nossas notas. Como associado da Amazon, ganhamos com compras qualificadas.</p>
+<p><strong>Aviso de afiliado.</strong> O ${e(cfg.nome)} participa dos programas de afiliados da Amazon, do Mercado Livre, da Shopee, do AliExpress e de lojas da rede Awin, como a Nike. Quando você compra por um link do site, podemos receber uma comissão, sem custo extra para você. Isso não muda as nossas notas. Como associado da Amazon, ganhamos com compras qualificadas.</p>
 <p>Preços e disponibilidade são conferidos automaticamente e podem mudar a qualquer momento. Vale sempre o preço mostrado na loja na hora da compra. No AliExpress, o preço mostrado não inclui os impostos de importação, que são cobrados no fechamento da compra.</p>
 <p>© ${ANO} ${e(cfg.nome)}</p>
 </div>
@@ -385,7 +385,7 @@ institucional('/como-avaliamos/', 'Como avaliamos', `O método do ${cfg.nome} pa
 institucional('/sobre/', 'Sobre e política de afiliados', `Quem faz o ${cfg.nome} e como funcionam os links de afiliado.`, `
 <p>O ${e(cfg.nome)} publica reviews e comparativos para ajudar você a escolher bem e pagar menos.</p>
 <h2>Como ganhamos dinheiro</h2>
-<p>Os botões de compra são links de afiliado da Amazon, do Mercado Livre, da Shopee e do AliExpress. Se você comprar por eles, a loja nos paga uma comissão. Você não paga nada a mais por isso. Como associado da Amazon, ganhamos com compras qualificadas.</p>
+<p>Os botões de compra são links de afiliado da Amazon, do Mercado Livre, da Shopee, do AliExpress e de lojas da rede Awin, como a Nike. Se você comprar por eles, a loja nos paga uma comissão. Você não paga nada a mais por isso. Como associado da Amazon, ganhamos com compras qualificadas.</p>
 <p>No AliExpress, o preço mostrado não inclui os impostos de importação, que são cobrados no fechamento da compra.</p>
 <h2>Fale com a gente</h2>
 <p>Achou um erro em um review ou quer sugerir um produto? Fale ${contato}.</p>
@@ -405,7 +405,7 @@ institucional('/privacidade/', 'Política de privacidade', `Quais dados o ${cfg.
 <p><strong>Estatísticas de audiência.</strong> Usamos o Cloudflare Web Analytics para saber quais páginas são mais lidas e de onde vêm as visitas. Segundo a Cloudflare, a ferramenta não usa cookies nem armazenamento no seu navegador e não monta perfil individual de visitantes. Vemos apenas números agregados, como total de visitas por página, país, tipo de aparelho e site de origem.</p>
 <p><strong>Imagens de produtos.</strong> Algumas fotos são carregadas diretamente dos servidores das lojas ou dos fabricantes. Para exibir a imagem, seu navegador se conecta a esses servidores, que recebem seu endereço IP, como acontece em qualquer página com conteúdo externo.</p>
 <h2>Links de afiliado e cookies das lojas</h2>
-<p>Os botões de compra são links de afiliado da Amazon, do Mercado Livre, da Shopee e do AliExpress. Quando você clica, o endereço leva um código que avisa à loja que a visita veio do ${e(cfg.nome)}. A partir desse momento você está no site da loja, que pode gravar cookies no seu navegador para registrar a indicação e para os próprios fins, conforme a política de privacidade dela.</p>
+<p>Os botões de compra são links de afiliado da Amazon, do Mercado Livre, da Shopee, do AliExpress e de lojas da rede Awin, como a Nike. Quando você clica, o endereço leva um código que avisa à loja que a visita veio do ${e(cfg.nome)}. A partir desse momento você está no site da loja, que pode gravar cookies no seu navegador para registrar a indicação e para os próprios fins, conforme a política de privacidade dela.</p>
 <p>As lojas nos informam apenas relatórios de vendas e comissões, sem identificar quem comprou. Não recebemos seu nome, endereço ou dados de pagamento.</p>
 <h2>Para que usamos os dados e com qual base legal</h2>
 <ul><li>Entregar e proteger o site: legítimo interesse (art. 7º, IX, da LGPD).</li>
