@@ -3,6 +3,7 @@
 import zlib from 'node:zlib';
 const chave = (process.env.AWIN_FEED_KEY || '').trim();
 const termo = (process.argv[2] || '').toLowerCase();
+const lojaAmostra = (process.env.LOJA || '').toLowerCase();
 if (!chave) { console.log('Falta o segredo AWIN_FEED_KEY.'); process.exit(0); }
 console.log(`Chave do catálogo com ${chave.length} caracteres`);
 const BASE = 'https://productdata.awin.com/datafeed';
@@ -20,21 +21,23 @@ if (!r.ok) { console.log(txt.slice(0, 300)); process.exit(0); }
 const linhas = csv(txt); const cab = linhas.shift();
 console.log(`Colunas: ${cab.join(' | ')}`);
 const col = n => cab.findIndex(x => x.toLowerCase().includes(n));
+const iAid = col('advertiser id');
 const [iNome, iReg, iSt, iFid, iQtd, iLang] = ['advertiser name', 'region', 'membership', 'feed id', 'no of products', 'language'].map(col);
 const br = linhas.filter(l => /BR|Brazil|Brasil/i.test(l[iReg] || '') || /Portug/i.test(l[iLang] || ''));
 console.log(`Total de catálogos na Awin: ${linhas.length}; do Brasil ou em português: ${br.length}`);
 const ativos = br.filter(l => /active/i.test(l[iSt] || ''));
 console.log(`Com parceria ativa nesta conta: ${ativos.length}`);
-for (const l of br.sort((a, b) => (a[iNome] || '').localeCompare(b[iNome] || ''))) console.log(` - ${l[iNome]} | parceria: ${l[iSt]} | catálogo ${l[iFid]} | ${l[iQtd]} produtos | ${l[iReg]}`);
+for (const l of br.sort((a, b) => (a[iNome] || '').localeCompare(b[iNome] || ''))) console.log(` - ${l[iNome]} (anunciante ${l[iAid]}) | parceria: ${l[iSt]} | catálogo ${l[iFid]} | ${l[iQtd]} produtos | ${l[iReg]}`);
 
-if (ativos[0]) {
-  const fid = ativos[0][iFid];
+const alvo = ativos.find(l => !lojaAmostra || (l[iNome] || '').toLowerCase().includes(lojaAmostra));
+if (alvo) {
+  const fid = alvo[iFid];
   const cols = 'aw_deep_link,product_name,aw_product_id,merchant_product_id,merchant_image_url,search_price,rrp_price,currency,in_stock,ean,brand_name,merchant_name';
   const d = await fetch(`${BASE}/download/apikey/${chave}/language/pt/fid/${fid}/columns/${cols}/format/csv/delimiter/%2C/compression/gzip/`);
-  console.log(`[amostra do catálogo ${fid} de ${ativos[0][iNome]}] HTTP ${d.status}`);
+  console.log(`[amostra do catálogo ${fid} de ${alvo[iNome]}] HTTP ${d.status}`);
   if (d.ok) { const t = zlib.gunzipSync(Buffer.from(await d.arrayBuffer())).toString('utf8'); const ls = csv(t.slice(0, 3_000_000));
     console.log(`Colunas: ${ls[0].join(' | ')}`);
-    const achados = (termo ? ls.filter(l => l.join(' ').toLowerCase().includes(termo)) : ls.slice(1)).slice(0, 5);
+    const achados = (termo ? ls.filter(l => l.join(' ').toLowerCase().includes(termo)) : ls.slice(1)).slice(0, 15);
     // O link de afiliado traz o número da conta; mostra só o começo.
     for (const l of achados) console.log(' > ' + l.map((x, i) => (ls[0][i] === 'aw_deep_link' ? x.slice(0, 40) + '...' : x)).join(' | ').slice(0, 400)); }
 }

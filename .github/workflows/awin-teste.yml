@@ -6,6 +6,9 @@ on:
       termo:
         description: "Texto para procurar na amostra de produtos (opcional)"
         required: false
+      loja:
+        description: "Parte do nome da loja para a amostra (opcional)"
+        required: false
 permissions:
   contents: read
 jobs:
@@ -14,6 +17,7 @@ jobs:
     env:
       AWIN_FEED_KEY: ${{ secrets.AWIN_FEED_KEY }}
       TERMO: ${{ inputs.termo }}
+      LOJA: ${{ inputs.loja }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
