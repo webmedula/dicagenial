@@ -11,6 +11,8 @@ on:
   push:
     branches: ["claude/**"]
     paths: ["robo/video.js", "robo/video/**", ".github/workflows/video.yml"]
+permissions:
+  contents: write
 jobs:
   video:
     runs-on: ubuntu-latest
@@ -31,3 +33,11 @@ jobs:
           name: videos
           path: dist-videos/
           retention-days: 14
+      - name: Amostras no próprio branch (só no teste de um branch claude/, para conferir o estilo)
+        if: github.event_name == 'push'
+        run: |
+          rm -rf amostras-video && cp -r dist-videos amostras-video
+          git config user.name "robo-dicagenial"
+          git config user.email "robo@users.noreply.github.com"
+          git add -f amostras-video
+          git diff --cached --quiet || (git commit -m "video: amostras" && git push)
