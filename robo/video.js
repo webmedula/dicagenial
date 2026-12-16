@@ -61,7 +61,7 @@ function quadro(t, d) {
   const c2 = saida3(fase(t, 3.2, 0.7)), c3 = saida3(fase(t, 9.2, 0.6)), c4 = saida3(fase(t, 12.6, 0.6));
 
   // Fundo: claro, com faixa azul no alto que encolhe na cena 2 e volta a encher na cena 4.
-  const faixa = 980 - 640 * c2 + 0 * c3 + (A - 340) * c4;
+  const faixa = 980 - 640 * c2 + 420 * c3 + (A + 100 - 760) * c4;
   g.push(`<rect width="${L}" height="${A}" fill="${COR.fundo}"/>`);
   g.push(`<path d="M0 0H${L}V${faixa - 60}Q${L / 2} ${faixa + 60} 0 ${faixa - 60}Z" fill="${COR.azul}"/>`);
   g.push(`<circle cx="${L - 80 + 40 * Math.sin(t / 2)}" cy="${180 + 30 * Math.cos(t / 2.5)}" r="260" fill="#FFFFFF" opacity="0.06"/>`);
@@ -75,8 +75,9 @@ function quadro(t, d) {
   const lado = 800 * s, op = lim(fase(t, 0.1, 0.4)) * (1 - c3);
   if (op > 0) {
     g.push(`<g opacity="${op.toFixed(3)}"><rect x="${fx - lado / 2}" y="${fy - lado / 2 + 18}" width="${lado}" height="${lado}" rx="${56 * s}" fill="#0B1F45" opacity="0.10"/>`
-      + `<rect x="${fx - lado / 2}" y="${fy - lado / 2}" width="${lado}" height="${lado}" rx="${56 * s}" fill="#FFFFFF"/>`
-      + `<image href="${d.foto}" x="${fx - lado * 0.45}" y="${fy - lado * 0.45}" width="${lado * 0.9}" height="${lado * 0.9}" preserveAspectRatio="xMidYMid meet"/></g>`);
+      + `<clipPath id="cf"><rect x="${fx - lado / 2}" y="${fy - lado / 2}" width="${lado}" height="${lado}" rx="${56 * s}"/></clipPath>`
+      + `<rect x="${fx - lado / 2}" y="${fy - lado / 2}" width="${lado}" height="${lado}" rx="${56 * s}" fill="${d.fundoFoto}"/>`
+      + `<image href="${d.foto}" clip-path="url(#cf)" x="${fx - lado / 2}" y="${fy - lado / 2}" width="${lado}" height="${lado}" preserveAspectRatio="xMidYMid meet"/></g>`);
   }
 
   // Cena 1: selo, nome e pergunta.
@@ -180,7 +181,10 @@ async function fotoBase64(url, tmp) {
   const ent = path.join(tmp, 'foto-orig'), sai = path.join(tmp, 'foto.jpg');
   fs.writeFileSync(ent, buf);
   execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', ent, '-vf', 'scale=760:760:force_original_aspect_ratio=decrease:flags=lanczos', '-q:v', '3', sai]);
-  return 'data:image/jpeg;base64,' + fs.readFileSync(sai).toString('base64');
+  // Cor do canto da foto, para o cartão continuar o fundo dela (a Nike usa cinza-claro, outras lojas branco).
+  const px = execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-i', sai, '-vf', 'crop=4:4:2:2,scale=1:1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-']);
+  const fundo = '#' + [...px.subarray(0, 3)].map(v => v.toString(16).padStart(2, '0')).join('');
+  return { foto: 'data:image/jpeg;base64,' + fs.readFileSync(sai).toString('base64'), fundo };
 }
 
 function dadosDe(p) {
@@ -212,7 +216,7 @@ async function gerar(p) {
   const d = dadosDe(p);
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'video-'));
   try {
-    d.foto = await fotoBase64(d.imagem, tmp);
+    ({ foto: d.foto, fundo: d.fundoFoto } = await fotoBase64(d.imagem, tmp));
     const total = FPS * DUR;
     for (let i = 0; i < total; i++) fs.writeFileSync(path.join(tmp, `q${String(i).padStart(4, '0')}.svg`), quadro(i / FPS, d));
     fs.mkdirSync(SAIDA, { recursive: true });
