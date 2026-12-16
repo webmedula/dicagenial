@@ -19,7 +19,7 @@ const LOJA = { shopee: 'Shopee', mercadolivre: 'Mercado Livre', amazon: 'Amazon'
 const args = process.argv.slice(2);
 const iSaida = args.indexOf('--saida');
 const SAIDA = iSaida >= 0 ? path.resolve(args[iSaida + 1]) : caminho('dist-videos');
-const pedidos = args.filter((a, i) => !a.startsWith('--') && i !== iSaida + 1).join(',').split(',').filter(Boolean);
+const pedidos = args.filter((a, i) => !a.startsWith('--') && (iSaida < 0 || i !== iSaida + 1)).join(',').split(',').filter(Boolean);
 
 const cfg = config();
 const produtos = lerJson(caminho('data/produtos-site.json'), []);
@@ -228,11 +228,11 @@ async function gerar(p) {
   } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 }
 
-let falhas = 0;
+let falhas = 0, feitos = 0;
 for (const slug of slugs) {
   const p = produtos.find(x => x.slug === slug);
   if (!p) { console.warn(`! ${slug}: não está em data/produtos-site.json`); falhas++; continue; }
-  try { await gerar(p); } catch (e) { console.warn(`! ${slug}: ${e.message}`); falhas++; }
+  try { await gerar(p); feitos++; } catch (e) { console.warn(`! ${slug}: ${e.message}`); falhas++; }
 }
 if (!slugs.length) console.log('Nenhum vídeo para gerar (fila social vazia).');
-if (falhas) process.exitCode = 1;
+if (falhas && !feitos) process.exitCode = 1;
