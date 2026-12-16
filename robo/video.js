@@ -11,6 +11,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { caminho, config, lerJson, lerConteudo } from './util.js';
 import { LOJAS_AWIN } from './lojas/awin.js';
+import { trilha } from './video/trilha.js';
 
 const L = 1080, A = 1920, FPS = 30, DUR = 15;
 const COR = { azul: '#1A6FD6', azulEsc: '#1257AD', laranja: '#F7941D', tinta: '#101A33', suave: '#55607A', fundo: '#F4F6FB', linha: '#DBE1EE', verde: '#0B7A4B', vermelho: '#B93815' };
@@ -221,9 +222,10 @@ async function gerar(p) {
     for (let i = 0; i < total; i++) fs.writeFileSync(path.join(tmp, `q${String(i).padStart(4, '0')}.svg`), quadro(i / FPS, d));
     fs.mkdirSync(SAIDA, { recursive: true });
     const mp4 = path.join(SAIDA, `${p.slug}.mp4`);
+    fs.writeFileSync(path.join(tmp, 'trilha.wav'), trilha(DUR, p.slug));
     execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-framerate', String(FPS), '-i', path.join(tmp, 'q%04d.svg'),
-      '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest',
-      '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '96k', mp4]);
+      '-i', path.join(tmp, 'trilha.wav'), '-shortest',
+      '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '128k', mp4]);
     // Capa (quadro da nota e preço) para o Pinterest e a prévia do Reels.
     fs.writeFileSync(path.join(tmp, 'capa.svg'), quadro(11.4, d));
     execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(tmp, 'capa.svg'), '-q:v', '2', path.join(SAIDA, `${p.slug}-capa.jpg`)]);
