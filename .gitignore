@@ -3,3 +3,4 @@ node_modules/
 .env
 data/produtos-site.json
 data/fila-social.json
+dist-videos/
