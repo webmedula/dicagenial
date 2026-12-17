@@ -16,6 +16,8 @@ posts das redes. Só precisa do Node 22, sem dependências.
 | `robo/atualizar.js` | Consulta as lojas e grava `data/precos.json` (com histórico). |
 | `robo/gerar.js` | Gera o site em `dist/`. |
 | `robo/social.js` | Monta `data/fila-social.json` (review novo ou queda de 10%+) e envia ao webhook. |
+| `robo/video.js` | Vídeo vertical de 15 s por review (foto, prós, nota, preço, trilha própria) em `dist-videos/`. |
+| `robo/postar.js` | Gera o vídeo do dia e agenda no Postiz (Instagram e Pinterest). Ajustes em `postiz` no `site.config.json`. |
 | `.github/workflows/robo.yml` | Confere os preços a cada 6 horas e faz commit em `data/`. O Cloudflare Pages publica a cada commit (comando `node robo/gerar.js`, pasta `dist`). |
 
 ## Escrever um review
@@ -44,7 +46,7 @@ npm run tudo   # produção: precisa dos segredos abaixo
 ```
 
 Segredos: `SHOPEE_APP_ID`, `SHOPEE_SECRET`, `ML_CLIENT_ID`, `ML_CLIENT_SECRET`,
-`SOCIAL_WEBHOOK_URL`, `ALIEXPRESS_APP_KEY`, `ALIEXPRESS_APP_SECRET`, `ALIEXPRESS_ACCESS_TOKEN`.
+`SOCIAL_WEBHOOK_URL`, `POSTIZ_URL`, `POSTIZ_API_KEY`, `ALIEXPRESS_APP_KEY`, `ALIEXPRESS_APP_SECRET`, `ALIEXPRESS_ACCESS_TOKEN`.
 
 Token do AliExpress: rode `node robo/aliexpress-token.js` no seu computador (ele explica os passos) e
 guarde o resultado direto nos Secrets do GitHub. Quando o token vencer, o robô avisa no log.
