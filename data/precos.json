@@ -188,7 +188,7 @@
     "linkGerado": "https://s.shopee.com.br/4fycfsAwrQ",
     "achado": "Fone de Ouvido JBL Wave Buds 2 Azul - JBLWBUDS2BLU | loja: TNTinfoLoja | i.344381236.55307381455",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-18T22:13:12.678Z",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -212,7 +212,7 @@
     "linkGerado": "https://s.shopee.com.br/AAJZDz7bom",
     "achado": "Fone de Ouvido JBL Tune 780NC Bluetooth 6.0 Over-Ear com Cancelamento de Ruído ANC Adaptativo Pure Bass 76h | loja: HJ Magazine | i.839060049.46167716149",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-18T22:13:12.678Z",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
     "precoAnterior": 489.9,
     "historico": [
       {
@@ -764,7 +764,7 @@
     "disponivel": false,
     "achado": "nada com \"duramosl2\" em 0 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-18T22:13:12.678Z",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -772,7 +772,7 @@
     "disponivel": false,
     "achado": "nada com \"runfalcon5\" em 2 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-18T22:13:12.678Z",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -804,7 +804,7 @@
     "disponivel": false,
     "achado": "nada com \"cloudiiiswireless\" em 12 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-18T22:13:12.678Z",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -834,7 +834,9 @@
         "em": "2026-12-17T00:23:06.946Z",
         "preco": 1399.99
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-18T23:20:33.416Z"
   },
   "redragon-zeus-pro@amazon": {
     "historico": [],
@@ -851,7 +853,7 @@
     "linkGerado": "https://s.shopee.com.br/9V3sQtg76M",
     "achado": "Headset Gamer Redragon Zeus Pro, Wireless, 7.1 Surround, Drivers 53mm, Preto, H510-PRO | loja: Pichau | i.627750190.22297726167",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-18T22:13:12.678Z",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -868,7 +870,7 @@
     "disponivel": false,
     "achado": "nada com \"voidwirelessv2\" em 2 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-18T22:13:12.678Z",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -1146,5 +1148,141 @@
   "on-cloudmonster-2@amazon": {
     "historico": [],
     "loja": "amazon"
+  },
+  "adidas-duramo-sl-2@adidas": {
+    "disponivel": true,
+    "preco": 429.99,
+    "precoDe": null,
+    "imagem": "https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/26783089f2f746baac819a50bb3cc6d7_faec/Tenis_Corrida_Duramo_SL_2_Preto_IH8218_db01_00_standard.tiff.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46385841586&a=3188507&m=79926",
+    "achado": "Tênis Corrida Duramo SL 2 Homem adidas | 72 variações",
+    "loja": "adidas",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:20:33.416Z",
+        "preco": 429.99
+      }
+    ]
+  },
+  "adidas-runfalcon-5@adidas": {
+    "disponivel": true,
+    "preco": 449.99,
+    "precoDe": null,
+    "imagem": "https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/211ac4a4e1b049858c0193c6822ac362_9366/Tenis_Corrida_Runfalcon_5_Branco_JI0872_01_00_standard.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=45145362525&a=3188507&m=79926",
+    "achado": "Tênis Corrida Runfalcon 5 Homem adidas | 4 variações",
+    "loja": "adidas",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:20:33.416Z",
+        "preco": 449.99
+      }
+    ]
+  },
+  "jbl-wave-buds-2@kabum": {
+    "disponivel": true,
+    "preco": 279.9,
+    "precoDe": null,
+    "imagem": "https://images4.kabum.com.br/produtos/fotos/690304/fone-de-ouvido-jbl-wave-buds-2-cancelamento-de-ruido-bateria-ate-40-horas-bluetooth-5-3-conexao-multipontos-ip54-branco-jblwbuds2wht_1735313730_g.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=45789531618&a=3188507&m=17729",
+    "achado": "Fone de Ouvido TWS JBL Wave Buds 2, Cancelamento de Ruído, Bateria 40h, Branco - JBLWBUDS2WHT | 2 variações",
+    "loja": "kabum",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:20:33.416Z",
+        "preco": 279.9
+      }
+    ]
+  },
+  "jbl-tune-780nc@kabum": {
+    "disponivel": true,
+    "preco": 429.9,
+    "precoDe": null,
+    "imagem": "https://images6.kabum.com.br/produtos/fotos/1004906/fone-de-ouvido-jbl-tune-780nc-over-ear-bluetooth-cancelamento-de-ruido-anc-branco-jblt780ncwhtbr_1779797380_g.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=45046257813&a=3188507&m=17729",
+    "achado": "Fone de Ouvido Over-Ear JBL Tune 780NC, Bluetooth com Cancelamento de Ruído ANC, Branco - JBLT780NCWHTBR | 1 variações",
+    "loja": "kabum",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:20:33.416Z",
+        "preco": 429.9
+      }
+    ]
+  },
+  "hyperx-cloud-iii-s-wireless@kabum": {
+    "disponivel": true,
+    "preco": 799.99,
+    "precoDe": null,
+    "imagem": "https://images4.kabum.com.br/produtos/fotos/1023164/headset-gamer-sem-fio-hyperx-cloud-iii-s-dts-headphone-x-bateria-ate-120h-preto-e-vermelho-a59z0aa_1782132691_g.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46263332805&a=3188507&m=17729",
+    "achado": "Headset Gamer Sem Fio HyperX Cloud III S, DTS Headphone:X, Bateria até 120h, Preto e Vermelho - A59Z0AA | 2 variações",
+    "loja": "kabum",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:20:33.416Z",
+        "preco": 799.99
+      }
+    ]
+  },
+  "logitech-g-pro-x-2-lightspeed@kabum": {
+    "disponivel": true,
+    "preco": 1179.9,
+    "precoDe": null,
+    "imagem": "https://images3.kabum.com.br/produtos/fotos/495543/headset-gamer-sem-fio-logitech-g-pro-x-2-lightspeed-driver-50mm-bluetooth-usb-e-3-5mm-para-pc-playstation-e-switch-rosa-magenta-981-001274_1779394869_g.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=44733301498&a=3188507&m=17729",
+    "achado": "Headset Gamer Sem Fio Logitech G Pro X 2 Lightspeed, Driver 50mm, Bluetooth, USB e 3.5mm, para PC, Playstation e Switch, Rosa Magenta - 981-001274 | 5 variações",
+    "loja": "kabum",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:20:33.416Z",
+        "preco": 1179.9
+      }
+    ]
+  },
+  "redragon-zeus-pro@kabum": {
+    "disponivel": true,
+    "preco": 483.99,
+    "precoDe": null,
+    "imagem": "https://images6.kabum.com.br/produtos/fotos/508106/headset-gamer-redragon-zeus-pro-preto-h510-pro_1700743328_g.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=42378909384&a=3188507&m=17729",
+    "achado": "Headset Gamer Sem Fio Redragon Zeus Pro, 7.1, Driver 53mm, Bluetooth, Preto - H510-PRO | 1 variações",
+    "loja": "kabum",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:20:33.416Z",
+        "preco": 483.99
+      }
+    ]
+  },
+  "corsair-void-wireless-v2@kabum": {
+    "disponivel": true,
+    "preco": 649.99,
+    "precoDe": null,
+    "imagem": "https://images5.kabum.com.br/produtos/fotos/728815/headset-gamer-sem-fio-corsair-void-wireless-v2-rgb-bluetooth-dolby-atmos-carbon-ca-9011379-ww_1756493328_g.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46479053346&a=3188507&m=17729",
+    "achado": "Headset Gamer Sem Fio Corsair Void Wireless V2, RGB, Bluetooth, Dolby Atmos, Carbon - CA-9011379-WW | 1 variações",
+    "loja": "kabum",
+    "atualizadoEm": "2026-12-18T23:20:33.416Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:20:33.416Z",
+        "preco": 649.99
+      }
+    ]
   }
 }
