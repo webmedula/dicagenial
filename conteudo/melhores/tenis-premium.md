@@ -1,12 +1,14 @@
 titulo: Os melhores tênis de corrida premium de 2027
 categoria: tenis-premium
-resumo: Para quem já corre com frequência e quer mais conforto em treinos longos: quatro tênis de muito amortecimento, comparados pelos testes de laboratório.
-atualizado: 2026-12-15
+resumo: Para quem já corre com frequência e quer mais conforto em treinos longos: seis tênis de treino, comparados pelos testes de laboratório.
+atualizado: 2026-12-18
 produtos:
 - asics-novablast-5 | Melhor no geral
 - asics-gel-cumulus-27 | Mais estável e durável
 - new-balance-1080-v14 | Mais macio
 - on-cloudmonster-2 | Melhor para pé largo
+- adidas-adizero-evo-sl | Mais leve e rápido
+- adidas-supernova-rise-3 | Melhor aderência
 comparar:
 - Peso
 - Entressola
