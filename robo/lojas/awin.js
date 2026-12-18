@@ -6,7 +6,7 @@
 //   As palavras e os obrigatórios precisam estar todos no nome do produto. Vale o menor preço em estoque.
 import zlib from 'node:zlib';
 
-export const LOJAS_AWIN = { nike: { id: '17652', nome: 'Nike' }, lauri: { id: '118977', nome: 'Lauri Esporte' } };
+export const LOJAS_AWIN = { nike: { id: '17652', nome: 'Nike' }, lauri: { id: '118977', nome: 'Lauri Esporte' }, adidas: { id: '79926', nome: 'adidas' }, kabum: { id: '17729', nome: 'KaBuM!' } };
 const BASE = 'https://productdata.awin.com/datafeed';
 const COLUNAS = 'aw_deep_link,product_name,merchant_product_id,merchant_image_url,search_price,rrp_price,product_price_old,currency,in_stock,merchant_category';
 const chave = () => (process.env.AWIN_FEED_KEY || '').trim();
