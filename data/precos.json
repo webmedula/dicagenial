@@ -1284,5 +1284,131 @@
         "preco": 649.99
       }
     ]
+  },
+  "adidas-adizero-evo-sl@adidas": {
+    "disponivel": true,
+    "preco": 1099.99,
+    "precoDe": null,
+    "imagem": "https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/28632fad868e474790b4ed903712b8ff_9366/Tenis_Adizero_EVO_SL_Azul_KH9579_01_00_standard.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=45848950539&a=3188507&m=79926",
+    "achado": "Tênis Adizero EVO SL Homem adidas | 99 variações",
+    "loja": "adidas",
+    "atualizadoEm": "2026-12-18T23:27:37.195Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:27:37.195Z",
+        "preco": 1099.99
+      }
+    ]
+  },
+  "adidas-adizero-sl-2@adidas": {
+    "disponivel": true,
+    "preco": 799.99,
+    "precoDe": null,
+    "imagem": "https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/514f1f5ee85a4b0f8d11b08ad3c8d563_faec/Tenis_Adizero_SL_2_Cinza_KI3244_db01_00_standard.tiff.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46385830202&a=3188507&m=79926",
+    "achado": "Tênis Adizero SL 2 Homem adidas | 21 variações",
+    "loja": "adidas",
+    "atualizadoEm": "2026-12-18T23:27:37.195Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:27:37.195Z",
+        "preco": 799.99
+      }
+    ]
+  },
+  "adidas-supernova-rise-3@adidas": {
+    "disponivel": true,
+    "preco": 1099.99,
+    "precoDe": null,
+    "imagem": "https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/9e566cf57c4d448caff75d13dfa1d9c7_9366/TENIS_CORRIDA_SUPERNOVA_RISE_3_Branco_JP8681_01_00_standard.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46385858142&a=3188507&m=79926",
+    "achado": "Tênis Corrida Supernova Rise 3 Homem adidas | 38 variações",
+    "loja": "adidas",
+    "atualizadoEm": "2026-12-18T23:27:37.195Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:27:37.195Z",
+        "preco": 1099.99
+      }
+    ]
+  },
+  "adidas-adizero-evo-sl@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "adidas-adizero-sl-2@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "adidas-supernova-rise-3@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "jbl-tune-buds-2@kabum": {
+    "disponivel": true,
+    "preco": 449.9,
+    "precoDe": null,
+    "imagem": "https://images1.kabum.com.br/produtos/fotos/876281/fone-de-ouvido-bluetooth-sem-fio-tune-buds-2-jbl-branco-28913851_1751286766_g.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=41724517418&a=3188507&m=17729",
+    "achado": "Fone de Ouvido TWS JBL Tune Buds 2, Bluetooth 5.3, Cancelamento de Ruído, Branco - 28913851 | 1 variações",
+    "loja": "kabum",
+    "atualizadoEm": "2026-12-18T23:27:37.195Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:27:37.195Z",
+        "preco": 449.9
+      }
+    ]
+  },
+  "jbl-live-beam-4@kabum": {
+    "disponivel": true,
+    "preco": 899.9,
+    "precoDe": null,
+    "imagem": "https://images7.kabum.com.br/produtos/fotos/1060747/fone-de-ouvido-sem-fio-jbl-live-beam-4-true-wireless-bluetooth-recarregavel-resistente-a-agua-preto-jbllivebeam4blkbr2_1787859474_g.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=45802594878&a=3188507&m=17729",
+    "achado": "Fone de Ouvido Sem Fio JBL Live Beam 4, True Wireless, Bluetooth, Recarregável, Resistente à Água, Preto - JBLLIVEBEAM4BLKBR2 | 2 variações",
+    "loja": "kabum",
+    "atualizadoEm": "2026-12-18T23:27:37.195Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:27:37.195Z",
+        "preco": 899.9
+      }
+    ]
+  },
+  "jbl-endurance-peak-4@kabum": {
+    "disponivel": true,
+    "preco": 689.9,
+    "precoDe": null,
+    "imagem": "https://images0.kabum.com.br/produtos/fotos/1004890/fone-de-ouvido-jbl-endurance-peak-4-tws-bluetooth-a-prova-d-agua-branco-jblendupeak4whtbr_1779727220_g.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46455452653&a=3188507&m=17729",
+    "achado": "Fone de Ouvido Esportivo TWS JBL Endurance Peak 4, Bluetooth, À Prova D'água, Branco - JBLENDUPEAK4WHTBR2 | 1 variações",
+    "loja": "kabum",
+    "atualizadoEm": "2026-12-18T23:27:37.195Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-18T23:27:37.195Z",
+        "preco": 689.9
+      }
+    ]
+  },
+  "jbl-tune-buds-2@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "jbl-live-beam-4@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "jbl-endurance-peak-4@amazon": {
+    "historico": [],
+    "loja": "amazon"
   }
 }
