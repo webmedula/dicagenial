@@ -1,0 +1,30 @@
+# Vídeos curtos verticais dos reviews (Reels, TikTok, Shorts, Pinterest). Gera MP4 + capa + legenda
+# e guarda como "artifact" do GitHub (aba Actions > execução > Artifacts), por 14 dias.
+# Disparo manual com os slugs dos reviews. A postagem diária fica no robo.yml (robo/postar.js).
+name: video
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: "Reviews separados por vírgula (vazio = fila social: review novo ou queda de preço)"
+        required: false
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Fontes da marca para o desenho dos quadros
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          mkdir -p ~/.local/share/fonts && cp robo/video/fontes/*.ttf ~/.local/share/fonts/ && fc-cache -f
+      - name: Dados do site
+        run: node robo/gerar.js && node robo/social.js --simular
+      - name: Gerar vídeos
+        run: node robo/video.js "${{ inputs.slugs }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: videos
+          path: dist-videos/
+          retention-days: 14
