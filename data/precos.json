@@ -14,7 +14,7 @@
     "linkGerado": "https://s.shopee.com.br/3VmkUOP5aO",
     "achado": "Air Fryer Philips Walita Série 1000 NA130/ 00 com Timer 6, 2L | loja: Magalu | i.1929663743.58219289376",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 374.72,
     "historico": [
       {
@@ -46,7 +46,7 @@
     "linkGerado": "https://s.shopee.com.br/6L6vrbae2Y",
     "achado": "Air Fryer Mondial Family AFN-40-BI Preto e Inox 4L com Timer | loja: Magalu | i.1929663743.58272922253",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 279.05,
     "historico": [
       {
@@ -86,7 +86,7 @@
     "linkGerado": "https://s.shopee.com.br/7pvhpbhAV4",
     "achado": "Air Fryer Mondial Forno Oven AFON-12L-BI Preto e Inox 12L | loja: Magalu | i.1929663743.58219288599",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 547.47,
     "historico": [
       {
@@ -141,7 +141,9 @@
         "em": "2026-12-13T04:20:24.107Z",
         "preco": 591.9
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-20T19:25:10.266Z"
   },
   "soundcore-p40i@amazon": {
     "historico": [],
@@ -154,11 +156,11 @@
     "precoDe": 625.79,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mverpdkgpddvb8",
     "nota": 4.9,
-    "vendidos": 147,
+    "vendidos": 154,
     "linkGerado": "https://s.shopee.com.br/7VItFmn8Fq",
     "achado": "soundcore P40i da Anker, Fone de Ouvido Bluetooth 5.3 ANC Adaptativo, 60H | loja: Anker Loja Oficial | i.1937528299.58271777958",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 269.09,
     "historico": [
       {
@@ -207,7 +209,7 @@
       }
     ],
     "erro": "error [10000]: System Error",
-    "tentativaEm": "2026-12-20T12:39:49.358Z"
+    "tentativaEm": "2026-12-20T19:25:10.266Z"
   },
   "jbl-tune-780nc@amazon": {
     "historico": [],
@@ -224,7 +226,7 @@
     "linkGerado": "https://s.shopee.com.br/3g6AgnQQm7",
     "achado": "Fone de Ouvido JBL Tune 780NC Bluetooth 6.0 Over-Ear com Cancelamento de Ruído ANC Adaptativo Pure Bass 76h | loja: HJ Magazine | i.839060049.46167716149",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 489.9,
     "historico": [
       {
@@ -303,7 +305,9 @@
         "em": "2026-12-18T09:52:23.338Z",
         "preco": 229.9
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-20T19:25:10.266Z"
   },
   "oster-1400-full-oliq610@amazon": {
     "historico": [],
@@ -311,7 +315,7 @@
   },
   "oster-1400-full-oliq610@shopee": {
     "disponivel": true,
-    "preco": 192.56,
+    "preco": 171.69,
     "precoAte": null,
     "precoDe": null,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259n-mtpppm5ojrwl9f",
@@ -320,8 +324,8 @@
     "linkGerado": "https://s.shopee.com.br/5AuyTZXzpq",
     "achado": "Liquidificador Oster 1400 Full OLIQ610 Preto | loja: Magalu | i.1929663743.58219288665",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
-    "precoAnterior": 171.69,
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
+    "precoAnterior": 192.56,
     "historico": [
       {
         "em": "2026-12-12T02:55:57.353Z",
@@ -342,6 +346,10 @@
       {
         "em": "2026-12-16T06:00:29.545Z",
         "preco": 192.56
+      },
+      {
+        "em": "2026-12-20T19:25:10.266Z",
+        "preco": 171.69
       }
     ]
   },
@@ -360,7 +368,7 @@
     "linkGerado": "https://s.shopee.com.br/3Vmifebftq",
     "achado": "Liquidificador Philco 1200W 3L 12 Velocidades Vermelho PH900 | loja: Philco Oficial | i.811034337.22230470410",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 138.51,
     "historico": [
       {
@@ -388,11 +396,11 @@
     "precoDe": null,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g8-mfmr39r7nv2i6b",
     "nota": 4.9,
-    "vendidos": 65,
+    "vendidos": 60,
     "linkGerado": "https://s.shopee.com.br/8Ks0FOzTBn",
     "achado": "Liquidificador Easy Power Mondial Branco 550W L-550-W | loja: Mercado Fácil | i.1062544851.20998962228",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 124.9,
     "historico": [
       {
@@ -417,10 +425,10 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mvcvygqfsow0fc",
     "nota": 5,
     "vendidos": 37,
-    "linkGerado": "https://s.shopee.com.br/3Vmfljtzqi",
+    "linkGerado": "https://s.shopee.com.br/3LTKkBUsq1",
     "achado": "AMAZFIT BIP 6 | Smartwatch | Tela AMOLED 1,97\" | GPS | 140+ Modos Esportivos | Bateria até 14 Dias | loja: AMAZFIT_OFICIAL | i.1818766636.22894999965",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T05:21:48.591Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 699,
     "historico": [
       {
@@ -447,9 +455,7 @@
         "em": "2026-12-18T09:52:23.338Z",
         "preco": 629
       }
-    ],
-    "erro": "error [10000]: System Error",
-    "tentativaEm": "2026-12-20T12:39:49.358Z"
+    ]
   },
   "redmi-watch-5-active@amazon": {
     "historico": [],
@@ -466,7 +472,7 @@
     "linkGerado": "https://s.shopee.com.br/8fUqe4NO5b",
     "achado": "Relógio Inteligente Smartwatch Xiaomi Redmi Watch 5 Active Hyperos Global Original Preto | loja: LOJAS MINEIRAS  LOJA OFICIAL  | i.337570318.22098880655",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 325.89,
     "historico": [
       {
@@ -494,7 +500,7 @@
     "linkGerado": "https://s.shopee.com.br/60U5TAtT8M",
     "achado": "Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite | loja: Mega Byte Magazine | i.1085831546.28989018404",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 199.85,
     "historico": [
       {
@@ -535,7 +541,7 @@
     "disponivel": false,
     "achado": "nada com \"band11pro\" em 50 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -554,7 +560,7 @@
     "linkGerado": "https://s.shopee.com.br/30qTtg91Wv",
     "achado": "Secador Taiff Tourmaline Ion Cerâmica 127V 2100W | loja: Lojas REDE | i.683941545.11098381324",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -601,7 +607,9 @@
         "em": "2026-12-18T09:52:23.338Z",
         "preco": 256.99
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-20T19:25:10.266Z"
   },
   "mondial-golden-rose-travel@amazon": {
     "historico": [],
@@ -633,7 +641,9 @@
         "em": "2026-12-18T22:13:12.678Z",
         "preco": 90.99
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-20T19:25:10.266Z"
   },
   "philips-oneblade-qp2724@amazon": {
     "historico": [],
@@ -650,7 +660,7 @@
     "linkGerado": "https://s.shopee.com.br/1qeWVcSYxO",
     "achado": "Aparador e raspador OneBlade com 3 pentes, à prova dágua - QP2724/10 Philips | loja: Fast Shop Oficial | i.854082976.58215407274",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 168.9,
     "historico": [
       {
@@ -680,7 +690,7 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgnoxjq82nlwac",
     "achado": "só a foto: Barbeador Elétrico Philips À Prova D´água, Bivolt - S1151/00 - Azul Malibu | loja: LDSMOBILE",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 1139,
     "historico": [
       {
@@ -698,7 +708,7 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mu41u5n3zxmr91",
     "achado": "só a foto: BARBEADOR ELÉTRICO ORIGINAL PHILIPS SHAVER SEM FIO X3021/00 RECARREGÁVEL – 27 LÂMINAS AUTOAFIADORAS, 100% À PROVA D’ÁGUA | loja: P.N.B.H",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -717,7 +727,7 @@
     "linkGerado": "https://s.shopee.com.br/gSZ7WNPBc",
     "achado": "Barbeador Elétrico Mondial Power Shave BE-02 | loja: Magalu | i.1929663743.58219340511",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 126.21,
     "historico": [
       {
@@ -748,7 +758,9 @@
         "em": "2026-12-12T03:15:19.122Z",
         "preco": 399.99
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-20T19:25:10.266Z"
   },
   "olympikus-challenger-5@shopee": {
     "disponivel": true,
@@ -761,7 +773,7 @@
     "linkGerado": "https://s.shopee.com.br/1qeWViM5DZ",
     "achado": "Tênis de Corrida Unissex Confortável Challenger 5 - Olympikus | loja: Tubarão Max | i.1314243679.20298267375",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 199.69,
     "historico": [
       {
@@ -782,7 +794,7 @@
     "disponivel": false,
     "achado": "nada com \"duramosl2\" em 0 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -790,7 +802,7 @@
     "disponivel": false,
     "achado": "nada com \"runfalcon5\" em 2 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -823,7 +835,7 @@
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-muhsvcjd4g7482",
     "achado": "só a foto: Headset HyperX Cloud III S Wireless Bluetooth | loja: Clicou Shops",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -853,7 +865,9 @@
         "em": "2026-12-17T00:23:06.946Z",
         "preco": 1399.99
       }
-    ]
+    ],
+    "erro": "error [10000]: System Error",
+    "tentativaEm": "2026-12-20T19:25:10.266Z"
   },
   "redragon-zeus-pro@amazon": {
     "historico": [],
@@ -870,7 +884,7 @@
     "linkGerado": "https://s.shopee.com.br/2BHMuMsrOE",
     "achado": "Headset Gamer Redragon Zeus Pro, Wireless, 7.1 Surround, Drivers 53mm, Preto, H510-PRO | loja: Pichau | i.627750190.22297726167",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -887,7 +901,7 @@
     "disponivel": false,
     "achado": "nada com \"voidwirelessv2\" em 2 resultados",
     "loja": "shopee",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": []
   },
@@ -897,9 +911,9 @@
     "precoDe": 699.99,
     "imagem": "https://imgnike-a.akamaihd.net/1500x1500/09766415_4f5dc940_1482_463a_be31_12f1d8989e18_bgclean.jpg",
     "linkGerado": "https://www.awin1.com/pclick.php?p=47180144698&a=3188507&m=17652",
-    "achado": "Tênis Nike Winflo 12 Masculino - azul | 10 variações",
+    "achado": "Tênis Nike Winflo 12 Masculino - azul | 9 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -916,7 +930,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=47180144760&a=3188507&m=17652",
     "achado": "Tênis Nike Air Zoom Pegasus 42 Masculino - verde | 17 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -933,7 +947,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=47180142843&a=3188507&m=17652",
     "achado": "Tênis Nike Revolution 8 Masculino - azul | 14 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -950,7 +964,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=47180144825&a=3188507&m=17652",
     "achado": "Tênis Nike Downshifter 14 Masculino - branco | 11 variações",
     "loja": "nike",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1017,7 +1031,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=46566696450&a=3188507&m=118977",
     "achado": "Tênis Olympikus Corre 4 Masculino Preto 39 | 1 variações",
     "loja": "lauri",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1090,7 +1104,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=46566697309&a=3188507&m=118977",
     "achado": "Tênis Asics Novablast 5 Masculino Preto 41 | 1 variações",
     "loja": "lauri",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1107,7 +1121,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=46566696504&a=3188507&m=118977",
     "achado": "Tênis Asics Gel-Cumulus 27 Masculino Cinza 40 | 3 variações",
     "loja": "lauri",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1124,7 +1138,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=42205909474&a=3188507&m=118977",
     "achado": "Tênis New Balance 1080 v14 Masculino Cinza 41 | 1 variações",
     "loja": "lauri",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1141,7 +1155,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=42205908912&a=3188507&m=118977",
     "achado": "Tênis On Running Cloudmonster 2 Masculino Azul 44 | 1 variações",
     "loja": "lauri",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1174,7 +1188,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=46385841586&a=3188507&m=79926",
     "achado": "Tênis Corrida Duramo SL 2 Homem adidas | 70 variações",
     "loja": "adidas",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1191,7 +1205,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=45145362525&a=3188507&m=79926",
     "achado": "Tênis Corrida Runfalcon 5 Homem adidas | 4 variações",
     "loja": "adidas",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1208,7 +1222,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=45789531618&a=3188507&m=17729",
     "achado": "Fone de Ouvido TWS JBL Wave Buds 2, Cancelamento de Ruído, Bateria 40h, Branco - JBLWBUDS2WHT | 2 variações",
     "loja": "kabum",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1225,7 +1239,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=45046257813&a=3188507&m=17729",
     "achado": "Fone de Ouvido Over-Ear JBL Tune 780NC, Bluetooth com Cancelamento de Ruído ANC, Branco - JBLT780NCWHTBR | 1 variações",
     "loja": "kabum",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1242,7 +1256,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=44427902061&a=3188507&m=17729",
     "achado": "Headset Gamer HyperX Cloud III, DTS, Drivers 53mm, USB, PC, PS5, PS4, XBOX Series X/S, Xbox One, Nintendo Switch, Mobile, Preto e Vermelho - 727A9AA | 3 variações",
     "loja": "kabum",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 799.99,
     "historico": [
       {
@@ -1263,7 +1277,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=44733301498&a=3188507&m=17729",
     "achado": "Headset Gamer Sem Fio Logitech G Pro X 2 Lightspeed, Driver 50mm, Bluetooth, USB e 3.5mm, para PC, Playstation e Switch, Rosa Magenta - 981-001274 | 4 variações",
     "loja": "kabum",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1277,7 +1291,7 @@
     "imagem": "https://images6.kabum.com.br/produtos/fotos/508106/headset-gamer-redragon-zeus-pro-preto-h510-pro_1700743328_g.jpg",
     "achado": "nada com \"redragon zeus pro\" no catálogo",
     "loja": "kabum",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": 483.99,
     "historico": [
       {
@@ -1294,7 +1308,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=46479053346&a=3188507&m=17729",
     "achado": "Headset Gamer Sem Fio Corsair Void Wireless V2, RGB, Bluetooth, Dolby Atmos, Carbon - CA-9011379-WW | 1 variações",
     "loja": "kabum",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1311,7 +1325,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=45848950539&a=3188507&m=79926",
     "achado": "Tênis Adizero EVO SL Homem adidas | 96 variações",
     "loja": "adidas",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1325,10 +1339,10 @@
     "preco": 799.99,
     "precoDe": null,
     "imagem": "https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/f9053f64e7824849bbc7def30aa89f39_9366/Tenis_Adizero_SL_2_Azul_KH8849_01_00_standard.jpg",
-    "linkGerado": "https://www.awin1.com/pclick.php?p=46385845483&a=3188507&m=79926",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46385845487&a=3188507&m=79926",
     "achado": "Tênis Adizero SL 2 Homem adidas | 21 variações",
     "loja": "adidas",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1341,11 +1355,11 @@
     "disponivel": true,
     "preco": 1099.99,
     "precoDe": null,
-    "imagem": "https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/df9dc74085754874943b89952a7ae126_9366/TENIS_DE_CORRIDA_SUPERNOVA_RISE_3_Cinza_KK1919_01_00_standard.jpg",
-    "linkGerado": "https://www.awin1.com/pclick.php?p=46385844720&a=3188507&m=79926",
-    "achado": "Tênis DE Corrida Supernova Rise 3 Homem adidas | 40 variações",
+    "imagem": "https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/119692dce7114464a5f43e239973afd4_faec/TENIS_CORRIDA_SUPERNOVA_RISE_3_Verde_KI9227_db01_00_standard.tiff.jpg",
+    "linkGerado": "https://www.awin1.com/pclick.php?p=46385853115&a=3188507&m=79926",
+    "achado": "Tênis Corrida Supernova Rise 3 Homem adidas | 40 variações",
     "loja": "adidas",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1374,7 +1388,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=41724517418&a=3188507&m=17729",
     "achado": "Fone de Ouvido TWS JBL Tune Buds 2, Bluetooth 5.3, Cancelamento de Ruído, Branco - 28913851 | 1 variações",
     "loja": "kabum",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1391,7 +1405,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=45802594878&a=3188507&m=17729",
     "achado": "Fone de Ouvido Sem Fio JBL Live Beam 4, True Wireless, Bluetooth, Recarregável, Resistente à Água, Preto - JBLLIVEBEAM4BLKBR2 | 2 variações",
     "loja": "kabum",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
@@ -1408,7 +1422,7 @@
     "linkGerado": "https://www.awin1.com/pclick.php?p=46455452653&a=3188507&m=17729",
     "achado": "Fone de Ouvido Esportivo TWS JBL Endurance Peak 4, Bluetooth, À Prova D'água, Branco - JBLENDUPEAK4WHTBR2 | 1 variações",
     "loja": "kabum",
-    "atualizadoEm": "2026-12-20T12:39:49.358Z",
+    "atualizadoEm": "2026-12-20T19:25:10.266Z",
     "precoAnterior": null,
     "historico": [
       {
