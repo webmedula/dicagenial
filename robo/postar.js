@@ -28,6 +28,14 @@ async function chamar(metodo, rota, corpo) {
   return txt ? JSON.parse(txt) : {};
 }
 
+// --listar: só testa a chave e mostra os canais do Postiz (não posta nada).
+if (process.argv.includes('--listar')) {
+  const lista = await chamar('GET', '/integrations');
+  for (const c of lista) console.log(`canal: ${c.name} | tipo ${c.identifier} | ${c.disabled ? 'desativado' : 'ativo'}`);
+  console.log(`Postiz respondeu: ${lista.length} canal(is).`);
+  process.exit(0);
+}
+
 // ---------- o que postar ----------
 const produtos = lerJson(caminho('data/produtos-site.json'), []);
 const feitos = lerJson(caminho('data/videos-postados.json'), {});
@@ -38,7 +46,7 @@ const prioridade = [...pedidos, ...(pz.prioridade || [])];
 const pendentes = produtos
   .filter(p => !p.indisponivel && (!feitos[p.slug] || (p.preco && feitos[p.slug].preco && p.preco <= feitos[p.slug].preco * 0.9)))
   .sort((a, b) => (prioridade.includes(a.slug) ? prioridade.indexOf(a.slug) : 1e3) - (prioridade.includes(b.slug) ? prioridade.indexOf(b.slug) : 1e3));
-const vez = pendentes.slice(0, Math.max(0, porDia - jaHoje));
+const vez = process.argv.includes('--so') ? pendentes.filter(p => pedidos.includes(p.slug)) : pendentes.slice(0, Math.max(0, porDia - jaHoje));
 if (!vez.length) { console.log(`Vídeos: nada a postar hoje (${jaHoje} já agendado(s), ${pendentes.length} na fila).`); process.exit(0); }
 
 // Horário: hoje no horário marcado (Brasília, UTC-3) ou, se já passou, daqui a 10 minutos.
