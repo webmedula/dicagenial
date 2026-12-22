@@ -1,4 +1,4 @@
-# Teste do Postiz: confere a chave e lista os canais (acao=listar), ou agenda já o vídeo de um review
+# Teste do Postiz (temporário no push): confere a chave e lista os canais (acao=listar), ou agenda já o vídeo de um review
 # (acao=postar, com o slug). Usa os Secrets POSTIZ_URL e POSTIZ_API_KEY.
 name: postiz-teste
 on:
