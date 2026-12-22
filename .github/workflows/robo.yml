@@ -25,6 +25,8 @@ jobs:
       ALIEXPRESS_ACCESS_TOKEN: ${{ secrets.ALIEXPRESS_ACCESS_TOKEN }}
       AWIN_FEED_KEY: ${{ secrets.AWIN_FEED_KEY }}
       SOCIAL_WEBHOOK_URL: ${{ secrets.SOCIAL_WEBHOOK_URL }}
+      POSTIZ_URL: ${{ secrets.POSTIZ_URL }}
+      POSTIZ_API_KEY: ${{ secrets.POSTIZ_API_KEY }}
       FILTRO: ${{ inputs.filtro }}
     steps:
       - uses: actions/checkout@v4
@@ -36,6 +38,13 @@ jobs:
         run: node robo/gerar.js
       - name: Posts para redes sociais
         run: node robo/social.js
+      - name: Vídeo do dia no Postiz (Instagram, Pinterest)
+        if: env.POSTIZ_API_KEY != ''
+        continue-on-error: true
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null)
+          mkdir -p ~/.local/share/fonts && cp robo/video/fontes/*.ttf ~/.local/share/fonts/ && fc-cache -f
+          node robo/postar.js
       - name: Guardar preços e histórico
         run: |
           git config user.name "robo-dicagenial"

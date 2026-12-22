@@ -12,5 +12,20 @@
     "pinterest": "https://br.pinterest.com/dicagenialsempre/",
     "telegram": "",
     "whatsapp": ""
+  },
+  "postiz": {
+    "horario": "12:00",
+    "videosPorDia": 1,
+    "canais": [
+      "instagram-standalone",
+      "instagram",
+      "pinterest"
+    ],
+    "pinterestPasta": "",
+    "prioridade": [
+      "nike-winflo-12",
+      "nike-pegasus-42",
+      "nike-revolution-8"
+    ]
   }
 }
