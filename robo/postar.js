@@ -51,6 +51,7 @@ if (!vez.length) { console.log(`Vídeos: nada a postar hoje (${jaHoje} já agend
 
 // Horário: hoje no horário marcado (Brasília, UTC-3) ou, se já passou, daqui a 10 minutos.
 function quando(i) {
+  if (process.env.VIDEO_DATA) return new Date(process.env.VIDEO_DATA).toISOString();
   const [h, m] = String(pz.horario || '12:00').split(':').map(Number);
   let d = new Date(`${hojeBR}T${String(h).padStart(2, '0')}:${String(m || 0).padStart(2, '0')}:00-03:00`);
   d = new Date(d.getTime() + i * 3 * 3600e3);
