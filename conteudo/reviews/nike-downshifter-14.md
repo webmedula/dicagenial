@@ -3,7 +3,7 @@ produto: Tênis Nike Downshifter 14
 categoria: tenis-corrida
 nota: 7.2
 resumo: Solado durável, boa aderência e preço baixo, bom para o dia a dia, a academia e caminhadas. Para correr, é pesado, firme e pouco ventilado.
-atualizado: 2026-12-15
+atualizado: 2026-12-22
 testado: nao
 notas:
 - Amortecimento | 6.0
@@ -42,4 +42,4 @@ Com cerca de 315 g, ele é bem mais pesado que a média dos tênis de corrida. A
 
 ## Veredito
 
-Vale como tênis barato e resistente para o dia a dia e a academia. Para começar a correr, o Revolution 8 é a melhor escolha da Nike na mesma faixa de preço.
+Vale como tênis barato e resistente para o dia a dia e a academia. Para começar a correr, o [Revolution 8](/review/nike-revolution-8/) é a melhor escolha da Nike na mesma faixa de preço. Veja outros modelos no [comparativo de tênis de corrida custo-benefício](/melhores/tenis-corrida/).

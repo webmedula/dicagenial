@@ -3,7 +3,7 @@ produto: Tênis Nike Revolution 8
 categoria: tenis-corrida
 nota: 7.8
 resumo: Barato, flexível e estável no calcanhar, bom para começar com corridas curtas e caminhadas. A frente tem pouco amortecimento e o ajuste é estreito.
-atualizado: 2026-12-15
+atualizado: 2026-12-22
 testado: nao
 notas:
 - Amortecimento | 6.5
@@ -30,7 +30,8 @@ ficha:
 - Indicação | Corridas curtas, caminhada e academia
 faq:
 - Serve para correr 10 km? | Dá para correr, mas não é o ideal. As análises apontam que o amortecimento fraco na frente cansa em distâncias maiores.
-- Vale mais que o Downshifter 14? | Para correr, sim. O Revolution 8 é bem mais leve, e o Downshifter faz mais sentido como tênis de uso geral.
+- O Nike Revolution 8 é bom para corrida? | Para começar e para corridas curtas, sim. É leve e estável no calcanhar, mas a frente tem pouco amortecimento.
+- Vale mais que o Downshifter 14? | Para correr, sim. O Revolution 8 é bem mais leve, e o [Downshifter 14](/review/nike-downshifter-14/) faz mais sentido como tênis de uso geral.
 ---
 ## Amortecimento
 
@@ -42,4 +43,4 @@ Com cerca de 265 g, ficou bem mais leve que o Revolution 7. O ajuste é estreito
 
 ## Veredito
 
-Um bom primeiro tênis da Nike para quem vai começar devagar. Quem já corre com frequência deve olhar o Winflo 12, que custa mais, mas amortece muito melhor.
+Um bom primeiro tênis da Nike para quem vai começar devagar. Quem já corre com frequência deve olhar o [Winflo 12](/review/nike-winflo-12/), que custa mais, mas amortece muito melhor. Veja todos no [comparativo de tênis de corrida custo-benefício](/melhores/tenis-corrida/).

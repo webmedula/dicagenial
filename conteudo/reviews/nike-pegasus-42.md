@@ -3,7 +3,7 @@ produto: Tênis Nike Pegasus 42
 categoria: tenis-corrida
 nota: 8.2
 resumo: Firme, estável e resistente, com nova placa Air Zoom de ponta a ponta e forma mais folgada. Ficou um pouco mais pesado e ainda perde em leveza e impulsão para rivais da mesma faixa de preço.
-atualizado: 2026-12-15
+atualizado: 2026-12-22
 testado: nao
 notas:
 - Amortecimento | 7.5
@@ -42,4 +42,4 @@ A forma nova é mais folgada na frente, e há versão larga. O solado de borrach
 
 ## Veredito
 
-É o tênis certo para quem quer um modelo único, durável e estável para treinar todo dia. Quem procura leveza e impulsão vai encontrar mais nisso em rivais com espumas mais modernas, e na própria Nike o Winflo 12 entrega mais maciez por menos.
+É o tênis certo para quem quer um modelo único, durável e estável para treinar todo dia. Quem procura leveza e impulsão vai encontrar mais nisso em rivais com espumas mais modernas, e na própria Nike o [Winflo 12](/review/nike-winflo-12/) entrega mais maciez por menos. Para comparar com modelos de outras marcas, veja os [tênis de corrida premium](/melhores/tenis-premium/).

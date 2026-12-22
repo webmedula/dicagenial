@@ -1,9 +1,9 @@
-titulo: Nike Winflo 12: muito amortecimento por bem menos que um Pegasus
+titulo: Nike Winflo 12 é bom? Muito amortecimento por bem menos que um Pegasus
 produto: Tênis Nike Winflo 12
 categoria: tenis-corrida
 nota: 8.6
 resumo: Espuma macia e alta, pisada estável e bom preço para o que entrega. É pesado e não serve para ritmo forte, mas é um dos melhores tênis de treino diário da Nike.
-atualizado: 2026-12-15
+atualizado: 2026-12-22
 testado: nao
 notas:
 - Amortecimento | 9.0
@@ -30,6 +30,7 @@ ficha:
 - Indicação | Treino diário e longões em ritmo leve
 faq:
 - Serve para iniciantes? | Serve bem. O amortecimento alto e a estabilidade ajudam quem está começando, e o preço é menor que o dos modelos mais conhecidos da Nike.
+- O Winflo 12 é bom para o calor? | O cabedal é bem ventilado, segundo as análises, o que ajuda em dias quentes.
 - Qual a diferença para o Pegasus 42? | O Winflo 12 é mais macio e mais alto. O Pegasus é mais firme e responsivo, e costuma custar mais.
 ---
 ## Amortecimento e estabilidade
@@ -42,4 +43,4 @@ O preço do conforto é o peso: cerca de 300 g, bem acima da média da categoria
 
 ## Veredito
 
-Para quem corre com calma e quer um tênis macio da Nike, o Winflo 12 entrega mais amortecimento que o Pegasus por um preço menor. Só não espere leveza.
+Para quem corre com calma e quer um tênis macio da Nike, o Winflo 12 entrega mais amortecimento que o [Pegasus 42](/review/nike-pegasus-42/) por um preço menor. Só não espere leveza: se o peso incomoda, o [Olympikus Corre 4](/review/olympikus-corre-4/) é bem mais leve. Veja o [comparativo de tênis de corrida custo-benefício](/melhores/tenis-corrida/).
