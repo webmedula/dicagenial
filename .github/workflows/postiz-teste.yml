@@ -1,10 +1,7 @@
-# Teste do Postiz (temporário no push): confere a chave e lista os canais (acao=listar), ou agenda já o vídeo de um review
+# Teste do Postiz: confere a chave e lista os canais (acao=listar), ou agenda já o vídeo de um review
 # (acao=postar, com o slug). Usa os Secrets POSTIZ_URL e POSTIZ_API_KEY.
 name: postiz-teste
 on:
-  push:
-    branches: ["claude/project-thread-mimo2p"]
-    paths: [".github/workflows/postiz-teste.yml"]
   workflow_dispatch:
     inputs:
       acao:
@@ -22,21 +19,20 @@ jobs:
       POSTIZ_URL: ${{ secrets.POSTIZ_URL }}
       POSTIZ_API_KEY: ${{ secrets.POSTIZ_API_KEY }}
       VIDEOS_POR_DIA: "9"
-      VIDEO_DATA: ${{ github.event_name == 'push' && '2026-12-23T12:00:00-03:00' || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Listar canais
-        if: github.event_name == 'workflow_dispatch' && inputs.acao != 'postar'
+        if: inputs.acao != 'postar'
         run: node robo/postar.js --listar
       - name: Postar um vídeo agora
-        if: github.event_name == 'push' || inputs.acao == 'postar'
+        if: inputs.acao == 'postar'
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null)
           mkdir -p ~/.local/share/fonts && cp robo/video/fontes/*.ttf ~/.local/share/fonts/ && fc-cache -f
           node robo/gerar.js >/dev/null
-          node robo/postar.js "${{ inputs.slug || 'nike-winflo-12' }}" --so
+          node robo/postar.js "${{ inputs.slug }}" --so
           git config user.name "robo-dicagenial"
           git config user.email "robo@users.noreply.github.com"
           git add data/videos-postados.json

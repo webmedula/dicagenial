@@ -94,7 +94,7 @@ for (const [i, p] of vez.entries()) {
     }
     if (!posts.length) continue;
     await chamar('POST', '/posts', { type: 'schedule', date: data, shortLink: false, tags: [], posts });
-    feitos[p.slug] = { dia: hojeBR, em: data, preco: p.preco, canais: posts.length };
+    feitos[p.slug] = { dia: new Date(data).toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' }), em: data, preco: p.preco, canais: posts.length };
     gravarJson(caminho('data/videos-postados.json'), feitos);
     console.log(`📲 ${p.slug}: agendado para ${data} em ${posts.length} canal(is)`);
   } catch (e) { console.warn(`! ${p.slug}: ${e.message}`); process.exitCode = 1; }
