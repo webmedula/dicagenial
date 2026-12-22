@@ -1,9 +1,9 @@
-titulo: Olympikus Challenger 5: versátil para corrida curta e academia
+titulo: Olympikus Challenger 5 é bom para corrida? Versátil para corrida curta e academia
 produto: Tênis Olympikus Challenger 5
 categoria: tenis-corrida
 nota: 8.0
 resumo: Tênis de entrada da Olympikus, estável e com boa aderência, para caminhadas e corridas de até 5 km. É mais pesado que os concorrentes.
-atualizado: 2026-12-12
+atualizado: 2026-12-22
 testado: nao
 destaque: nao
 notas:
@@ -27,7 +27,8 @@ ficha:
 - Solado | Borracha Gripper
 - Indicação | Caminhada e corrida de até 5 km
 faq:
-- Posso usar para meia maratona? | Não é o indicado. Para 21 km, o Olympikus Corre 4 é mais adequado.
+- O Olympikus Challenger 5 é bom para corrida? | Para corridas de até 5 km, caminhada e academia, sim. É estável e tem boa aderência, mas pesa cerca de 387 g, o que cansa em distâncias maiores.
+- Posso usar para meia maratona? | Não é o indicado. Para 21 km, o [Olympikus Corre 4](/review/olympikus-corre-4/) é mais adequado.
 ---
 ## Amortecimento e estabilidade
 
@@ -35,4 +36,4 @@ O amortecimento é médio, com boa resposta em corridas curtas. A estabilidade e
 
 ## Veredito
 
-Um tênis para tudo, bom para quem está começando. Quem pretende evoluir na corrida vai sentir o peso.
+Um tênis para tudo, bom para quem está começando. Quem pretende evoluir na corrida vai sentir o peso, e o [Corre 4](/review/olympikus-corre-4/) é o passo seguinte dentro da Olympikus. Veja todos no [comparativo de tênis de corrida custo-benefício](/melhores/tenis-corrida/).

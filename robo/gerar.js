@@ -12,7 +12,7 @@ const DIST = caminho('dist');
 const agora = Date.now();
 // Endereço de teste: com SITE_NOINDEX=1 o Google não indexa o site.
 const NOINDEX = !!process.env.SITE_NOINDEX;
-const LOJA = { shopee: 'Shopee', mercadolivre: 'Mercado Livre', amazon: 'Amazon', aliexpress: 'AliExpress', nike: 'Nike', lauri: 'Lauri Esporte' };
+const LOJA = { shopee: 'Shopee', mercadolivre: 'Mercado Livre', amazon: 'Amazon', aliexpress: 'AliExpress', nike: 'Nike', lauri: 'Lauri Esporte', adidas: 'adidas', kabum: 'KaBuM!' };
 
 const e = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const brl = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
@@ -22,9 +22,11 @@ const diaBr = d => new Date(d + 'T12:00:00Z').toLocaleDateString('pt-BR', { day:
 const pares = l => (l || []).map(x => x.split('|').map(s => s.trim()));
 const abs = u => (u.startsWith('/') ? cfg.url + u : u);
 
-// Markdown mínimo: ## títulos, listas com "- ", **negrito**, parágrafos.
+// Markdown mínimo: ## títulos, listas com "- ", **negrito**, [links internos](/caminho/), parágrafos.
+const inl = s => e(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>');
+// Texto puro (para o JSON-LD): tira os marcadores de negrito e link.
+const puro = s => String(s ?? '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '$1');
 function md(txt) {
-  const inl = s => e(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
   return txt.split(/\n{2,}/).map(b => {
     b = b.trim();
     if (!b) return '';
@@ -82,7 +84,7 @@ const melhores = lerPasta('conteudo/melhores').map(m => {
     if (!r) throw new Error(`Comparativo ${m.slug}: review "${slug}" não existe`);
     return { r, selo };
   });
-  return { ...m, cat, seg, itens, url: `/melhores/${m.slug}/` };
+  return { ...m, cat, seg, itens, faq: pares(m.faq), url: `/melhores/${m.slug}/` };
 });
 
 const temDemo = reviews.some(r => r.of.some(o => o.demo || /EXEMPLO/.test(o.link)));
@@ -145,7 +147,7 @@ ${redes.length ? `<p class="redes">${redes.map(([n, u]) => `<a href="${e(u)}" re
 <nav aria-label="Sobre o site"><h2>${e(cfg.nome)}</h2><ul><li><a href="/como-avaliamos/">Como avaliamos</a></li><li><a href="/sobre/">Sobre e política de afiliados</a></li><li><a href="/privacidade/">Política de privacidade</a></li><li><a href="/termos/">Termos de uso</a></li></ul></nav>
 </div>
 <div class="rod-avisos">
-<p><strong>Aviso de afiliado.</strong> O ${e(cfg.nome)} participa dos programas de afiliados da Amazon, do Mercado Livre, da Shopee, do AliExpress e de lojas da rede Awin, como a Nike. Quando você compra por um link do site, podemos receber uma comissão, sem custo extra para você. Isso não muda as nossas notas. Como associado da Amazon, ganhamos com compras qualificadas.</p>
+<p><strong>Aviso de afiliado.</strong> O ${e(cfg.nome)} participa dos programas de afiliados da Amazon, do Mercado Livre, da Shopee, do AliExpress e de lojas da rede Awin, como Nike, adidas, KaBuM! e Lauri Esporte. Quando você compra por um link do site, podemos receber uma comissão, sem custo extra para você. Isso não muda as nossas notas. Como associado da Amazon, ganhamos com compras qualificadas.</p>
 <p>Preços e disponibilidade são conferidos automaticamente e podem mudar a qualquer momento. Vale sempre o preço mostrado na loja na hora da compra. No AliExpress, o preço mostrado não inclui os impostos de importação, que são cobrados no fechamento da compra.</p>
 <p>© ${ANO} ${e(cfg.nome)}</p>
 </div>
@@ -178,6 +180,10 @@ function cartao(r, i = 9) {
 }
 const grade = lista => `<div class="grade">${lista.map(cartao).join('\n')}</div>`;
 // Comparativo: fotos dos primeiros colocados empilhadas, para a pessoa reconhecer a categoria pelo produto.
+// Perguntas frequentes: a resposta aceita **negrito** e [links internos](/caminho/).
+const faqLd = faq => faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: puro(a) } })) } : [];
+const faqHtml = faq => faq.length ? `<section class="bloco" id="perguntas"><h2>Perguntas frequentes</h2>${faq.map(([q, a]) => `<details><summary>${e(q)}</summary><p>${inl(a)}</p></details>`).join('')}</section>` : '';
 const cartaoComp = m => `<a class="comp" href="${m.url}"><span class="pilha">${m.itens.slice(0, 3).map(i => img(i.r, 96)).join('')}</span><span class="ct"><strong>${e(m.titulo)}</strong><small>${plural(m.itens.length, 'produto comparado', 'produtos comparados')} em ${e(m.seg.nome)}</small></span></a>`;
 
 function ondeComprar(r) {
@@ -259,7 +265,9 @@ ${futuras.length && doSeg.length ? `<p class="vazio">Em breve: ${futuras.map(c =
 
 // ---------- Reviews
 for (const r of reviews) {
+  // Primeiro o comparativo em que o produto aparece, depois os outros do mesmo segmento (ex.: tênis de entrada e premium).
   const comp = melhores.find(m => m.itens.some(i => i.r.slug === r.slug));
+  const compsR = [comp, ...melhores.filter(m => m !== comp && m.seg.slug === r.seg.slug)].filter(Boolean).slice(0, 3);
   const outros = reviews.filter(o => o.cat.slug === r.cat.slug && o.slug !== r.slug).slice(0, 4);
   const produtoLd = { '@context': 'https://schema.org', '@type': 'Product', name: r.produto, description: r.resumo, image: abs(r.imagem),
     review: { '@type': 'Review', author: org, publisher: org, datePublished: r.atualizado, reviewBody: r.resumo,
@@ -269,14 +277,12 @@ for (const r of reviews) {
   const comPreco = r.of.filter(o => o.preco && !o.maisImpostos);
   if (comPreco.length) produtoLd.offers = { '@type': 'AggregateOffer', priceCurrency: 'BRL', offerCount: comPreco.length,
     lowPrice: comPreco[0].preco.toFixed(2), highPrice: comPreco.at(-1).preco.toFixed(2) };
-  const faqLd = r.faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage',
-    mainEntity: r.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } : [];
   const trilha = [['Início', '/'], [r.seg.nome, `/${r.seg.slug}/`], [r.cat.nome, `/${r.seg.slug}/#${r.cat.slug}`], [r.produto]];
   const indice = [['Veredito', '#veredito'], ['Pontos fortes e fracos', '#pros-contras'], r.of.length && ['Onde comprar', '#onde-comprar'],
     r.ficha.length && ['Ficha técnica', '#ficha'], r.faq.length && ['Perguntas', '#perguntas']].filter(Boolean);
   gravar(r.url, pagina({
     titulo: `${r.titulo} | ${cfg.nome}`, descricao: r.resumo, url: r.url, ativo: r.seg.slug, imagem: r.imagem, tipo: 'article',
-    jsonld: [produtoLd, trilhaLd(trilha, r.url)].concat(faqLd),
+    jsonld: [produtoLd, trilhaLd(trilha, r.url)].concat(faqLd(r.faq)),
     // No celular, o botão de compra fica sempre à mão no pé da tela.
     fixa: r.of[0] ? `<div class="fixa"><div class="preco">${r.melhor || r.of[0].maisImpostos ? aPartir(r) : `<span class="de">${e(r.produto)}</span>`}</div>${botao(r.of[0])}</div>` : '',
     corpo: `<article class="review">
@@ -299,8 +305,8 @@ ${r.para_quem || r.nao_para ? `<div class="quem">${r.para_quem ? `<p><b>Para que
 <div class="texto-r">${md(r.corpo)}</div>
 ${ondeComprar(r)}
 ${r.ficha.length ? `<section class="bloco" id="ficha"><h2>Ficha técnica</h2><table class="ficha">${r.ficha.map(([k, v]) => `<tr><th>${e(k)}</th><td>${e(v)}</td></tr>`).join('')}</table></section>` : ''}
-${r.faq.length ? `<section class="bloco" id="perguntas"><h2>Perguntas frequentes</h2>${r.faq.map(([q, a]) => `<details><summary>${e(q)}</summary><p>${e(a)}</p></details>`).join('')}</section>` : ''}
-${comp ? `<section class="bloco"><h2>Compare com os concorrentes</h2><div class="comps">${cartaoComp(comp)}</div></section>` : ''}
+${faqHtml(r.faq)}
+${compsR.length ? `<section class="bloco"><h2>Compare com os concorrentes</h2><div class="comps">${compsR.map(cartaoComp).join('')}</div></section>` : ''}
 </article>
 ${outros.length ? `<section class="faixa"><div class="cab"><h2>Outros reviews de ${e(r.cat.nome)}</h2></div>${grade(outros)}</section>` : ''}`,
   }));
@@ -311,10 +317,11 @@ for (const m of melhores) {
   const chaves = m.comparar || [];
   const val = (r, k) => r.ficha.find(([c]) => c.toLowerCase() === k.toLowerCase())?.[1] || 'n/d';
   const trilha = [['Início', '/'], [m.seg.nome, `/${m.seg.slug}/`], [m.titulo]];
+  const vejaComp = melhores.filter(o => o !== m && o.seg.slug === m.seg.slug);
   gravar(m.url, pagina({
     titulo: `${m.titulo} | ${cfg.nome}`, descricao: m.resumo, url: m.url, ativo: m.seg.slug, imagem: m.itens[0]?.r.imagem, tipo: 'article',
     jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: m.titulo,
-      itemListElement: m.itens.map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.r.produto, url: cfg.url + i.r.url })) }, trilhaLd(trilha, m.url)],
+      itemListElement: m.itens.map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.r.produto, url: cfg.url + i.r.url })) }, trilhaLd(trilha, m.url)].concat(faqLd(m.faq)),
     corpo: `<article class="review">
 ${migalha(trilha)}
 <h1>${e(m.titulo)}</h1>
@@ -335,6 +342,8 @@ ${chaves.map(k => `<tr><th>${e(k)}</th>${m.itens.map(i => `<td>${e(val(i.r, k))}
 <tr><th>Menor preço</th>${m.itens.map(i => `<td>${i.r.melhor ? `<b>${brl(i.r.melhor.preco)}</b><br><small>${i.r.melhor.nomeLoja}</small>` : 'Ver na loja'}</td>`).join('')}</tr>
 </tbody></table></div></section>
 <div class="texto-r">${md(m.corpo)}</div>
+${faqHtml(m.faq)}
+${vejaComp.length ? `<section class="bloco"><h2>Veja também</h2><div class="comps">${vejaComp.map(cartaoComp).join('')}</div></section>` : ''}
 </article>`,
   }));
 }
@@ -385,14 +394,14 @@ institucional('/como-avaliamos/', 'Como avaliamos', `O método do ${cfg.nome} pa
 institucional('/sobre/', 'Sobre e política de afiliados', `Quem faz o ${cfg.nome} e como funcionam os links de afiliado.`, `
 <p>O ${e(cfg.nome)} publica reviews e comparativos para ajudar você a escolher bem e pagar menos.</p>
 <h2>Como ganhamos dinheiro</h2>
-<p>Os botões de compra são links de afiliado da Amazon, do Mercado Livre, da Shopee, do AliExpress e de lojas da rede Awin, como a Nike. Se você comprar por eles, a loja nos paga uma comissão. Você não paga nada a mais por isso. Como associado da Amazon, ganhamos com compras qualificadas.</p>
+<p>Os botões de compra são links de afiliado da Amazon, do Mercado Livre, da Shopee, do AliExpress e de lojas da rede Awin, como Nike, adidas, KaBuM! e Lauri Esporte. Se você comprar por eles, a loja nos paga uma comissão. Você não paga nada a mais por isso. Como associado da Amazon, ganhamos com compras qualificadas.</p>
 <p>No AliExpress, o preço mostrado não inclui os impostos de importação, que são cobrados no fechamento da compra.</p>
 <h2>Fale com a gente</h2>
 <p>Achou um erro em um review ou quer sugerir um produto? Fale ${contato}.</p>
 <h2>Privacidade e termos</h2>
 <p>Este site não pede cadastro. Os detalhes estão na <a href="/privacidade/">Política de privacidade</a> e nos <a href="/termos/">Termos de uso</a>.</p>`);
 
-const LEGAL = '2026-12-14';
+const LEGAL = '2026-12-18';
 institucional('/privacidade/', 'Política de privacidade', `Quais dados o ${cfg.nome} trata, para quê, e quais são os seus direitos pela LGPD.`, `
 <p>Esta política explica, em linguagem direta, quais dados são tratados quando você visita o ${e(cfg.nome)} (${e(cfg.url.replace('https://', ''))}) e o que acontece quando você clica em um link de compra. Ela segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, a LGPD).</p>
 <h2>Resumo</h2>
@@ -405,7 +414,7 @@ institucional('/privacidade/', 'Política de privacidade', `Quais dados o ${cfg.
 <p><strong>Estatísticas de audiência.</strong> Usamos o Cloudflare Web Analytics para saber quais páginas são mais lidas e de onde vêm as visitas. Segundo a Cloudflare, a ferramenta não usa cookies nem armazenamento no seu navegador e não monta perfil individual de visitantes. Vemos apenas números agregados, como total de visitas por página, país, tipo de aparelho e site de origem.</p>
 <p><strong>Imagens de produtos.</strong> Algumas fotos são carregadas diretamente dos servidores das lojas ou dos fabricantes. Para exibir a imagem, seu navegador se conecta a esses servidores, que recebem seu endereço IP, como acontece em qualquer página com conteúdo externo.</p>
 <h2>Links de afiliado e cookies das lojas</h2>
-<p>Os botões de compra são links de afiliado da Amazon, do Mercado Livre, da Shopee, do AliExpress e de lojas da rede Awin, como a Nike. Quando você clica, o endereço leva um código que avisa à loja que a visita veio do ${e(cfg.nome)}. A partir desse momento você está no site da loja, que pode gravar cookies no seu navegador para registrar a indicação e para os próprios fins, conforme a política de privacidade dela.</p>
+<p>Os botões de compra são links de afiliado da Amazon, do Mercado Livre, da Shopee, do AliExpress e de lojas da rede Awin, como Nike, adidas, KaBuM! e Lauri Esporte. Quando você clica, o endereço leva um código que avisa à loja que a visita veio do ${e(cfg.nome)}. A partir desse momento você está no site da loja, que pode gravar cookies no seu navegador para registrar a indicação e para os próprios fins, conforme a política de privacidade dela.</p>
 <p>As lojas nos informam apenas relatórios de vendas e comissões, sem identificar quem comprou. Não recebemos seu nome, endereço ou dados de pagamento.</p>
 <h2>Para que usamos os dados e com qual base legal</h2>
 <ul><li>Entregar e proteger o site: legítimo interesse (art. 7º, IX, da LGPD).</li>
