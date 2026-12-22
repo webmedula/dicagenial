@@ -2,6 +2,9 @@
 # (acao=postar, com o slug). Usa os Secrets POSTIZ_URL e POSTIZ_API_KEY.
 name: postiz-teste
 on:
+  push:
+    branches: ["claude/project-thread-mimo2p"]
+    paths: [".github/workflows/postiz-teste.yml"]
   workflow_dispatch:
     inputs:
       acao:
