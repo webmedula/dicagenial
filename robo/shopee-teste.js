@@ -9,7 +9,7 @@ async function bruto(palavras) {
   const { SHOPEE_APP_ID: id, SHOPEE_SECRET: s } = process.env;
   const sig = crypto.createHash('sha256').update(id + ts + corpo + s).digest('hex');
   const r = await fetch('https://open-api.affiliate.shopee.com.br/graphql', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `SHA256 Credential=${id}, Timestamp=${ts}, Signature=${sig}` }, body: corpo });
-  return (await r.json()).data?.productOfferV2?.nodes || [];
+  const j = await r.json(); if (j.errors) console.log('ERRO', JSON.stringify(j.errors)); return j.data?.productOfferV2?.nodes || [];
 }
 for (const t of termos) {
   console.log(`\n=== ${t}`);

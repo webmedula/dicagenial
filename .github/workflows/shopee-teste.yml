@@ -11,7 +11,7 @@ jobs:
     env:
       SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
       SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
-      TERMOS: "petkit;catit;fonte gato;bebedouro gato;fonte bebedouro inox;xiaomi pet;fonte gato sem fio;petlibro;fonte bebedouro gato filtro"
+      TERMOS: "petkit;catit;xiaomi pet;Xiaomi Smart Pet Fountain;fonte xiaomi gato;petkit fonte;catit fonte;newpet fonte;newpet bebedouro inox;fonte cerâmica gato;bebedouro gato sem fio sensor"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
