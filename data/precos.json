@@ -1509,5 +1509,97 @@
   "jbl-endurance-peak-4@amazon": {
     "historico": [],
     "loja": "amazon"
+  },
+  "xiaomi-smart-pet-fountain-2@shopee": {
+    "disponivel": true,
+    "preco": 679,
+    "precoAte": null,
+    "precoDe": 700,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mo6zr29njjeq46",
+    "nota": 5,
+    "vendidos": null,
+    "linkGerado": "https://s.shopee.com.br/4LLvVp1xDR",
+    "achado": "Bebedouro Automático Xiaomi Smart Pet Fountain 2 com 3L | loja: Rivau BR | i.1360571160.20898320349",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-23T01:37:43.032Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-23T01:37:43.032Z",
+        "preco": 679
+      }
+    ]
+  },
+  "xiaomi-smart-pet-fountain-2@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "newpet-fonte-inox-3-2l-sensor@shopee": {
+    "disponivel": true,
+    "preco": 199.92,
+    "precoAte": null,
+    "precoDe": 555.33,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjjokhhgnvnlfb",
+    "nota": 5,
+    "vendidos": 351,
+    "linkGerado": "https://s.shopee.com.br/3VmoWaxrcK",
+    "achado": "Newpet Inox sensor Bebedouro Gato Acessórios para Animais de Estimação Fonte Para Gatos Tipo Fonte 3.2L - Bivolt | loja: NEWPET Oficial | i.995716400.21999194201",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-23T01:37:43.032Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-23T01:37:43.032Z",
+        "preco": 199.92
+      }
+    ]
+  },
+  "newpet-fonte-inox-3-2l-sensor@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "newpet-fonte-inox-3-2l@shopee": {
+    "disponivel": true,
+    "preco": 139.95,
+    "precoAte": null,
+    "precoDe": 399.86,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhl-m30jew2cgftw88",
+    "nota": 5,
+    "vendidos": 205,
+    "linkGerado": "https://s.shopee.com.br/3LTOKHyUxJ",
+    "achado": "Newpet Bebedouro Gato Fonte Água Inox com Filtro Automático Elétrica Bivolt Silencioso Aço inoxidável 3,2L | loja: NEWPET Oficial | i.995716400.18197839204",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-23T01:37:43.032Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-23T01:37:43.032Z",
+        "preco": 139.95
+      }
+    ]
+  },
+  "newpet-fonte-inox-3-2l@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "fanypet-fonte-ceramica-3l@shopee": {
+    "disponivel": true,
+    "preco": 113.5,
+    "precoAte": null,
+    "precoDe": null,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-muw460r8zdoh49",
+    "nota": 4.9,
+    "vendidos": 145,
+    "linkGerado": "https://s.shopee.com.br/8Ks4HmTOBr",
+    "achado": "Bebedouro Fonte Gatos em Cerâmica  3 Litros | loja: FANYPET | i.394281622.21499298462",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-23T01:37:43.032Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-23T01:37:43.032Z",
+        "preco": 113.5
+      }
+    ]
   }
 }
