@@ -14,6 +14,7 @@ async function bruto(palavras) {
 for (const t of termos) {
   console.log(`\n=== ${t}`);
   try {
-    for (const n of await bruto(t)) console.log(`R$ ${n.priceMin} | ${n.ratingStar} | ${n.sales} vend | ${(n.shopType||[]).includes(1)?'MALL ':''}${n.shopName} | ${n.productName} | ${n.shopId}:${n.itemId}`);
+    let ns=[]; for (let k=0;k<5;k++){ ns=await bruto(t); if(ns.length) break; await new Promise(o=>setTimeout(o,6000)); }
+    for (const n of ns) console.log(`R$ ${n.priceMin} | ${n.ratingStar} | ${n.sales} vend | ${(n.shopType||[]).includes(1)?'MALL ':''}${n.shopName} | ${n.productName} | ${n.shopId}:${n.itemId}`);
   } catch (e) { console.log('erro', e.message); }
 }
