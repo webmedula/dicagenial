@@ -11,7 +11,7 @@ jobs:
     env:
       SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
       SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
-      TERMOS: "tapete higiênico petix;super secão;tapete higiênico chalesco;tapete higiênico expet;tapete higiênico pet charm;rasqueadeira;escova tira pelos gato;luva tira pelos;escova furminator;escova slicker pet;escova autolimpante pet"
+      TERMOS: "areia gato pipicat;areia viva verde;areia sanitária gato kelco;areia gato chalesco;areia biodegradável gato;areia sílica gato;areia gato mandioca;tapete higiênico super secão max"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
