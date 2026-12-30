@@ -1770,5 +1770,193 @@
         "preco": 113.5
       }
     ]
+  },
+  "petix-super-secao@shopee": {
+    "disponivel": true,
+    "preco": 99.9,
+    "precoAte": null,
+    "precoDe": 149.1,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rasw-maeaxb0f2c7l9a",
+    "nota": 5,
+    "vendidos": 246,
+    "linkGerado": "https://s.shopee.com.br/AUwkiB0wuV",
+    "achado": "Tapete Higiênico Petix Super Secão para Cães com 30 Unidades | loja: Tudo de Bicho II | i.645931940.18599790349",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-30T11:51:54.681Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-30T11:51:54.681Z",
+        "preco": 99.9
+      }
+    ]
+  },
+  "petix-super-secao@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "petix-super-secao-max@shopee": {
+    "disponivel": true,
+    "preco": 116.31,
+    "precoAte": null,
+    "precoDe": 119.91,
+    "imagem": "https://cf.shopee.com.br/file/f26bcd959f82bd3aad8333f0153da646",
+    "nota": 5,
+    "vendidos": 17,
+    "linkGerado": "https://s.shopee.com.br/4VfXZC0eHn",
+    "achado": "Tapete Higiênico Super Secão Max Para Cães 30 unidades | loja: Popular Pet | i.398944029.18026715422",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-30T11:51:54.681Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-30T11:51:54.681Z",
+        "preco": 116.31
+      }
+    ]
+  },
+  "petix-super-secao-max@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "chalesco-premium@shopee": {
+    "disponivel": true,
+    "preco": 127.99,
+    "precoAte": null,
+    "precoDe": 206.44,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-820o2-mnnbfzidhcsi19",
+    "nota": 4.9,
+    "vendidos": 36,
+    "linkGerado": "https://s.shopee.com.br/7pvzXKekx6",
+    "achado": "Tapete Higiênico Chalesco Premium 50 Unidades | loja: Petyard - São Paulo | i.1760687231.58209938855",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-30T11:51:54.681Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-30T11:51:54.681Z",
+        "preco": 127.99
+      }
+    ]
+  },
+  "chalesco-premium@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "expet-tico-pads@shopee": {
+    "disponivel": true,
+    "preco": 100.99,
+    "precoAte": null,
+    "precoDe": 148.51,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-820np-mnvvlrtpytqde0",
+    "nota": 5,
+    "vendidos": 3,
+    "linkGerado": "https://s.shopee.com.br/5qAv9gGh9V",
+    "achado": "Tapete Higiênico Para Cães Tico Pads Expet 50Un | loja: Petyard - São Paulo | i.1760687231.58211156735",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-30T11:51:54.681Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-30T11:51:54.681Z",
+        "preco": 100.99
+      }
+    ]
+  },
+  "expet-tico-pads@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "pipicat-classic@shopee": {
+    "disponivel": true,
+    "preco": 16.69,
+    "precoAte": null,
+    "precoDe": 21.96,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257y-mxc02bkpwqoo61",
+    "nota": 4.9,
+    "vendidos": 1078,
+    "linkGerado": "https://s.shopee.com.br/7fcZLHzOX1",
+    "achado": "Areia para Gato Pipicat Classic 4kg | loja: Chegô | i.1248266601.23698923153",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-30T11:51:54.681Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-30T11:51:54.681Z",
+        "preco": 16.69
+      }
+    ]
+  },
+  "pipicat-classic@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "viva-verde-graos-finos@shopee": {
+    "disponivel": true,
+    "preco": 67.9,
+    "precoAte": null,
+    "precoDe": 78.05,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lrstqmo2reh959",
+    "nota": 5,
+    "vendidos": 251,
+    "linkGerado": "https://s.shopee.com.br/AAJuJuJn3v",
+    "achado": "Areia Higiênica Viva Verde para Gatos Grãos Finos 4kg | loja: Tudo de Bicho II | i.645931940.22830833752",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-30T11:51:54.681Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-30T11:51:54.681Z",
+        "preco": 67.9
+      }
+    ]
+  },
+  "viva-verde-graos-finos@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "catbio-max-clean@shopee": {
+    "disponivel": true,
+    "preco": 49.9,
+    "precoAte": null,
+    "precoDe": 70.28,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824i5-meirt0lhhr0m31",
+    "nota": 5,
+    "vendidos": 30461,
+    "linkGerado": "https://s.shopee.com.br/7pvwBfEIpA",
+    "achado": "Areia Catbio Biodegradável 4 Kg - Max Clean - Grãos Finos | loja: petpremier | i.1023760886.22996121313",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-30T11:51:54.681Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-30T11:51:54.681Z",
+        "preco": 49.9
+      }
+    ]
+  },
+  "catbio-max-clean@amazon": {
+    "historico": [],
+    "loja": "amazon"
+  },
+  "great-pets-silica@shopee": {
+    "disponivel": true,
+    "preco": 32.88,
+    "precoAte": 124.6,
+    "precoDe": 47.65,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8227n-mhqkmp3k7ojp56",
+    "nota": 4.9,
+    "vendidos": 282,
+    "linkGerado": "https://s.shopee.com.br/1BP5bQzEfz",
+    "achado": "Areia Sílica Grossa Great Pets para Gatos - 1,6Kg a 6,4Kg | loja: mypetone | i.290073877.57652417944",
+    "loja": "shopee",
+    "atualizadoEm": "2026-12-30T11:51:54.681Z",
+    "precoAnterior": null,
+    "historico": [
+      {
+        "em": "2026-12-30T11:51:54.681Z",
+        "preco": 32.88
+      }
+    ]
   }
 }
