@@ -11,7 +11,7 @@ jobs:
     env:
       SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
       SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
-      TERMOS: "comedouro automático gato;comedouro automático xiaomi;caixa de areia autolimpante;escova removedora de pelos pet;furminator;cortador de unha pet;arranhador gato;tapete higiênico;peitoral cachorro;cama pet;comedouro lento cachorro"
+      TERMOS: "tapete higiênico petix;super secão;tapete higiênico chalesco;tapete higiênico expet;tapete higiênico pet charm;rasqueadeira;escova tira pelos gato;luva tira pelos;escova furminator;escova slicker pet;escova autolimpante pet"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
