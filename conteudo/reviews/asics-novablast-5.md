@@ -1,4 +1,4 @@
-titulo: Asics Novablast 5: macio, leve e bom em quase tudo
+titulo: Asics Novablast 5 é bom? Review: macio, leve e bom em quase tudo
 produto: Tênis Asics Novablast 5
 categoria: tenis-premium
 nota: 9.0
@@ -29,6 +29,8 @@ ficha:
 - Drop | 8 mm
 - Indicação | Treino diário, rodagens e longões
 faq:
+- O Asics Novablast 5 é bom? | É o 1º lugar entre os premium do nosso [comparativo de tênis de corrida premium](/melhores/tenis-premium/): macio, leve e com boa devolução de energia para treinos de quase todo tipo.
+- Tem Novablast 5 feminino? | Tem. A Asics vende o Novablast 5 em versão masculina e feminina, com a mesma espuma. Muda a forma e a numeração. Confira na página da loja qual versão e quais tamanhos estão disponíveis.
 - Serve para iniciantes? | Serve. O RunRepeat e o RTINGS o indicam para corredores de qualquer nível que buscam conforto em treinos frequentes.
 - Qual a diferença para o Gel-Cumulus 27? | O Novablast 5 é mais leve, mais macio e devolve mais energia. O Cumulus é mais firme, mais durável e esquenta mais o pé.
 ---

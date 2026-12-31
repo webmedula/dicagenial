@@ -1,4 +1,4 @@
-titulo: New Balance 1080 v14 review: o mais macio da lista, para rodar com calma
+titulo: New Balance 1080 v14 é bom? Review do tênis mais macio da lista
 produto: Tênis New Balance Fresh Foam X 1080 v14
 categoria: tenis-premium
 nota: 8.2
@@ -30,6 +30,7 @@ ficha:
 - Drop | 6 mm declarado (o laboratório mediu de 4 a 5 mm)
 - Indicação | Treinos leves, recuperação e longões em ritmo calmo
 faq:
+- O New Balance 1080 v14 é bom? | É, para treinos longos em ritmo calmo. É o tênis mais macio do nosso [comparativo de tênis premium](/melhores/tenis-premium/), mas não é feito para treinos rápidos.
 - O 1080 v14 serve para pé largo? | Pode apertar. O RunRepeat aponta a ponta afunilada como ponto fraco, e o RTINGS achou o tênis estreito no arco.
 - Já existe o 1080 v15? | Sim, o v15 substituiu o v14. O v14 continua à venda e costuma sair mais barato.
 ---

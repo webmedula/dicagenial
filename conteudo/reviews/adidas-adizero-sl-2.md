@@ -1,4 +1,4 @@
-titulo: adidas Adizero SL 2: leve e versátil por um preço menor
+titulo: adidas Adizero SL 2 (SL2) é bom? Review: leve e versátil
 produto: Tênis adidas Adizero SL 2
 categoria: tenis-premium
 nota: 8.4
@@ -29,6 +29,7 @@ ficha:
 - Drop | Cerca de 8 mm
 - Indicação | Treino diário em ritmos variados
 faq:
+- O adidas Adizero SL 2 é bom? | É, para quem quer um tênis leve que serve tanto para treinos diários quanto para ritmo mais forte, sem pagar o preço do [Adizero Evo SL](/review/adidas-adizero-evo-sl/). Veja o [comparativo de tênis premium](/melhores/tenis-premium/).
 - O SL 2 serve para pé largo? | Pode apertar. O RunRepeat e o OutdoorGearLab apontam o meio do pé e a ponta estreitos.
 - Serve para iniciantes? | Serve para quem tem pisada neutra e corpo mais leve. O RunRepeat não o indica para corredores mais pesados.
 ---

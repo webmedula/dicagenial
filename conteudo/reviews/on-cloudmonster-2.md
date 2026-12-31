@@ -1,4 +1,4 @@
-titulo: On Cloudmonster 2: muito amortecimento com pisada firme
+titulo: On Cloudmonster 2 é bom? Review: muito amortecimento com pisada firme
 produto: Tênis On Running Cloudmonster 2
 categoria: tenis-premium
 nota: 8.0
@@ -30,6 +30,7 @@ ficha:
 - Drop | 6 mm
 - Indicação | Rodagens e longões no asfalto
 faq:
+- O On Cloudmonster 2 é bom para corrida? | É bom para rodagens e longões no asfalto, principalmente para quem tem o pé largo e gosta de pisada firme. Quem procura um tênis macio deve olhar o [Asics Novablast 5](/review/asics-novablast-5/) ou o [New Balance 1080 v14](/review/new-balance-1080-v14/).
 - O Cloudmonster 2 é macio? | Não muito. O RunRepeat mediu uma espuma bem mais firme que a média e o OutdoorGearLab descreve a pisada como firme.
 - Serve para trilha? | Não é o ideal. O OutdoorGearLab notou pedras presas entre os gomos do solado e pouca estabilidade em terreno irregular.
 ---
