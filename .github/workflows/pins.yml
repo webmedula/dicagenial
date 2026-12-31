@@ -1,0 +1,42 @@
+# Imagens estáticas dos reviews para Pinterest (1000x1500) e feed do Facebook/Instagram (1080x1350).
+# Manual (aba Actions > pins > Run workflow) com os slugs: guarda como artifact por 14 dias.
+# Num push de branch claude/* que mexa em robo/pin.js ou pins-pedido.txt: gera os slugs de pins-pedido.txt
+# e grava em amostras-pins/ do próprio branch (para conferir antes do merge; apagar antes de mesclar).
+name: pins
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: "Reviews separados por vírgula"
+        required: true
+  push:
+    branches: ['claude/**']
+    paths: ['robo/pin.js', 'pins-pedido.txt', '.github/workflows/pins.yml']
+permissions:
+  contents: write
+jobs:
+  pins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: ffmpeg e fontes da marca
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          mkdir -p ~/.local/share/fonts && cp robo/video/fontes/*.ttf ~/.local/share/fonts/ && fc-cache -f
+      - name: Dados do site
+        run: node robo/gerar.js
+      - name: Gerar imagens
+        run: |
+          S="${{ inputs.slugs }}"
+          if [ -z "$S" ] && [ -f pins-pedido.txt ]; then S=$(grep -v '^#' pins-pedido.txt | tr '\n' ',' ); fi
+          node robo/pin.js "$S" --saida dist-pins
+      - if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with: { name: pins, path: dist-pins/, retention-days: 14 }
+      - if: github.event_name == 'push'
+        run: |
+          rm -rf amostras-pins && mv dist-pins amostras-pins
+          git config user.name "robo-dicagenial" && git config user.email "robo@users.noreply.github.com"
+          git add amostras-pins && git commit -qm "amostras de pins [skip ci]" && git push
