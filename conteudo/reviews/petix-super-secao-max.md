@@ -1,5 +1,6 @@
 titulo: Super Secão Max é bom? Tapete higiênico Petix de alta absorção
 produto: Tapete Higiênico Petix Super Secão Max 80x60 cm (30 unidades)
+nome_curto: Tapete Petix Super Secão Max
 categoria: tapetes-higienicos
 nota: 8.0
 resumo: A versão de mais absorção do Super Secão: 80 x 60 cm, área útil de 75 x 50 cm, gel superabsorvente e sem fragrância. Custa um pouco mais que o comum.

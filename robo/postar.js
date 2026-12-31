@@ -59,7 +59,7 @@ function quando(i) {
   return new Date(Math.max(d.getTime(), minimo)).toISOString();
 }
 
-// Canais: os do Postiz cujo tipo está em postiz.canais (padrão: Instagram e Pinterest).
+// Canais: os do Postiz cujo tipo está em postiz.canais (padrão: Instagram e Pinterest; Facebook quando a página estiver no Postiz).
 const tipos = pz.canais || ['instagram-standalone', 'instagram', 'pinterest'];
 const canais = simular && !chave ? tipos.map(t => ({ id: `teste-${t}`, identifier: t, name: t })) : (await chamar('GET', '/integrations')).filter(c => tipos.includes(c.identifier) && !c.disabled);
 if (!canais.length) { console.warn(`! Postiz: nenhum canal dos tipos ${tipos.join(', ')}. Conecte o Instagram/Pinterest no Postiz.`); process.exit(1); }
@@ -73,6 +73,7 @@ function ajustes(c, p, texto) {
     if (!pz.pinterestPasta) throw new Error('falta postiz.pinterestPasta (id da pasta do Pinterest) em site.config.json');
     return { __type: 'pinterest', board: pz.pinterestPasta, title: `${p.nome}: vale a pena? Nota ${String(p.nota).replace('.', ',')}`.slice(0, 100), link };
   }
+  if (c.identifier === 'facebook') return { __type: 'facebook' };
   if (c.identifier === 'youtube') return { __type: 'youtube', title: `${p.nome}: vale a pena? #shorts`.slice(0, 100), type: 'public' };
   return { __type: c.identifier };
 }
@@ -89,7 +90,11 @@ for (const [i, p] of vez.entries()) {
     const midia = await chamar('POST', '/upload', form);
     const posts = [];
     for (const c of canais) {
-      try { posts.push({ integration: { id: c.id }, value: [{ content: html(texto), image: [{ id: midia.id, path: midia.path }] }], settings: ajustes(c, p, texto) }); }
+      // No Facebook o link na legenda é clicável: troca o "link na bio" pelo endereço do review.
+      const txt = c.identifier === 'facebook'
+        ? texto.replace(/👉.*$/m, `👉 Review completo, prós, contras e onde comprar: ${cfg.url}${p.url}?utm_source=facebook&utm_medium=video&utm_campaign=review`)
+        : texto;
+      try { posts.push({ integration: { id: c.id }, value: [{ content: html(txt), image: [{ id: midia.id, path: midia.path }] }], settings: ajustes(c, p, texto) }); }
       catch (e) { console.warn(`! ${p.slug} em ${c.name}: ${e.message}`); }
     }
     if (!posts.length) continue;

@@ -1,5 +1,6 @@
 titulo: Areia Catbio Max Clean é boa? Areia biodegradável mais vendida da Shopee
 produto: Areia Higiênica Catbio Max Clean Grãos Finos 4 kg
+nome_curto: Areia Catbio Max Clean
 categoria: areias-gato
 nota: 8.0
 resumo: Areia biodegradável de milho e mandioca, com grãos finos e torrão firme. É uma das areias mais vendidas da Shopee, com milhares de avaliações, e custa menos que a Viva Verde.

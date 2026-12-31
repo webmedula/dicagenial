@@ -1,5 +1,6 @@
 titulo: Mondial Forno Oven AFON-12L-BI: air fryer e forno em um só
 produto: Mondial Air Fryer Forno Oven 12L AFON-12L-BI
+nome_curto: Mondial Air Fryer Oven 12L
 categoria: air-fryers
 nota: 8.6
 resumo: Doze litros, dois andares e 2.000 W: faz a refeição inteira de uma vez e ainda substitui o forno elétrico. Ocupa espaço e dá mais trabalho para limpar.

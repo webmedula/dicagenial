@@ -1,5 +1,6 @@
 titulo: Philips Walita Airfryer Série 1000 XL (NA130): vale a pena?
 produto: Philips Walita Airfryer Série 1000 XL NA130
+nome_curto: Philips Walita NA130
 categoria: air-fryers
 nota: 9.0
 resumo: A air fryer de gaveta mais equilibrada do mercado: 6,2 litros, cozimento uniforme, silenciosa e com 2 anos de garantia. O painel é analógico e simples.

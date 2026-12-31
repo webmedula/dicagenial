@@ -1,5 +1,6 @@
 titulo: New Balance 1080 v14 review: o mais macio da lista, para rodar com calma
 produto: Tênis New Balance Fresh Foam X 1080 v14
+nome_curto: New Balance 1080 v14
 categoria: tenis-premium
 nota: 8.2
 resumo: Espuma muito macia, cabedal ventilado e solado durável. É pesado, devolve pouca energia e a ponta afunila. Feito para treinos leves e recuperação.

@@ -1,5 +1,6 @@
 titulo: Areia Pipicat Classic é boa? Review da areia de argila para gatos
 produto: Areia Sanitária Pipicat Classic 4 kg
+nome_curto: Areia Pipicat Classic
 categoria: areias-gato
 nota: 8.1
 resumo: Areia de argila bentonita que forma torrões, sem perfume e barata. É a mais em conta da lista, mas solta pó e não pode ir no vaso sanitário.

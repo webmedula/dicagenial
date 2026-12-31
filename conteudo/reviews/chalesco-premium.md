@@ -1,5 +1,6 @@
 titulo: Tapete higiênico Chalesco Premium é bom? Review com 50 unidades
 produto: Tapete Higiênico Chalesco Premium 60x90 cm (50 unidades)
+nome_curto: Tapete Chalesco Premium
 categoria: tapetes-higienicos
 nota: 7.6
 resumo: Tapete grande, de 60 x 90 cm, com gel e polímero superabsorvente, atrativo e pacote de 50 unidades. As avaliações dos compradores são mais divididas que as da Petix.

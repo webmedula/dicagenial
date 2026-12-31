@@ -1,5 +1,6 @@
 titulo: Tapete higiênico Tico Pads Expet é bom? Opção para cães pequenos
 produto: Tapete Higiênico Expet Tico Pads 60x55 cm (50 unidades)
+nome_curto: Tapete Expet Tico Pads
 categoria: tapetes-higienicos
 nota: 7.9
 resumo: Tapete menor, de 60 x 55 cm, com dupla camada de gel e atrativo sem perfume. Feito para cães pequenos e filhotes, e mais barato por unidade.

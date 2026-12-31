@@ -5,6 +5,7 @@
 //   <slug>-feed.jpg      → versão 4:5 do modelo "nota", para o feed do Facebook/Instagram
 // Usa as mesmas fontes e cores dos vídeos (robo/video/fontes, instaladas no sistema pelo workflow).
 // Precisa de data/produtos-site.json (rode antes `node robo/gerar.js`).
+// Nome longo demais na arte: ponha `nome_curto: ...` no cabeçalho do review.
 // Uso: node robo/pin.js slug1,slug2 [--saida pasta]    (teste sem internet: VIDEO_FOTO_TESTE=foto.jpg)
 import fs from 'node:fs';
 import os from 'node:os';
@@ -128,7 +129,7 @@ function dadosDe(p) {
   const r = lerConteudo(caminho('conteudo/reviews', p.slug + '.md'));
   const curto = s => s.replace(/\s*\([^)]*\)/g, '').trim();
   return {
-    nomeCurto: p.nome.replace(/^(Tênis|Fone( de ouvido)?|Air fryer|Fritadeira)\s+/i, '').replace(/\s*\([^)]*\)/g, '').replace(/\s+\d+x\d+\s*cm$/i, '').replace(/\s+\d+([,.]\d+)?\s*kg$/i, '').trim(),
+    nomeCurto: r.nome_curto || p.nome.replace(/^(Tênis|Fone( de ouvido)?|Air fryer|Fritadeira)\s+/i, '').replace(/\s*\([^)]*\)/g, '').replace(/\s+\d+x\d+\s*cm$/i, '').replace(/\s+\d+([,.]\d+)?\s*kg$/i, '').trim(),
     nota: Number(p.nota),
     paraQuem: 'Para ' + (r.para_quem || p.dica || '').replace(/^Para\s+/i, '').replace(/^./, c => c.toLowerCase()),
     pros: (r.pros || []).slice(0, 3).map(curto),
