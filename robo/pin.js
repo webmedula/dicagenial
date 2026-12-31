@@ -101,7 +101,7 @@ function modeloPros(d, L, A) {
     g.push(texto(170 * k, y + (rot ? 98 : 62) * k, ls, { tam: 40 * k, alt: 1.25 }));
     y += h + 22 * k;
   }
-  const yb = y + 40 * k;
+  const yb = Math.min(y + 30 * k, A - 185 * k);
   g.push(`<rect x="${L / 2 - 330 * k}" y="${yb}" width="${660 * k}" height="${100 * k}" rx="${50 * k}" fill="${COR.tinta}"/>`);
   g.push(texto(L / 2, yb + 64 * k, ['Review completo no link'], { tam: 42 * k, cor: '#fff', fonte: 'DG Titulo', peso: 700, ancora: 'middle' }));
   g.push(texto(L / 2, A - 40 * k, ['dicagenial.com.br · #publi · links de afiliado'], { tam: 28 * k, cor: COR.suave, peso: 700, ancora: 'middle' }));
@@ -128,7 +128,7 @@ function dadosDe(p) {
   const r = lerConteudo(caminho('conteudo/reviews', p.slug + '.md'));
   const curto = s => s.replace(/\s*\([^)]*\)/g, '').trim();
   return {
-    nomeCurto: p.nome.replace(/^(Tênis|Fone( de ouvido)?|Air fryer|Fritadeira)\s+/i, ''),
+    nomeCurto: p.nome.replace(/^(Tênis|Fone( de ouvido)?|Air fryer|Fritadeira)\s+/i, '').replace(/\s*\([^)]*\)/g, '').replace(/\s+\d+x\d+\s*cm$/i, '').replace(/\s+\d+([,.]\d+)?\s*kg$/i, '').trim(),
     nota: Number(p.nota),
     paraQuem: 'Para ' + (r.para_quem || p.dica || '').replace(/^Para\s+/i, '').replace(/^./, c => c.toLowerCase()),
     pros: (r.pros || []).slice(0, 3).map(curto),
