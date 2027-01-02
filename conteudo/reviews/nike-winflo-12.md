@@ -1,9 +1,9 @@
-titulo: Nike Winflo 12 é bom? Muito amortecimento por bem menos que um Pegasus
+titulo: Nike Winflo 12 é bom para corrida? Review do masculino e feminino
 produto: Tênis Nike Winflo 12
 categoria: tenis-corrida
 nota: 8.6
-resumo: Espuma macia e alta, pisada estável e bom preço para o que entrega. É pesado e não serve para ritmo forte, mas é um dos melhores tênis de treino diário da Nike.
-atualizado: 2026-12-22
+resumo: O Nike Winflo 12 (ou Air Winflo 12) é bom para corrida em ritmo leve: espuma macia e alta, pisada estável e bom preço. É pesado e não serve para ritmo forte.
+atualizado: 2026-12-31
 testado: nao
 notas:
 - Amortecimento | 9.0
@@ -29,6 +29,10 @@ ficha:
 - Drop | 10 mm
 - Indicação | Treino diário e longões em ritmo leve
 faq:
+- O Nike Winflo 12 é bom para corrida? | É, para treinos diários e longões em ritmo leve. As análises do RunRepeat e do RTINGS elogiam o amortecimento macio e a estabilidade. Para treinos rápidos e provas, ele é pesado demais.
+- Tem Winflo 12 feminino? | Tem. A Nike vende o Winflo 12 em versão masculina e feminina, com a mesma espuma e o mesmo Air no calcanhar. Muda a forma e a numeração, e o feminino pesa menos por ser menor. Confira na página da loja qual versão está aberta antes de comprar.
+- Nike Air Winflo 12 e Nike Winflo 12 são o mesmo tênis? | São. Muitas lojas ainda usam o nome antigo, Air Winflo, porque o modelo mantém uma unidade Air no calcanhar.
+- Como escolher o tamanho? | Confira a tabela de medidas da Nike. Em tênis de corrida, deixe cerca de um dedo de folga na frente, porque os pés incham durante o treino.
 - Serve para iniciantes? | Serve bem. O amortecimento alto e a estabilidade ajudam quem está começando, e o preço é menor que o dos modelos mais conhecidos da Nike.
 - O Winflo 12 é bom para o calor? | O cabedal é bem ventilado, segundo as análises, o que ajuda em dias quentes.
 - Qual a diferença para o Pegasus 42? | O Winflo 12 é mais macio e mais alto. O Pegasus é mais firme e responsivo, e costuma custar mais.
