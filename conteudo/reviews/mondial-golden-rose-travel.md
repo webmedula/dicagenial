@@ -1,5 +1,6 @@
 titulo: Mondial Golden Rose Travel: o secador de viagem bom e barato
 produto: Secador Mondial Golden Rose Travel 1200W
+nome_curto: Mondial Golden Rose Travel
 categoria: secadores
 nota: 7.8
 resumo: Dobrável, bivolt e com pouco mais de 400 gramas, é feito para a mala e a bolsa da academia. Falta potência para cabelos grossos ou longos.

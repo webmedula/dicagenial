@@ -1,5 +1,6 @@
 titulo: Tapete higiênico Super Secão Petix é bom? Review do tapete para cães
 produto: Tapete Higiênico Petix Super Secão 80x60 cm (30 unidades)
+nome_curto: Tapete Petix Super Secão
 categoria: tapetes-higienicos
 nota: 8.3
 resumo: O tapete higiênico mais conhecido do Brasil: 80 x 60 cm, gel superabsorvente, atrativo canino e fita adesiva em todas as pontas. Serve para cães de todos os portes.

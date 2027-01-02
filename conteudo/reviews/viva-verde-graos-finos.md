@@ -1,5 +1,6 @@
 titulo: Areia Viva Verde é boa? Review da areia biodegradável para gatos
 produto: Areia Higiênica Viva Verde Grãos Finos 4 kg
+nome_curto: Areia Viva Verde Grãos Finos
 categoria: areias-gato
 nota: 8.7
 resumo: Areia biodegradável de milho e mandioca, com grãos finos, pouca poeira e torrão firme. Tem a melhor avaliação dos compradores da lista, mas custa cerca de três vezes mais que a de argila.
